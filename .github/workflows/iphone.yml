@@ -28,11 +28,16 @@ jobs:
         with:
           node-version: 22
       - run: npm ci && npm run site | tail -1
-      - run: brew install xcodegen 2>&1 | tail -2
+      - name: Fetch xcodegen
+        run: |
+          curl -fsSL https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip -o /tmp/xcodegen.zip
+          unzip -q /tmp/xcodegen.zip -d /tmp/xg
+          find /tmp/xg -type f -name xcodegen | head -1 | tee /tmp/xcodegen.path
+          chmod +x "$(cat /tmp/xcodegen.path)" && "$(cat /tmp/xcodegen.path)" --version
       - name: Build the finger
         run: |
           sudo xcode-select -s /Applications/${{ matrix.xcode }}.app
-          cd web/iphone && xcodegen -q
+          cd web/iphone && "$(cat /tmp/xcodegen.path)" -q
           xcodebuild build-for-testing -project Phone.xcodeproj -scheme Steps -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/build 2>&1 | tail -3
       - name: Start the iPhone
         run: |
@@ -56,6 +61,12 @@ jobs:
           set -o pipefail
           ( sleep 1560; echo "26 minutes are over"; pkill -9 -f xcodebuild ) &      # so that the next steps can show what the website saw
           xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
+      - name: Close the iPhone
+        if: always()
+        timeout-minutes: 3
+        run: |
+          pkill -9 -f xcodebuild || true
+          xcrun simctl shutdown all || true
       - name: What the website saw
         if: always()
         run: grep -v '"web":"loading' /tmp/phone/server.log | cut -c1-900
