@@ -17,10 +17,12 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/World%201-ready%20to%20play-brightgreen?style=flat" alt="World 1 is ready to play">
+  <a href="https://aaron-devx.github.io/horizons/"><img src="https://img.shields.io/badge/World%201-ready%20to%20play-brightgreen?style=flat" alt="World 1 is ready to play"></a>
+  <a href="https://github.com/aaron-devx/horizons/actions/workflows/website.yml"><img src="https://github.com/aaron-devx/horizons/actions/workflows/website.yml/badge.svg" alt="Website build"></a>
   <img src="https://img.shields.io/badge/heroes-108-c79f5c?style=flat" alt="108 heroes">
   <img src="https://img.shields.io/badge/runtime-plain%20JavaScript-f7df1e?style=flat&logo=javascript&logoColor=black" alt="Plain JavaScript">
-  <img src="https://img.shields.io/badge/works-offline-5a0fc8?style=flat" alt="Works offline">
+  <img src="https://img.shields.io/badge/offline-PWA-5a0fc8?style=flat&logo=pwa&logoColor=white" alt="Works offline">
+  <img src="https://img.shields.io/badge/iPhone-Safari-111111?style=flat&logo=apple&logoColor=white" alt="iPhone, Safari">
   <img src="https://img.shields.io/badge/Android-7%2B-3ddc84?style=flat&logo=android&logoColor=white" alt="Android 7 or newer">
 </p>
 
@@ -50,9 +52,11 @@
 
 | Device | How |
 |--------|-----|
+| iPhone, iPad | Open **[aaron-devx.github.io/horizons](https://aaron-devx.github.io/horizons/)** in Safari → **Share** → **Add to Home Screen** → **Add**. Start it from the new icon while you are online, best on Wi‑Fi: it saves the whole game on the phone (about 100 MB) and says when it is done. From then on it plays without internet |
 | Android | Download **[Horizons.apk](https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk)** (102 MB, version 0.7.1) and open it. Android asks once if it may install apps from this source |
-| Computer | Clone the project and start it, see [Get started](#get-started) |
-| Phone or tablet in the same Wi‑Fi | Open `http://<your-lan-ip>:5500` while the project runs on your computer |
+| Computer | Open the website, or clone the project, see [Get started](#get-started) |
+
+On iPhone, add the icon **before** you start to play. The icon and the browser each keep their own progress. In iOS 26 and 27, **Share** is behind the button beside the address.
 
 | Action | Finger or mouse |
 |--------|-----------------|
@@ -150,11 +154,14 @@ Then open http://localhost:5500. `npm start` is only a small web server (it need
 # dist/www is the finished page: one script, one style, packed pictures
 npm ci && npm run build
 
+# dist/site is the website: the same page and the parts that keep it on a phone
+npm run site
+
 # dist/Horizons.apk, signed with your own key
 KEY=my.jks KEY_PASS=password.txt ANDROID_JAR=android-all.jar android/build.sh 0.7.1
 ```
 
-The Android build needs no Gradle. [`android/build.sh`](android/build.sh) names the four Ubuntu packages and the one file that it uses.
+Every push to `main` puts the website online. The Android build needs no Gradle. [`android/build.sh`](android/build.sh) names the four Ubuntu packages and the one file that it uses.
 
 ## Verify
 
@@ -169,6 +176,9 @@ node game/tools/robot.js from=1-1 to=1-3 fast=1
 
 # weak, normal and good players go through chapter 3 again and again: tries, seconds, stars
 node game/tools/camp3.js
+
+# the website as an iPhone uses it: first visit, icon, no internet, a cut-off download, a new version
+node web/test.js
 
 # the files inside the finished app, with the internet gone
 node android/try.js dist/Horizons.apk
@@ -196,7 +206,9 @@ More in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 | Fight, rules, saves | Plain JavaScript without a DOM |
 | Picture | Canvas 2D for the fight, HTML and CSS for the menus |
 | Sound and music | Web Audio, files made with numpy and scipy |
+| iPhone | Website with a service worker that keeps every file |
 | Android | One WebView activity in Java, no permissions |
+| Hosting | GitHub Pages |
 | Build | esbuild |
 | Tests | Node, Playwright with Chrome |
 
@@ -210,6 +222,7 @@ More in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 | `game/tools/` | Build, checks, robot, balance, music |
 | `design/` | Tables of all five worlds: chapters, enemies, bosses, people, skills |
 | `sound/tools/` | Programs that make the sounds |
+| `web/` | The website: icons, first page for iPhone and Android, offline part |
 | `android/` | The Android app |
 | `docs/` | Architecture, rules, story, heroes, gear |
 | `assets/` | Pictures of this page |
@@ -237,6 +250,7 @@ No LICENSE file yet. Do not treat this as MIT.
 ---
 
 <p align="center">
+  <a href="https://aaron-devx.github.io/horizons/">Play</a> ·
   <a href="https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk">Download</a> ·
   <a href="https://github.com/aaron-devx/horizons/issues">Issues</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a>

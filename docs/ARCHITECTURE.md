@@ -84,6 +84,20 @@ HZRULES['1-4'] = { attach(g) { return {
 
 `hold()` gives true while a fight place is not finished yet. Things of a stage go into `g.things` as `{kind, x, y, state, t}`; `things*.js` draws them.
 
+## The website
+
+`web/build.js` takes the finished page and adds icons, a description, `web.js` and `sw.js`. The game itself does not know about them. It has three small places where they join in: `index.html` waits for `HZ_BEFORE`, `page.js` sends `hz:screen`, the settings show `HZWEB.line()`.
+
+| File | Role |
+|------|------|
+| `web.js` | In the browser of a phone: how to get the icon. From the icon: brings every file, shows how far it is, goes on after a cut |
+| `sw.js` | Answers from the phone. Each file lies there under its name and check sum |
+| `test.js` | Plays all of this with a pretended iPhone and a pretended bad connection |
+
+- `web/build.js` writes a list of all files with their check sums into both scripts. A file with other content is never kept, for example the login page of a hotel Wi‑Fi.
+- A new version fetches only what has changed, completely, before it takes over. A running fight is never interrupted.
+- All websites of one GitHub account share one storage. So the name of the box begins with `horizons-`, and only this box is touched.
+
 ## The saved game
 
 One plain object: heroes with level, awakening, two skills and four places for gear; the bag; the party; stars and best times of each stage; what is seen; Lantern and Net with their counters; shop, duties, settings. `core.js` makes it (`newGame`), repairs it (`load`) and writes it as text (`save`). `save.js` keeps it on the device, with an older copy beside it. In the settings the player can copy it as text and paste it on another device.
