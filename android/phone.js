@@ -34,6 +34,8 @@ const memory=when=>{const L=sh('dumpsys','meminfo').split('\n').filter(l=>/^\s*[
 (async()=>{
  const v=/versionName=(\S+)/.exec(sh('dumpsys','package','com.google.android.webview')||'');say('Android',sh('getprop','ro.build.version.release')+', web view',v?v[1]:'?');
  if(process.env.SIZE)sh('wm','size',process.env.SIZE);if(process.env.DENSITY)sh('wm','density',process.env.DENSITY);sh('settings','put','secure','immersive_mode_confirmations','confirmed');sh('settings','put','global','hide_error_dialogs','1');
+ // the emulators of Android 15 and 16 mix up the parts of a page that the web view draws with extra samples: menus look torn. Without these samples the pictures are right
+ if(/1/.test(sh('getprop','ro.boot.qemu')+sh('getprop','ro.kernel.qemu'))){const f=path.join(OUT,'flags');fs.writeFileSync(f,'_ --gpu-rasterization-msaa-sample-count=0\n');adb('push',f,'/data/local/tmp/webview-command-line');sh('chmod','644','/data/local/tmp/webview-command-line');fs.unlinkSync(f)}
  say(String(adb('install','-r',APK)).trim());adb('logcat','-c');process.env.PARTS=process.env.PARTS||'fight win screens';
  await require('../web/iphone/play.js')({js,finger,ready,quit,say,wait,state:()=>now,mark:n=>marks.add(n),unmark:n=>marks.delete(n),whole:()=>true,ROBOT});memory('after all screens');
 

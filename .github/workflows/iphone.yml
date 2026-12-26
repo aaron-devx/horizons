@@ -63,7 +63,7 @@ jobs:
           xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
       - name: What the website saw
         if: always()
-        run: grep -v '"web":"loading' /tmp/phone/server.log | cut -c1-900
+        run: grep -a -v '"web":"loading' /tmp/phone/server.log | LC_ALL=C cut -c1-900
       - name: Close the iPhone
         if: always()
         timeout-minutes: 3
@@ -71,7 +71,7 @@ jobs:
           pkill -9 -f xcodebuild || true
           xcrun simctl shutdown all || true
       - name: Everything all right
-        run: grep -q '=== all good' /tmp/phone/server.log
+        run: grep -a -q '=== all good' /tmp/phone/server.log
       - uses: actions/upload-artifact@v7
         if: always()
         with:
