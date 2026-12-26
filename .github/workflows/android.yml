@@ -13,16 +13,19 @@ jobs:
   play:
     name: Android ${{ matrix.android }}${{ matrix.n }}
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { android: 14, n: f, api: 34, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
-          - { android: 16, n: f, api: 36, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: g, api: 36, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: h, api: 36, gpu: host, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: i, api: 36, gpu: lavapipe, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 15, n: g, api: 35, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
     env:
       SIZE: ${{ matrix.size }}
       DENSITY: ${{ matrix.density }}
+      PARTS: screens
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -42,7 +45,10 @@ jobs:
           ram-size: ${{ matrix.ram }}
           cores: ${{ matrix.cores }}
           emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim
-          script: node android/phone.js download/Horizons.apk phone
+          script: |
+            $ANDROID_HOME/emulator/emulator -help-gpu || true
+            adb shell getprop | grep -i "egl\|vulkan\|opengles\|hwui" || true
+            node android/phone.js download/Horizons.apk phone
       - uses: actions/upload-artifact@v7
         if: always()
         with:
