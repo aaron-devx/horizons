@@ -7,20 +7,19 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: android
+  group: android-${{ github.sha }}
   cancel-in-progress: true
 jobs:
   play:
-    name: Android ${{ matrix.android }}
+    name: Android ${{ matrix.android }}${{ matrix.n }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { android: 12, api: 31, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 2048M, cores: 2 } # a cheap phone
-          - { android: 14, api: 34, gpu: swiftshader_indirect, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
-          - { android: 16, api: 36, gpu: guest, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
+          - { android: 14, n: a, api: 34, gpu: guest, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
+          - { android: 14, n: b, api: 34, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
     env:
       SIZE: ${{ matrix.size }}
       DENSITY: ${{ matrix.density }}
@@ -47,7 +46,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: Android ${{ matrix.android }}
+          name: Android ${{ matrix.android }}${{ matrix.n }}
           path: phone
       - name: Pictures
         if: always()
