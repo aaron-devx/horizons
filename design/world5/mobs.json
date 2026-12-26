@@ -1,0 +1,494 @@
+[
+ {
+  "id": "tussle",
+  "name": "Tussle",
+  "force": "Wind",
+  "role": "Swarm",
+  "size": "small",
+  "look": "A knee-high tuft of tall silver-green grass on two root feet. The grass hangs over its face like a fringe. Two round yellow eyes look out when it jumps.",
+  "story": "Slackwater's grass grows on isles that drift. Some of it got tired of waiting for a good wind and went to look for one. Tussles are not angry. They are travelling, and you stand in the way.",
+  "personality": "Moves only in groups. If one is alone, it pretends to be normal grass, badly.",
+  "stats": {
+   "hp": 0.4,
+   "attack": 0.6,
+   "defence": 0.6,
+   "speed": 3.4,
+   "poise": 18
+  },
+  "attacks": [
+   {
+    "name": "Tumble",
+    "warn": 36,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It rolls into a ball and runs at your knees."
+   },
+   {
+    "name": "All Together",
+    "warn": 48,
+    "factor": 0.7,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "either",
+    "effect": "none",
+    "text": "Every Tussle near it jumps at the same moment."
+   }
+  ],
+  "trick": "All Tussles jump when the grass around them bends. The star shines on one of them only. Turn the front to it in time, and the whole group falls over.",
+  "drop": "common"
+ },
+ {
+  "id": "shoo",
+  "name": "Shoo",
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "small",
+  "look": "A small gust of wind that you can see only by what it carries: a ring of grass and one pale blue ribbon. Two short bright lines are its eyes. It is never still.",
+  "story": "The Drover made them from evening wind to keep the isles together. A Shoo knows one job. Everything that stands alone must go back to the others.",
+  "personality": "Works like a very strict sheepdog. Looks proud when you stand in a neat group.",
+  "stats": {
+   "hp": 0.5,
+   "attack": 0.55,
+   "defence": 0.5,
+   "speed": 4.8,
+   "poise": 20
+  },
+  "attacks": [
+   {
+    "name": "Shoo",
+    "warn": 38,
+    "factor": 0.5,
+    "shape": "cone",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A push of wind. Turn the front to it, or the team slides three steps into one heap."
+   },
+   {
+    "name": "Round Up",
+    "warn": 54,
+    "factor": 0.7,
+    "shape": "ring",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It runs one circle around the team and closes it. Walk out before the circle is full."
+   }
+  ],
+  "trick": "It hardly hurts, but it pushes the whole team into one heap, and then the others hit all of you at once. Drag once, and the hull opens again. Or tap the Shoo first.",
+  "drop": "common"
+ },
+ {
+  "id": "driftjack",
+  "name": "Driftjack",
+  "force": "Echo",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A thin figure of pale driftwood, smooth like old soap. Arms, legs and one plank as a face with two knot holes for eyes. A strip of red cloth holds it together.",
+  "story": "Wood falls from the high isles and floats in the clouds for years. When enough of it meets, it tries to be something again. It has never seen the plan.",
+  "personality": "Builds itself wrong each time and looks at its new hands with great interest.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.0,
+   "defence": 0.7,
+   "speed": 2.8,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "Swing",
+    "warn": 36,
+    "factor": 1.0,
+    "shape": "arc",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A wide swing with the longer arm."
+   },
+   {
+    "name": "Long Reach",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "When it has stood up again, it uses its own leg as a club."
+   }
+  ],
+  "trick": "It falls apart and stands up once more with half its health and a new shape: first long arms, then long legs. Tap the pile, and the team hits it until it stays a pile.",
+  "drop": "common"
+ },
+ {
+  "id": "mizzle",
+  "name": "Mizzle",
+  "force": "Frost",
+  "role": "Shooter",
+  "size": "small",
+  "look": "A thin standing curtain of falling blue rain in the shape of a tired person, with no cloud above it. Two darker drops that never fall are its eyes. A small puddle goes with it like a shadow.",
+  "story": "A shower of rain that lost its cloud somewhere over Driftgrass. It still falls, all day, and it never gets empty. It follows people home, because from below, anybody could be a cloud.",
+  "personality": "Stands very close and looks up at you with hope. Sighs before each attack.",
+  "stats": {
+   "hp": 0.6,
+   "attack": 0.8,
+   "defence": 0.55,
+   "speed": 2.2,
+   "poise": 22
+  },
+  "attacks": [
+   {
+    "name": "Fat Drops",
+    "warn": 42,
+    "factor": 0.8,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Three heavy drops, one after the other."
+   },
+   {
+    "name": "Personal Rain",
+    "warn": 54,
+    "factor": 0.4,
+    "shape": "zone",
+    "size": 2,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It leans over the team and rains there. Walk out. The rain comes along for four seconds."
+   }
+  ],
+  "trick": "Its rain follows the team for four seconds. Tap the ground behind the enemies and walk through them: the rain makes them slow too.",
+  "drop": "common"
+ },
+ {
+  "id": "hushmoss",
+  "name": "Hushmoss",
+  "force": "Echo",
+  "role": "Defender",
+  "size": "medium",
+  "look": "A round stone with a very thick coat of deep green moss, like a chair that nobody can resist. Two small white flowers sit where eyes would be. Four short stone feet.",
+  "story": "The Old Helm was once full of noise. When the builders left, the moss moved in and learned to love the quiet. Now it puts itself in front of everything that makes a sound.",
+  "personality": "Says \"shh\" before it hits you. Means it kindly.",
+  "stats": {
+   "hp": 1.5,
+   "attack": 0.7,
+   "defence": 1.35,
+   "speed": 1.3,
+   "poise": 95
+  },
+  "attacks": [
+   {
+    "name": "Shh",
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 1.8,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "A soft and very heavy push."
+   },
+   {
+    "name": "Lie Down",
+    "warn": 60,
+    "factor": 1.2,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It falls forward and stays there for a moment. It is comfortable."
+   }
+  ],
+  "trick": "Hits on its face side sink into the moss. It walks in front of its friends. Tap the ground behind it, or wait until it lies down.",
+  "drop": "common"
+ },
+ {
+  "id": "northling",
+  "name": "Northling",
+  "force": "Iron",
+  "role": "Shooter",
+  "size": "small",
+  "look": "An old brass compass as big as a plate on one thin leg, like a bird. Under the glass one red needle, which is also its eye. Green rust on the rim.",
+  "story": "The builders threw away every compass that did not agree with the others. The compasses remember this. Each of them still knows exactly where north is, and all of them are wrong.",
+  "personality": "Turns its back to other Northlings, because they are wrong.",
+  "stats": {
+   "hp": 0.55,
+   "attack": 0.95,
+   "defence": 0.7,
+   "speed": 2.6,
+   "poise": 24
+  },
+  "attacks": [
+   {
+    "name": "Point Made",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The needle flies out in a straight line and jumps back."
+   },
+   {
+    "name": "Spin",
+    "warn": 51,
+    "factor": 0.8,
+    "shape": "ring",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It has lost north for a moment. The needle hits everyone around."
+   }
+  ],
+  "trick": "The needle always points at the hero that it will shoot next. It is honest about that. Two of them never point at the same hero. The needle that shakes gets the next star.",
+  "drop": "common"
+ },
+ {
+  "id": "hardaport",
+  "name": "Hardaport",
+  "force": "Iron",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A tall block of rusty rudder gear with a wooden ship's wheel as a head and two thick beam arms. One orange lamp in the middle of the wheel. It leans to the left.",
+  "story": "It moved the rudder of the first isle that ever turned. The order was \"hard to port\". Then everybody went home for the winter. Nobody gave a second order.",
+  "personality": "Can only turn left. Has made peace with it.",
+  "stats": {
+   "hp": 1.9,
+   "attack": 1.35,
+   "defence": 1.1,
+   "speed": 1.2,
+   "poise": 115
+  },
+  "attacks": [
+   {
+    "name": "Beam Swing",
+    "warn": 57,
+    "factor": 1.6,
+    "shape": "arc",
+    "size": 2.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A slow swing from right to left. Always from right to left."
+   },
+   {
+    "name": "Full Rudder",
+    "warn": 66,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.4,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "It turns once around itself. To the left."
+   }
+  ],
+  "trick": "It can only turn left. Tap the ground on its right side, and it needs a full circle to find the team again.",
+  "drop": "common"
+ },
+ {
+  "id": "oddglove",
+  "name": "Oddglove",
+  "force": "Echo",
+  "role": "Fast disruptor",
+  "size": "small",
+  "look": "A single lost work glove of brown leather that runs on its fingers like a small animal. A button on the back is its eye. A name is stitched inside, half gone.",
+  "story": "Everybody drops one glove. Nobody ever drops two. So the clouds are full of gloves that look for the other one, and they check every hand that they meet.",
+  "personality": "Tries your hand on for size. Seems sad each time.",
+  "stats": {
+   "hp": 0.45,
+   "attack": 0.75,
+   "defence": 0.55,
+   "speed": 4.4,
+   "poise": 16
+  },
+  "attacks": [
+   {
+    "name": "Is It You",
+    "warn": 36,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It jumps and grabs a wrist for a moment."
+   },
+   {
+    "name": "Clap",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Only as a pair. Both gloves clap once, and it is loud."
+   }
+  ],
+  "trick": "When two come close, they hold hands. The pair hits harder, but one skill on the pair makes both leave together, happy. Beat them one by one, or let them meet. You choose.",
+  "drop": "common"
+ },
+ {
+  "id": "knocker",
+  "name": "Knocker",
+  "force": "Iron",
+  "role": "Defender",
+  "size": "medium",
+  "look": "A lost house door in faded blue paint that walks on its two lower corners. A brass knocker for a nose, a letter slot for a mouth. Two eyes look out when it opens.",
+  "story": "It fell from a house with bad hinges. A door without a house still does what doors do. It stays shut, and it wants to know who is there.",
+  "personality": "Opens a little to see who hit it. This is always a mistake.",
+  "stats": {
+   "hp": 1.45,
+   "attack": 0.95,
+   "defence": 1.3,
+   "speed": 1.8,
+   "poise": 85
+  },
+  "attacks": [
+   {
+    "name": "Slam",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 1.8,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It opens wide and shuts on you."
+   },
+   {
+    "name": "Fall Flat",
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It falls forward on its face like a drawbridge."
+   }
+  ],
+  "trick": "Shut, it takes almost no damage from in front. Turn the front to its Slam in time, and it opens to look. Then everybody hits the inside.",
+  "drop": "common"
+ },
+ {
+  "id": "forkling",
+  "name": "Forkling",
+  "force": "Storm",
+  "role": "Trapper",
+  "size": "small",
+  "look": "A small fork of white-violet lightning that walks on its two points like a pair of measuring dividers. Where the two lines meet sits one round bright eye.",
+  "story": "Young lightning that has not found its way down yet. It walks along the chains and measures them. When two of them meet, they compare results, loudly.",
+  "personality": "Counts its steps. Starts again from one if you interrupt it.",
+  "stats": {
+   "hp": 0.55,
+   "attack": 0.95,
+   "defence": 0.5,
+   "speed": 3.0,
+   "poise": 20
+  },
+  "attacks": [
+   {
+    "name": "Two Points",
+    "warn": 40,
+    "factor": 1.0,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It steps on you with both points."
+   },
+   {
+    "name": "Compare",
+    "warn": 57,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "A bright line jumps between two Forklings. Do not stand between them."
+   }
+  ],
+  "trick": "Two Forklings make a line of light between them. The line hurts enemies too. Walk so that a big enemy stands in the middle.",
+  "drop": "common"
+ },
+ {
+  "id": "washtide",
+  "name": "Washtide",
+  "force": "Frost",
+  "role": "Helper",
+  "size": "medium",
+  "look": "A bowl of rock with clear green water in it, carried by five orange starfish legs. One pearl floats in the middle and looks at you. Small shells rattle on the rim.",
+  "story": "It is a tide pool from Anchor Deep. Nobody ever came to swim, so it learned to walk. It washes everything that it finds, friend or guest, and it is very thorough.",
+  "personality": "Cleans behind your ears in the middle of a fight.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 0.5,
+   "defence": 0.8,
+   "speed": 1.9,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "Wash Up",
+    "warn": 51,
+    "factor": 0.0,
+    "shape": "circle",
+    "size": 2.5,
+    "answer": "either",
+    "effect": "none",
+    "text": "A splash that heals everyone who stands in it. Heroes too."
+   },
+   {
+    "name": "Rinse",
+    "warn": 45,
+    "factor": 0.8,
+    "shape": "cone",
+    "size": 3,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "A cold jet for guests who will not hold still."
+   }
+  ],
+  "trick": "Its splash heals anybody. Tap it first to stop the healing, or leave it alone, stand the team in the splash and take a bath with the enemies.",
+  "drop": "common"
+ },
+ {
+  "id": "sinker",
+  "name": "Sinker",
+  "force": "Frost",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A ball of dark blue deep water, as big as a barrel, with a grey lead weight inside and one pale light. It floats slowly upwards and then drops. Eyes: the light.",
+  "story": "The builders measured the sea with weights on a line. The lines are gone. The weights still go up and down, because somebody will surely want to know how deep it is.",
+  "personality": "Says a number each time it lands. The number is always the same.",
+  "stats": {
+   "hp": 1.6,
+   "attack": 1.3,
+   "defence": 0.9,
+   "speed": 1.0,
+   "poise": 100
+  },
+  "attacks": [
+   {
+    "name": "Sound the Deep",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.4,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It rises out of the picture. Its shadow grows on the floor. Then it drops."
+   },
+   {
+    "name": "Heavy Splash",
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "ring",
+    "size": 3,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "The water runs outwards in one low wave."
+   }
+  ],
+  "trick": "Its shadow follows the team, and heavy things break under it. Walk to its own friends, wait for the red floor and walk out. It leaves a deep puddle that makes everyone slow.",
+  "drop": "common"
+ }
+]

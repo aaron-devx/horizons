@@ -1,0 +1,650 @@
+{
+ "lobby": {
+  "sec": 72.0,
+  "loop": true,
+  "lufs": -16.1,
+  "bytes": 632637
+ },
+ "quay": {
+  "sec": 56.0,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 455085
+ },
+ "field": {
+  "sec": 54.339625,
+  "loop": true,
+  "lufs": -16.1,
+  "bytes": 465849
+ },
+ "cave": {
+  "sec": 56.0,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 455085
+ },
+ "fight": {
+  "sec": 61.714281,
+  "loop": true,
+  "lufs": -14.1,
+  "bytes": 582381
+ },
+ "boss": {
+  "sec": 70.0,
+  "loop": true,
+  "lufs": -14.1,
+  "bytes": 596817
+ },
+ "sad": {
+  "sec": 46.4,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 378477
+ },
+ "calm": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 391149
+ },
+ "summon": {
+  "sec": 24.0,
+  "loop": true,
+  "lufs": -16.6,
+  "bytes": 199053
+ },
+ "win": {
+  "sec": 7.914281,
+  "loop": false,
+  "lufs": -15.1,
+  "bytes": 72261
+ },
+ "lose": {
+  "sec": 10.971438,
+  "loop": false,
+  "lufs": -17.1,
+  "bytes": 93357
+ },
+ "wood": {
+  "sec": 70.434781,
+  "loop": true,
+  "lufs": -16.6,
+  "bytes": 570573
+ },
+ "updraft": {
+  "sec": 56.842094,
+  "loop": true,
+  "lufs": -14.6,
+  "bytes": 477765
+ },
+ "updraft2": {
+  "sec": 56.842094,
+  "loop": true,
+  "lufs": -14.1,
+  "bytes": 511353
+ },
+ "low": {
+  "sec": 63.072,
+  "loop": true,
+  "lufs": -16.6,
+  "bytes": 511821
+ },
+ "ballast": {
+  "sec": 62.608688,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 508077
+ },
+ "mill": {
+  "sec": 61.056,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 495693
+ },
+ "snarl": {
+  "sec": 53.2,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 459837
+ },
+ "snarl2": {
+  "sec": 53.2,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 477945
+ },
+ "cliffs": {
+  "sec": 72.704,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 588717
+ },
+ "keech": {
+  "sec": 31.168844,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 270477
+ },
+ "keech2": {
+  "sec": 31.168844,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 284229
+ },
+ "ink": {
+  "sec": 67.072,
+  "loop": true,
+  "lufs": -16.5,
+  "bytes": 543789
+ },
+ "queue": {
+  "sec": 45.0,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 385605
+ },
+ "queue2": {
+  "sec": 45.0,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 406197
+ },
+ "paper": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -16.7,
+  "bytes": 391149
+ },
+ "letters": {
+  "sec": 55.68,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 452493
+ },
+ "stag": {
+  "sec": 43.636375,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 371997
+ },
+ "stag2": {
+  "sec": 43.636375,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 391257
+ },
+ "rain": {
+  "sec": 60.928,
+  "loop": true,
+  "lufs": -16.9,
+  "bytes": 494541
+ },
+ "terrace": {
+  "sec": 53.568,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 435789
+ },
+ "letters8": {
+  "sec": 45.056,
+  "loop": true,
+  "lufs": -17.7,
+  "bytes": 317565
+ },
+ "march8": {
+  "sec": 43.2,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 368757
+ },
+ "toll": {
+  "sec": 55.384625,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 471357
+ },
+ "toll2": {
+  "sec": 55.384625,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 498537
+ },
+ "archive": {
+  "sec": 46.256,
+  "loop": true,
+  "lufs": -16.5,
+  "bytes": 377325
+ },
+ "index": {
+  "sec": 51.428562,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 439929
+ },
+ "index2": {
+  "sec": 51.428562,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 462249
+ },
+ "struck": {
+  "sec": 59.136,
+  "loop": true,
+  "lufs": -16.7,
+  "bytes": 480141
+ },
+ "roofs": {
+  "sec": 55.808,
+  "loop": true,
+  "lufs": -15.5,
+  "bytes": 453645
+ },
+ "crail": {
+  "sec": 45.6,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 391113
+ },
+ "crail2": {
+  "sec": 45.6,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 411849
+ },
+ "sails": {
+  "sec": 48.96,
+  "loop": true,
+  "lufs": -15.9,
+  "bytes": 398925
+ },
+ "lamps": {
+  "sec": 57.96,
+  "loop": true,
+  "lufs": -16.7,
+  "bytes": 470925
+ },
+ "mainsail": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 361485
+ },
+ "mainsail2": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 379989
+ },
+ "masts": {
+  "sec": 47.36,
+  "loop": true,
+  "lufs": -15.9,
+  "bytes": 385965
+ },
+ "nightmasts": {
+  "sec": 61.92,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 502605
+ },
+ "lookout": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -14.7,
+  "bytes": 359757
+ },
+ "lookout2": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 380925
+ },
+ "reef": {
+  "sec": 48.64,
+  "loop": true,
+  "lufs": -16.0,
+  "bytes": 396333
+ },
+ "moss": {
+  "sec": 60.48,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 491085
+ },
+ "tuesday": {
+  "sec": 43.776,
+  "loop": true,
+  "lufs": -15.3,
+  "bytes": 357453
+ },
+ "heldnote": {
+  "sec": 43.52,
+  "loop": true,
+  "lufs": -14.8,
+  "bytes": 367173
+ },
+ "heldnote2": {
+  "sec": 43.52,
+  "loop": true,
+  "lufs": -14.3,
+  "bytes": 389025
+ },
+ "promise": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -16.5,
+  "bytes": 391149
+ },
+ "sleepers": {
+  "sec": 53.28,
+  "loop": true,
+  "lufs": -17.5,
+  "bytes": 433485
+ },
+ "courses": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -15.7,
+  "bytes": 345069
+ },
+ "sixty": {
+  "sec": 48.96,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 417285
+ },
+ "sixty2": {
+  "sec": 48.96,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 437337
+ },
+ "hour": {
+  "sec": 64.0,
+  "loop": true,
+  "lufs": -15.9,
+  "bytes": 519021
+ },
+ "lowdecks": {
+  "sec": 64.0,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 519021
+ },
+ "firstcut": {
+  "sec": 44.8,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 365517
+ },
+ "saveyour": {
+  "sec": 50.4,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 410445
+ },
+ "chainwright": {
+  "sec": 75.0,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 633141
+ },
+ "chainwright2": {
+  "sec": 75.0,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 666585
+ },
+ "coldroad": {
+  "sec": 60.16,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 450729
+ },
+ "soup": {
+  "sec": 49.536,
+  "loop": true,
+  "lufs": -16.1,
+  "bytes": 403533
+ },
+ "whisper": {
+  "sec": 51.84,
+  "loop": true,
+  "lufs": -17.5,
+  "bytes": 350937
+ },
+ "nine": {
+  "sec": 47.52,
+  "loop": true,
+  "lufs": -15.1,
+  "bytes": 387405
+ },
+ "plough": {
+  "sec": 64.0,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 540765
+ },
+ "plough2": {
+  "sec": 64.0,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 571473
+ },
+ "minesong": {
+  "sec": 60.16,
+  "loop": true,
+  "lufs": -16.5,
+  "bytes": 454509
+ },
+ "tubs": {
+  "sec": 49.92,
+  "loop": true,
+  "lufs": -15.5,
+  "bytes": 406413
+ },
+ "seam": {
+  "sec": 53.76,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 365445
+ },
+ "roundtrip": {
+  "sec": 44.8,
+  "loop": true,
+  "lufs": -15.1,
+  "bytes": 365517
+ },
+ "canary": {
+  "sec": 60.952375,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 516933
+ },
+ "canary2": {
+  "sec": 60.952375,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 543141
+ },
+ "bricksong": {
+  "sec": 52.8,
+  "loop": true,
+  "lufs": -16.7,
+  "bytes": 376605
+ },
+ "catchwork": {
+  "sec": 44.8,
+  "loop": true,
+  "lufs": -15.1,
+  "bytes": 365517
+ },
+ "monday": {
+  "sec": 42.24,
+  "loop": true,
+  "lufs": -15.9,
+  "bytes": 322641
+ },
+ "bedfour": {
+  "sec": 40.8,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 333549
+ },
+ "overtime": {
+  "sec": 55.652187,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 476577
+ },
+ "overtime2": {
+  "sec": 55.652187,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 498789
+ },
+ "leftstair": {
+  "sec": 45.6,
+  "loop": true,
+  "lufs": -16.2,
+  "bytes": 335781
+ },
+ "fourteen": {
+  "sec": 43.4,
+  "loop": true,
+  "lufs": -15.5,
+  "bytes": 354285
+ },
+ "notches": {
+  "sec": 43.2,
+  "loop": true,
+  "lufs": -17.1,
+  "bytes": 321993
+ },
+ "grindstone": {
+  "sec": 43.2,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 352845
+ },
+ "sisters": {
+  "sec": 46.4,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 400401
+ },
+ "sisters2": {
+  "sec": 46.4,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 417393
+ },
+ "drumhall": {
+  "sec": 54.4,
+  "loop": true,
+  "lufs": -15.3,
+  "bytes": 411165
+ },
+ "readaloud": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -16.1,
+  "bytes": 359217
+ },
+ "signatures": {
+  "sec": 48.64,
+  "loop": true,
+  "lufs": -16.1,
+  "bytes": 344061
+ },
+ "hushed": {
+  "sec": 43.2,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 352845
+ },
+ "winchqueen": {
+  "sec": 45.6,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 386397
+ },
+ "winchqueen2": {
+  "sec": 45.6,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 408861
+ },
+ "slackwater": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -15.9,
+  "bytes": 358857
+ },
+ "untilnoon": {
+  "sec": 51.2,
+  "loop": true,
+  "lufs": -15.7,
+  "bytes": 386721
+ },
+ "flockmoves": {
+  "sec": 43.2,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 360801
+ },
+ "sayhello": {
+  "sec": 48.0,
+  "loop": true,
+  "lufs": -15.0,
+  "bytes": 374877
+ },
+ "eveningcount": {
+  "sec": 54.4,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 446373
+ },
+ "eveningcount2": {
+  "sec": 54.4,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 482157
+ },
+ "oldhelm": {
+  "sec": 49.2,
+  "loop": true,
+  "lufs": -16.5,
+  "bytes": 367821
+ },
+ "threedegrees": {
+  "sec": 43.84,
+  "loop": true,
+  "lufs": -15.1,
+  "bytes": 363501
+ },
+ "keptwarm": {
+  "sec": 49.2,
+  "loop": true,
+  "lufs": -16.3,
+  "bytes": 370521
+ },
+ "wrongway": {
+  "sec": 46.4,
+  "loop": true,
+  "lufs": -15.1,
+  "bytes": 378477
+ },
+ "captainsminute": {
+  "sec": 49.536,
+  "loop": true,
+  "lufs": -14.9,
+  "bytes": 408933
+ },
+ "captainsminute2": {
+  "sec": 49.536,
+  "loop": true,
+  "lufs": -14.5,
+  "bytes": 444177
+ }
+}

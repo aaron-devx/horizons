@@ -1,0 +1,669 @@
+[
+ {
+  "id": "faithful_plough",
+  "name": "The Faithful Plough",
+  "title": "It keeps the road open",
+  "chapter": 16,
+  "force": "Frost",
+  "size": "huge",
+  "look": "A tall old snow engine. Its front is one huge iron wedge, polished bright by thirty winters, with a dent like a chin. Above it one round yellow lamp as an eye and a black chimney with a tin hat. Four spiked wheels, icicles like a beard, a small order plate on its chest.",
+  "story": "Thirty years ago, after a strike that looked lost, twenty families walked out of Quench over the Slag Road. That evening somebody went to the Plough and gave it a new order: keep the road open until they come back. It has done this every day since, before breakfast. It is good at its work. It pushes away the snow, the stones, the drifts, and everything else that is on the road. That includes people. Now and then somebody did come, and each time the Plough put them politely into a snow bank and drove on to look for them. In the evening it stands at the gate, turns its lamp down the road and counts. It has never had to learn a number above none.",
+  "personality": "Loyal, punctual and short-sighted. It says good morning to the marker poles, by number.",
+  "holds": "A road for people who left, so clean that nobody has ever been able to walk on it.",
+  "rest": "Otta walks up the middle of the road, right into the light, and puts her hand on the cold blade. The lamp goes down to her face and stays there. It asks if she came back. She says that she stopped for bread. \"ONE,\" says the Plough. Then the patrol shouts, and it counts to seven. It drives to the side, for the first time, and parks. It is very crooked. The snow begins to fall on the road, and nobody minds.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.05,
+   "defence": 1.15,
+   "speed": 2.6,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "Before Breakfast",
+    "from": 100,
+    "to": 65,
+    "text": "It drives up and down the road in straight lines and turns slowly at each end. Beside the road you are safe, but you cannot reach it there."
+   },
+   {
+    "name": "Fresh Snow",
+    "from": 65,
+    "to": 30,
+    "text": "It begins to snow, and that is an insult. It clears in circles, throws snow at both sides and has no more pause before a turn."
+   },
+   {
+    "name": "Nobody Came",
+    "from": 30,
+    "to": 0,
+    "text": "Its lamp flickers. It stops looking for snow and looks for faces, and it pushes each one away before it can see who it is."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Clear Ahead",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 2.0,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 110,
+    "text": "The lamp gets bright, the whole road goes red, and it comes. Walk off the road. It needs a long time to stop."
+   },
+   {
+    "name": "Blade Down",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "It lifts the wedge and lets it fall. Turn the front to it in time, and the bow holds it up. Now you can see the wheels."
+   },
+   {
+    "name": "To the Side, Please",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 45,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "slow",
+    "opening": 50,
+    "text": "It throws the snow of the whole morning to one side, and you stand there. Turn the front to the snow."
+   },
+   {
+    "name": "Turning Place",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 130,
+    "text": "It spins once on the spot, with the wedge out. After that it is dizzy and points the wrong way."
+   },
+   {
+    "name": "Good Morning",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 70,
+    "text": "The horn. It has said good morning to an empty valley ten thousand times, and it has never been so loud."
+   }
+  ],
+  "arena": "The round turning place in front of the shut gate of Quench. The road crosses it from side to side, clean and black. Beside it lies deep snow, which is safe but slow. Four wooden chocks hang on the gate post.",
+  "party_trick": "Its lamp follows the team on the road. Tap the gate post, and each hero takes a chock. Then stand on the road and turn the front to Blade Down in time. The wedge stays up, four chocks go under four wheels, and it stands still for five seconds.",
+  "lines": {
+   "start": "ROAD OPEN. PLEASE CLEAR THE ROAD FOR THE PEOPLE.",
+   "phase2": "SNOW. AGAIN. THEY COULD BE HERE ANY MINUTE.",
+   "phase3": "NOBODY. NOBODY. LOOK AGAIN. NOBODY.",
+   "end": "SEVEN. ENOUGH."
+  },
+  "reward": "3 blue frost, 10 wicks, coins. The gate of Quench opens, and the Slag Road is a road for people. The Plough now clears it after breakfast.",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Plough Plate"], "when": "first win"}
+ },
+ {
+  "id": "iron_canary",
+  "name": "The Iron Canary",
+  "title": "The alarm bird of Coldlink Mine",
+  "chapter": 17,
+  "force": "Echo",
+  "size": "huge",
+  "look": "A round iron bird as big as a hay cart, once painted yellow, now half rust. Its beak opens in four parts like a flower, and inside sits a brass siren. Short wings like window shutters. Two worried black glass eyes. On one leg hangs a small brass tag. An open cage behind it.",
+  "story": "Small birds used to warn the miners of gas, and they died of it. The miners of Coldlink did not like that. So they put money together and built one of iron, and they loved it like a pet. It got a tag for the board, like everybody. Twelve years ago it smelled gas and sang, and forty-one people came out alive. The gas was gone by evening. But forty-two tags had gone down that morning and only forty-one came up. So the bird sings on. One is still down there, and it will not stop until that one is safe. Its song shakes the roof. In twelve years it has brought down half of the mine that it wants to save.",
+  "personality": "Loud, kind and out of its mind with worry. It checks that you wear a helmet.",
+  "holds": "An alarm for the last person who is still in the mine. It has never looked at its own leg.",
+  "rest": "Teo turns the tag to the light. Number forty-two. The missing one is the bird. Brisa sends for a cart, and nine people push it up to the lift and out of the gate. It has never seen the sky. It asks what the white stuff is. Isak shouts the two words that he has kept for twelve years: \"ALL CLEAR!\" The beak closes. After a while it tries one small note, just to see how that is. Nothing falls down.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.05,
+   "defence": 0.95,
+   "speed": 1.8,
+   "poise": 0.9
+  },
+  "phases": [
+   {
+    "name": "First Warning",
+    "from": 100,
+    "to": 65,
+    "text": "It stands between you and the deep part of the mine. Every blow pushes you one step nearer to the lift."
+   },
+   {
+    "name": "Everybody Out",
+    "from": 65,
+    "to": 30,
+    "text": "It sings without a pause. The roof comes down in striped fields, always behind you, never between you and the door."
+   },
+   {
+    "name": "Who Is Late",
+    "from": 30,
+    "to": 0,
+    "text": "It runs through the chamber and looks under every stone. It sings in short, high cries, and it is hoarse."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Two Notes",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "The star shines on the bird, then on the wall behind you, where the echo comes back. Turn to the bird, then turn round. The bird has never had an answer, and stops to listen."
+   },
+   {
+    "name": "The Roof Listens",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 90,
+    "text": "Striped fields shine on the floor, then the roof falls there. The way to the lift always stays free."
+   },
+   {
+    "name": "Move Along",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 50,
+    "text": "It beats its shutter wings and blows everybody towards the lift. Turn the front to the wind if you want to stay."
+   },
+   {
+    "name": "Under My Wing",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 100,
+    "text": "It falls on somebody to protect that person from gas. There is no gas, only the weight. Walk out, and it lands with one leg in the air. Something shines on it."
+   },
+   {
+    "name": "Get Up, Get Up",
+    "phases": [
+     3
+    ],
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 80,
+    "text": "Three fast pecks. It thinks that you have fallen asleep in the gas. Keep the front on it, and it sees that you are awake."
+   }
+  ],
+  "arena": "A round chamber at the foot of the main shaft. Forty-two empty lamp hooks on the wall. The lift stands behind the party with its door open, and no stone falls there. The further you go in, the more of the roof hangs loose.",
+  "party_trick": "Do what the bird wants: tap the lift. When all four heroes stand inside, it believes that everybody is out. It counts, forty, forty-one, and lifts its leg to count on its toes. For five seconds it is open. Then it remembers that one is missing, and it must sing again before it counts again.",
+  "lines": {
+   "start": "GAS! GAS! EVERYBODY OUT! TAKE YOUR LUNCH WITH YOU!",
+   "phase2": "FORTY-ONE OUT. ONE IN. I AM NOT LEAVING.",
+   "phase3": "WHO IS LATE? PLEASE. WHO IS LATE?",
+   "end": "FORTY-TWO. ...OUT."
+  },
+  "reward": "3 blue frost, 10 wicks, coins. The mine opens again. The last line of the song wall gets its words, and the ship gets a small brass tag.",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Quiet Canary"], "when": "first win"}
+ },
+ {
+  "id": "overtime",
+  "name": "Overtime",
+  "title": "The one who never ends the shift",
+  "chapter": 18,
+  "force": "Ember",
+  "size": "huge",
+  "look": "A forge that stands on two legs, as tall as a house. A furnace with bars is its chest, orange light inside. Left arm a steam hammer, right arm long black tongs. Two round lamp eyes. A big brass whistle on a chain, held shut in its fist. A tin lunch box on its belt.",
+  "story": "The Chainworks built it forty-five years ago, to help on the night shift. On its first day it worked beside three hundred people, and they gave it a lunch box as a joke. Then the whistle blew. Everybody put on a coat and went home. The youngest smith put out the lamp. Overtime stood in the dark until morning and did not know if anybody would ever come back. Since that night it has never let the great whistle go. The people found a small whistle and left by the side door. Now the order says that only the great whistle counts. So for five days nobody has left, and the hall is loud and bright all night. It is the best week of its life.",
+  "personality": "Hard-working, proud and terrified of silence. Praises everybody by name, to keep them there.",
+  "holds": "The great whistle, shut tight in its fist. As long as it does not blow, nobody goes home.",
+  "rest": "Its hammer sinks. It asks what happens after the shift, and it already knows. Then Ida, nine years old, shouts good night, see you tomorrow. Nobody ever told it that there is a tomorrow. Three hundred people take their coats and say it too, one after another, at the door. Overtime opens its fist and blows the whistle, long and low. Roald puts bread in the lunch box. Teo stays with it, and one lamp stays on.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 1.0,
+   "poise": 1.15
+  },
+  "phases": [
+   {
+    "name": "Day Shift",
+    "from": 100,
+    "to": 65,
+    "text": "It works in a calm beat, hammer, tongs, hammer. You are new here, and it shows you how things are done."
+   },
+   {
+    "name": "Late Shift",
+    "from": 65,
+    "to": 30,
+    "text": "It sees that people are getting tired and turns up the fire. The places where someone could rest begin to glow."
+   },
+   {
+    "name": "Double Time",
+    "from": 30,
+    "to": 0,
+    "text": "It hears the quiet anvils. Now it does the work of all three hundred alone, twice as fast, so that nobody will notice how quiet it is."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Next Piece",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.8,
+    "shape": "circle",
+    "size": 2.6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "The steam hammer comes down on the hero in front. Turn the front to it in time beside an anvil, and the block rings like a bell. The smiths around you put down their tools."
+   },
+   {
+    "name": "Hold This",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 80,
+    "text": "The tongs shoot out along a red line and offer you a job, quite hard. Stand in front of the big door and walk out in time, and they grab the door handle."
+   },
+   {
+    "name": "Good Work Everybody",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "burn",
+    "opening": 60,
+    "text": "It opens its chest and laughs, and the sparks fly out in front."
+   },
+   {
+    "name": "No Chairs",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "burn",
+    "opening": 100,
+    "text": "The floor glows where the team stood for the longest time. Whoever wants to rest must find a new place."
+   },
+   {
+    "name": "Left, Right, Left",
+    "phases": [
+     3
+    ],
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 150,
+    "text": "Three fast blows in the beat of the forge. Keep the front on it for all three. After the third one it is out of breath and looks at the door."
+   },
+   {
+    "name": "Not Yet",
+    "phases": [
+     3
+    ],
+    "warn": 60,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 7,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 70,
+    "text": "Steam escapes through its fingers, and the whistle almost sounds. The whole hall looks up."
+   }
+  ],
+  "arena": "The main forge. Twelve anvils in two rows, with a crowd of smiths around each of them. Hot links hang from the roof and give light. At the far end is the big door to the street, and through the gap you can see that it is evening.",
+  "party_trick": "Each turn in time beside the anvils makes four anvils quiet, and the smiths there sit down. Three turns, and its own hammer is the only sound. Lead the red line of the tongs to the big door: they grab the handle and pull it open a hand wide. For five seconds Overtime is stuck and has to look at the evening.",
+  "lines": {
+   "start": "WELCOME! TAKE A HAMMER! THERE IS SO MUCH TO DO!",
+   "phase2": "TIRED? NO, NO. LOOK. IT IS STILL MONDAY.",
+   "phase3": "I CAN DO YOUR PART. STAY. I WILL DO ALL THE PARTS.",
+   "end": "SHIFT OVER. ...SEE YOU TOMORROW?"
+  },
+  "reward": "3 blue frost, 10 wicks, coins. The evening belongs to the town again. One worker always stays for an hour and plays cards with it. It cheats, badly.",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Night Shift Lamp"], "when": "first win"}
+ },
+ {
+  "id": "isaura_great_shears",
+  "name": "Isaura and the Great Shears",
+  "title": "The Chainwright",
+  "chapter": 19,
+  "force": "Iron",
+  "size": "huge",
+  "look": "Isaura: 33, brown skin, long indigo plait, grey at the temples, rust-red work coat, mask down at her neck, bare scarred right hand. She holds Ebb, a cold chisel taller than she is. Behind her two blades as long as ships rise into the night like a gate, moved by eight chains.",
+  "story": "Isaura Vantar measured the chains for the Registry, and her numbers said that the chains feed the storm. The Registry struck out her name, so that the numbers would have no owner. Then she fell from Hawser, and the Loosed caught her in a net. For ten years she has checked her sums again and again, and she has never found a mistake. She believes that the isles cannot steer. So she will cut the ring that joins all five chains. The high isles will fly free. The low ones will fall, and she has the number of the people on them scratched in tin. She has not said that number aloud to anybody. She knows exactly who lives on the lowest isle.",
+  "personality": "Exact, dry, honest to the point of pain. She marks each cut in chalk, so that nobody is hurt by surprise.",
+  "holds": "Fourteen tin plates of numbers. They were the only thing in ten years that stayed with her.",
+  "rest": "Nobody strikes a last blow. Brisa puts Breakwater between the blades, and it does not break. \"That is rudder iron,\" says Isaura. \"Who has a rudder?\" Brisa checks fourteen tin plates by lamplight until morning. The numbers are correct. Otta puts one pot on the ring, because it is flat. Without a word, Brisa pushes her carrots to her sister's side. She has done that since she was four.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.1,
+   "defence": 0.95,
+   "speed": 3.4,
+   "poise": 1.0
+  },
+  "phases": [
+   {
+    "name": "Measure Twice",
+    "from": 100,
+    "to": 65,
+    "text": "Isaura fights alone with the chisel, calmly, and gives you time to go home. The great blades hang open above her."
+   },
+   {
+    "name": "Cut Once",
+    "from": 65,
+    "to": 30,
+    "text": "She takes the reins. The blades come down along her chalk lines, and the whole top of the tower leans with them."
+   },
+   {
+    "name": "Both Right",
+    "from": 30,
+    "to": 0,
+    "text": "The Shears close and do not listen any more. Isaura hangs on the reins behind you and tries to stop them. From here the health bar is theirs. Tap the great bolt, and not your sister."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Clean Cut, Twice",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2.8,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 70,
+    "text": "Two blows with the edge of Ebb on the same place. The second one is exactly as strong as the first. Turn the front to her once, and keep it there."
+   },
+   {
+    "name": "Cut Once",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 2.2,
+    "shape": "line",
+    "size": 10,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 140,
+    "text": "A chalk line, then a blade as long as a ship comes down on it and sticks. Walk out on her side to hit her, or on the far side to hide behind it. In the last part nobody draws the line. It is only red."
+   },
+   {
+    "name": "Let Go",
+    "phases": [
+     2
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "She hooks a tight chain, leans back and cuts it. The loose end whips from her straight at you. Turn the front to her."
+   },
+   {
+    "name": "The Low Side",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.3,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 90,
+    "text": "The floor drops on one side for three seconds. Red stripes show which half of the tower will be the low one."
+   },
+   {
+    "name": "Fourteen Plates",
+    "phases": [
+     1
+    ],
+    "warn": 48,
+    "factor": 0.9,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "She throws her tin plates, one after the other. The bow stops them all, and has to look at the numbers."
+   },
+   {
+    "name": "Closing",
+    "phases": [
+     3
+    ],
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 160,
+    "text": "The star shines on the great bolt. Stand between the blades and turn the front to it in time. The bow holds the Shears open. If not, they meet with one long note that hits everybody."
+   }
+  ],
+  "arena": "The round open top of the tower, at night, with snow in the wind. In the middle lies the great ring, as wide as a market place. Five chains run away from it over the edge, one to each isle. A blade stands on both sides. Where they meet sits the great bolt, as big as a cart wheel.",
+  "party_trick": "Each chalk line asks where you want to stand. On Isaura's side you can hit her. On the far side the blade is a wall, and her cuts stop there. At the end, stand between the blades and turn the front to the bolt in time. The bow holds the Shears open for eight seconds, and the others hit the bolt.",
+  "lines": {
+   "start": "You took the left stair. Go home, Bri. I do not want to be right about you.",
+   "phase2": "I have checked it nine hundred times. Show me the mistake. Please.",
+   "phase3": "It does not stop. Brisa, get out from under it!",
+   "end": "You did not hit me. You checked."
+  },
+  "reward": "3 blue frost, 10 wicks, coins. Isaura travels with the party. The second steel glove goes back to its owner.",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Spare Link"], "when": "first win"}
+ },
+ {
+  "id": "winch_queen",
+  "name": "The Winch Queen",
+  "title": "The first drum of the Chainworks",
+  "chapter": 20,
+  "force": "Iron",
+  "size": "huge",
+  "look": "A tall iron drum that stands upright like a lady. Black chain is wound around her like a long wide dress. A narrow iron head without a mouth, two pale blue lamp eyes. Two iron balls on arms turn round her head like earrings and fly out when she is upset. Five chains run from her hem.",
+  "story": "The smiths of Quench made her first, and the Winch King in the same week, from the same iron. He was sent to hold Hawser. She stayed here. One thin line of wire ran between them through the great chain. Each evening she pulled it twice, and that meant: is it tight? Each evening he pulled it once, and that meant: it is tight. It is the longest talk in the isles, three hundred years, and it has only two sentences. Some weeks ago she pulled twice, and nothing came back. She thinks that he has fallen asleep. She thinks that his line is slack. So when Quenby gave the order to pull, she was glad. If she pulls hard enough, she will wake him up.",
+  "personality": "Proud, precise and faithful. She has always been polite to the people who oil her.",
+  "holds": "A line with nobody at the other end, and one question that she has asked every evening.",
+  "rest": "Four drums are still. The fifth runs on. Osric Quenby steps down from the stairs, takes off his white cuffs, puts both hands on the last winch and pulls until it stops. Teo hangs a hook from the King's crown on her line. Brisa tells her that the line is tight and that he is resting. Then she pulls the wire, once. It is not his hand, and the Queen knows it. The two iron balls sink down slowly. It is an answer.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.0,
+   "defence": 1.1,
+   "speed": 1.2,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "Is It Tight?",
+    "from": 100,
+    "to": 65,
+    "text": "She turns slowly, like somebody who dances alone, and pulls the wire twice. Then she looks at the wall and waits. She is sure that he will answer. Nobody answers."
+   },
+   {
+    "name": "Answer Me",
+    "from": 65,
+    "to": 30,
+    "text": "She calls louder. The iron balls fly high, and all five chains move through the hall. Only the drums that got an answer stay quiet."
+   },
+   {
+    "name": "Too Quiet",
+    "from": 30,
+    "to": 0,
+    "text": "She does not wait any more. She pulls everything towards herself, the chains, the floor and you, because what is close cannot fall silent. Only a pull on the wire still stops her."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Two Pulls",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 150,
+    "text": "The wire jumps twice, and the star shines. Stand on the wire and turn the front to her in time: the bow pulls once, and she stops to listen. If nobody answers, the drums turn faster."
+   },
+   {
+    "name": "The Long Dress",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 90,
+    "text": "She turns fast, and the chain around her opens like a dress. The red floor leaves one quiet spot, right beside her. Walk in, not away."
+   },
+   {
+    "name": "Earrings",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "stun",
+    "opening": 70,
+    "text": "The two iron balls fly round the hall, one low and one high, and meet in front of her. Turn the front to her, and the bow stops both."
+   },
+   {
+    "name": "All Five",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "line",
+    "size": 10,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 110,
+    "text": "Five chains rise from the floor and go tight. The red lines show where. A drum that got an answer keeps its chain on the floor."
+   },
+   {
+    "name": "Come Home",
+    "phases": [
+     3
+    ],
+    "warn": 72,
+    "factor": 2.1,
+    "shape": "cone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 180,
+    "text": "She pulls everything in front of her into her arms. Walk to her side. She holds on to the empty air for a long time, and is open."
+   }
+  ],
+  "arena": "The drum hall. Five drums turn in a half circle, one for each isle. One thin silver wire runs from her feet across the floor and into a small hole in the wall. It goes to Hawser. She always looks at that hole. High up is the mouth of the great horn.",
+  "party_trick": "Force does not stop her drums. An answer does. Tap the silver wire, stand on it, and turn the front to her in time when she calls. Each answer makes one drum quiet. Four drums stop like this. The fifth belongs to an order, not to her, and the man who signed it must stop it.",
+  "lines": {
+   "start": "TWO PULLS. IS IT TIGHT, MY KING?",
+   "phase2": "YOU ALWAYS ANSWER. IT IS EVENING. ANSWER ME.",
+   "phase3": "THEN I PULL UNTIL YOU WAKE UP.",
+   "end": "RESTING. GOOD. HE WAS ALWAYS SO TIRED."
+  },
+  "reward": "3 blue frost, 15 wicks, coins, a link from her iron dress, and the storm lens for the lantern. At dusk somebody from Quench pulls her wire once. There is a list for it.",
+  "gear_gift": {"tier": "SSR", "choose": 1, "of": ["And Again", "Stove with Sleeves", "The Other Mitten", "You Know This One"], "when": "first win"}
+ }
+]

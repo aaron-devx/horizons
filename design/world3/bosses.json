@@ -1,0 +1,718 @@
+[
+ {
+  "id": "mainsail",
+  "name": "The Mainsail",
+  "title": "The sail that catches everybody",
+  "chapter": 11,
+  "force": "Wind",
+  "size": "huge",
+  "look": "One sail as big as a field, sewn from sixty old sails: cream, rust, faded blue, tea brown, a striped one from a bath tent. Thick red stitches run across it like veins. It has no face, but two round patches lie where eyes would be. Folds open and close like slow hands.",
+  "story": "Sixty ships came into the cloud with sixty torn sails. Agda Selvage and eleven others sewed the pieces together in nine nights, and this one sail held all the wrecks side by side. In the second winter a boy slipped from a yard in the dark, and the sail caught him. Nobody had told it to. The town cheered, gave it a name and patted it for a week. Since that night it has listened for falling things. It takes cups, cats and everybody who stands too near an edge, and in Tarpaulin everybody stands near an edge. People say that it is warm in there. They also say that nobody has ever climbed out alone.",
+  "personality": "Tender and enormous. It has the patience of a mother and the hearing of a gossip.",
+  "holds": "Every person that it has ever caught. It knows them by their weight, and it cannot sleep while one of them stands outside in the wind.",
+  "rest": "Selma calls the evening count, right under it. Six hundred and eleven voices answer from their decks, one after the other, and the sail hears for the first time that nobody is falling. All its folds open. Agda ties one corner down, the way you tuck in a child. From this evening on the sail is in the count, and it answers with one soft clap.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 0.95,
+   "defence": 0.9,
+   "speed": 2.0,
+   "poise": 1.0
+  },
+  "phases": [
+   {
+    "name": "Half Full",
+    "from": 100,
+    "to": 65,
+    "text": "It breathes slowly. Before each breath one corner shines, and a gust comes from there. Between two breaths it hangs low, and the heroes can reach the stitches."
+   },
+   {
+    "name": "Full Sail",
+    "from": 65,
+    "to": 30,
+    "text": "The wind turns, and the whole floor becomes part of the sail. Waves run through it, and the gusts come from a new corner each time."
+   },
+   {
+    "name": "Nobody Falls",
+    "from": 30,
+    "to": 0,
+    "text": "It is afraid for you now. It tries to catch the whole party at once, and it lets go of the town to do it, so the decks begin to drift."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Corner Snap",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 50,
+    "text": "One corner cracks across the deck like a wet towel. Turn the front to that corner."
+   },
+   {
+    "name": "Fold",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.1,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 80,
+    "text": "A fold comes down over the team. Whoever is still under it sits inside until the others cut the seam. If it has all four, it opens by itself, to count them."
+   },
+   {
+    "name": "Deep Breath",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 60,
+    "factor": 0.6,
+    "shape": "cone",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 100,
+    "text": "A gust sweeps the deck from the corner with the star. With the front turned into it, the team stands firm and sees the open stitches. Without it, everybody flies into a fold."
+   },
+   {
+    "name": "Sixty Patches",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "zone",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 60,
+    "text": "Patches drop flat on the floor like heavy carpets, one after the other, in the order of the ships."
+   },
+   {
+    "name": "The Big Wave",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "A wave runs through the floor from the middle to the edge. Turn the front to the middle, and it parts at the bow like water in front of a ship."
+   },
+   {
+    "name": "All of You",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 1.9,
+    "shape": "circle",
+    "size": 5,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 150,
+    "text": "It opens completely and comes down over the middle. Then it lies there, empty, and feels around for you."
+   }
+  ],
+  "arena": "The round deck in the heart of Tarpaulin. The floor is the lower part of the sail, tied down with rings. People watch from sixty windows and give advice. Washing on a line blows the way of the next gust, a moment before the star shines.",
+  "party_trick": "The sail blows from one corner at a time. Turn the front into the gust: the hero at the bow holds, and the three behind the bow cut the open stitches. A team that stands sideways is carried across the deck, all four together, and wakes up in a fold. It is warm in there.",
+  "lines": {
+   "start": "...hush. Hush. I have you.",
+   "phase2": "So many. So close to the edge. Come in. Come in.",
+   "phase3": "Who is falling? WHO IS FALLING?",
+   "end": "Six hundred... and eleven. Oh. All of them."
+  },
+  "reward": "Double coins, 3 storm glass, 10 Wicks, and the trust of Tarpaulin",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Retired Cutlass"], "when": "first win"}
+ },
+ {
+  "id": "last_lookout",
+  "name": "The Last Lookout",
+  "title": "He still counts the ships",
+  "chapter": 12,
+  "force": "Storm",
+  "size": "huge",
+  "look": "A figure as tall as a ship's mast, with two masts for legs and a yard for shoulders. It wears sixty old coats, one over the other, and the empty sleeves move. Where a head should be, a bunch of brass spyglasses turns in all directions. One white lamp glows in its chest.",
+  "story": "On the night of the storm each ship sent one man up a mast, to look for the others. When a ship was tied up, its man came down. He hung his coat on the highest mast, so that the next one would not freeze. After the sixtieth ship everybody went to bed. Nobody climbed up to tell the coats. So the coats went on looking. The Lookout can see a lamp at forty miles, and it does not see the town at its own feet. Each night it finds sixty lights down there, takes them for ships in trouble, and shouts a safe course to them. The town thinks that this noise is a kind of weather.",
+  "personality": "Alert, hoarse, polite. Reports everything twice. Has not sat down for forty years.",
+  "holds": "The watch. Sixty ships are out there in the dark, and nobody has ever told it that they came home.",
+  "rest": "Brisa climbs up beside it. She takes its longest spyglass and turns it around, so that it shows what is near. It sees a table, a lamp, and a child who will not go to sleep. It looks for a long time. \"They are in,\" says Brisa. \"All sixty. Go to bed.\" It sits down, coat after coat, and the lamp in its chest goes out like the last light in a house.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.05,
+   "defence": 0.95,
+   "speed": 1.4,
+   "poise": 1.05
+  },
+  "phases": [
+   {
+    "name": "Far Sight",
+    "from": 100,
+    "to": 65,
+    "text": "It sees only what is far away, and it takes your team for a ship. It lights a lamp on one mast to guide you in. At its own feet it sees nothing."
+   },
+   {
+    "name": "All Hands Aloft",
+    "from": 65,
+    "to": 30,
+    "text": "The coats climb down and walk around on their own. The masts sway, and the platform leans from one side to the other."
+   },
+   {
+    "name": "Sixty Lights",
+    "from": 30,
+    "to": 0,
+    "text": "It has seen the town. It wants to save the ships, and it throws its own lamps down to show them the way. Between two throws it calls for an answer, and the only answer that it understands is a bow that points at it."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "White Beam",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 60,
+    "text": "The light walks across the platform and stops on the team. Walk out of it, or walk in under the coats, where it cannot look."
+   },
+   {
+    "name": "Long Step",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.6,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 70,
+    "text": "One mast leg lifts and comes down. It has no idea that you are there. It says sorry anyway."
+   },
+   {
+    "name": "Empty Sleeves",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 55,
+    "text": "Ten sleeves swing at once. They have no hands, and it still hurts."
+   },
+   {
+    "name": "Signal Shot",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 9,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 45,
+    "text": "A lamp with a white star lights up on one mast, and three flares fly from it. Turn the front to the lamp, and the Lookout thinks that you follow it. It bends down to wave you in."
+   },
+   {
+    "name": "Coat Watch",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 0.9,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 60,
+    "text": "A coat falls on you from above and hangs on. It only wants you to be warm."
+   },
+   {
+    "name": "SHIP AHOY",
+    "phases": [
+     3
+    ],
+    "warn": 72,
+    "factor": 1.9,
+    "shape": "ring",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 160,
+    "text": "It shouts with everything that it has. Turn the front to it, because a ship that points at you is an answer. Then it is silent and listens, and nothing can make it move."
+   }
+  ],
+  "arena": "The highest platform in the Fleet, four masts with a ladder in the middle. The ladder leads up to nothing. In phase 2 the floor leans, and loose spyglasses roll to the low side. Far below, the lights of Tarpaulin come on one by one.",
+  "party_trick": "From above, four heroes with one in front look like a ship. The Lookout lights a lamp on one mast to guide it. Turn the front to the lamp in time, and it bends down, so that everybody can reach it. Between two lamps, stand at its feet, where it is blind. Only mind the feet.",
+  "lines": {
+   "start": "LIGHTS IN THE DARK! SIXTY OF THEM! HOLD ON DOWN THERE!",
+   "phase2": "ALL HANDS! THEY ARE COMING TOO FAST!",
+   "phase3": "ANSWER ME! WHY DOES NOBODY EVER ANSWER?",
+   "end": "They are... in? Since when?"
+  },
+  "reward": "Double coins, 3 storm glass, 10 Wicks, and the longest spyglass in the sky",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Long Look"], "when": "first win"}
+ },
+ {
+  "id": "held_note",
+  "name": "The Held Note",
+  "title": "Three rows, one breath",
+  "chapter": 13,
+  "force": "Echo",
+  "size": "huge",
+  "look": "Twenty-four singers of grey stone in three curved rows, robes in stone folds, eyes closed, mouths open. A white light glows in each mouth and beats with the note. Moss on their shoulders, small cups of rain in their hands. In front of them an empty round step.",
+  "story": "On the night of the sixty ships the cloud was so thick that no lamp helped. The Listeners climbed up on their reef and sang one note, so that the ships could steer by ear. The choirmaster raised his hand and said: hold it until I close my hand. Ship after ship came past. Then a gust took the choirmaster, and his hand was still open. The singers did not see it, because they sing with their eyes closed. They have held the note for forty years, and each winter the storm has put a thin coat of stone on them. One of them had a small son. He still comes every evening and sits in front of the third row. He has never dared to stand up.",
+  "personality": "Proud and very tired. Each singer thinks that the others can go on, and does not want to be the first.",
+  "holds": "Its breath. It was told to wait for a sign, and it is afraid that a ship is lost if it stops one moment too early.",
+  "rest": "Anselm walks up to the empty step. He is twenty years late, and he knows it. He raises his hand and waits until all the lights look at him. Then he closes it. The note ends. Twenty-four people of stone breathe out, and for a moment the whole reef is warm. In the third row a woman opens her eyes, and somebody who has sat in front of her every evening stands up. In the silence Anselm hears the storm for the first time.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 0.0,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "Hold It",
+    "from": 100,
+    "to": 65,
+    "text": "The three rows sing one after the other: low, middle, high. The mouths of a row shine before it sings. Turn the front to that row in time, and its note breaks."
+   },
+   {
+    "name": "Higher",
+    "from": 65,
+    "to": 30,
+    "text": "The note climbs, and the rows no longer keep their order. The steps shake, and small stones jump in time with the beat."
+   },
+   {
+    "name": "No Breath Left",
+    "from": 30,
+    "to": 0,
+    "text": "The middle row has no voice left, so two rows are enough now. The lights flicker. Between the attacks the note breaks by itself for half a second. Each time they catch it again, and it costs them more."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Low Row",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 8,
+    "answer": "either",
+    "effect": "slow",
+    "opening": 60,
+    "text": "The low voices run along the ground in three straight lines. Turn the front to the row and its note breaks, or walk out of the lines."
+   },
+   {
+    "name": "Middle Row",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 48,
+    "factor": 1.1,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "A round wave at the height of the chest. Turn in time, and the hero at the bow hums something else. The row loses the tune."
+   },
+   {
+    "name": "High Row",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "shot",
+    "size": 9,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 50,
+    "text": "Thin bright sounds fly one after the other, always four. High singers are easy to put off. Look straight at them."
+   },
+   {
+    "name": "Round",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.3,
+    "shape": "zone",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 70,
+    "text": "The rows sing the same phrase, each a little later. Three places on the floor answer in the same order."
+   },
+   {
+    "name": "Swell",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.7,
+    "shape": "cone",
+    "size": 8,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 90,
+    "text": "All of them together. Turn the front up the steps, and the bow splits the sound. If not, the team goes down the steps, and its hats go further."
+   },
+   {
+    "name": "Half a Breath",
+    "phases": [
+     3
+    ],
+    "warn": 84,
+    "factor": 2.1,
+    "shape": "ring",
+    "size": 9,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 180,
+    "text": "The note stops. For one second it is quiet, and they almost breathe. Then they are frightened and sing louder than ever."
+   }
+  ],
+  "arena": "A half circle of stone steps under the open storm. The empty step of the choirmaster lies in the middle. Anselm walks toward it during the fight and stops each time the choir swells. He reaches it at zero.",
+  "party_trick": "A row shines before it sings. Turn the front to it in time, and its note breaks. The row stays silent and waits for the others. When every row is broken, the choir has nothing to sing. Its stone opens, and the heroes can reach the light inside. Then all the rows begin again, a little lower.",
+  "lines": {
+   "start": "Aaaaaaaaaaaaaa...",
+   "phase2": "AAAAAAAAAAAAAA...",
+   "phase3": "Aaaa... aa... AAAAAA...",
+   "end": "...haaah."
+  },
+  "reward": "Double coins, 3 storm glass, 10 Wicks, the full trust of Anselm Thole, and silence",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Humming Stone"], "when": "first win"}
+ },
+ {
+  "id": "table_of_sixty",
+  "name": "The Table of Sixty",
+  "title": "Nobody leaves before everybody sits",
+  "chapter": 14,
+  "force": "Ember",
+  "size": "huge",
+  "look": "A captains' table as long as a street, dark wood, a white cloth without a crease, sixty gold-rimmed plates. It walks on carved lion feet, thirty on each side. Sixty chairs run beside it like calves. The two big candlesticks in the middle turn toward whoever speaks.",
+  "story": "On the last calm evening the captain of First Promise invited all sixty captains. The mess boy laid the table alone: sixty plates, sixty spoons, one cloth. The first course was on the table when the wind struck. All chairs moved back at once, and the captains ran to their ships. The boy was fourteen and wanted to run too. He put his hand on the wood and said: \"Stay. Nobody leaves before everybody sits. I will be right back.\" The table has done what he said. Each night it warms the soup, turns the glasses and lights the candles. When a guest gets up, it brings him back, first gently and then less gently. It is not angry with the boy. It only thinks that he must be very busy.",
+  "personality": "The perfect host. Hears every stomach. Is hurt when somebody says that he has already eaten.",
+  "holds": "Sixty warm plates, one promise, and the words of a boy of fourteen who said that he would be right back.",
+  "rest": "The door opens. Silas Pannikin is fifty-four years old and says that he is sorry that it took so long. Behind him comes the whole town. Sixty families sit down on sixty chairs and read each other the letters from Ilo's bag. When the last chair is taken, the table kneels, like an animal that has carried enough. Later Silas folds the cloth. His corners are still perfect.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 0.95,
+   "defence": 1.05,
+   "speed": 1.8,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "Please Be Seated",
+    "from": 100,
+    "to": 65,
+    "text": "Chairs come running to seat the heroes, one after the other, clockwise. The table is friendly, and it serves soup, whether you want it or not."
+   },
+   {
+    "name": "The Main Course",
+    "from": 65,
+    "to": 30,
+    "text": "All the lids open at once. Knives, forks and hot plates fly across the hall in a very exact order."
+   },
+   {
+    "name": "Nobody Leaves",
+    "from": 30,
+    "to": 0,
+    "text": "It bends itself into a ring around the party and becomes a wall. Its voice shakes. It has never had guests for this long."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Soup Is Served",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.0,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 70,
+    "text": "A ladle pours hot soup on the floor, exactly where you stand. It means well."
+   },
+   {
+    "name": "Pull Up a Chair",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "The chair with the white star races in. Turn the front to it, and it stops, looks ashamed and sits down. Nine others copy it. The next star is always the next one clockwise."
+   },
+   {
+    "name": "Silver Rain",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 51,
+    "factor": 1.2,
+    "shape": "shot",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 55,
+    "text": "Forks first, then knives. Always from the outside to the inside."
+   },
+   {
+    "name": "The Cloth",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "cone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 100,
+    "text": "It pulls its cloth away in one move. The plates stay where they are. You do not."
+   },
+   {
+    "name": "Carving",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.8,
+    "shape": "arc",
+    "size": 4,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 80,
+    "text": "The big knife, once, slowly, with great respect."
+   },
+   {
+    "name": "Sit. Down.",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 2.0,
+    "shape": "ring",
+    "size": 7,
+    "answer": "walk",
+    "effect": "burn",
+    "opening": 170,
+    "text": "All sixty candles flare up, and the ring closes. Then it waits, out of breath, for an answer."
+   }
+  ],
+  "arena": "The dining hall of First Promise, long and warm, with one closed door. In phase 3 the table itself is the edge of the arena. The clock on the wall has stood still for forty years. It starts again when the last chair is taken.",
+  "party_trick": "Nobody eats before sixty chairs are seated, and there is an order: clockwise. Turn the front to a chair in time, and it sits down with nine others. After six stars all sixty sit. Then the table sees that nobody is on them. It stands quite still, and its soup heals the team. Then it starts again.",
+  "lines": {
+   "start": "GOOD EVENING. YOU ARE THE FIRST. PLEASE SIT.",
+   "phase2": "THERE IS MORE. THERE IS ALWAYS MORE.",
+   "phase3": "HE SAID THAT HE WOULD BE RIGHT BACK.",
+   "end": "SIXTY. THE SOUP IS STILL WARM."
+  },
+  "reward": "Double coins, 3 storm glass, 10 Wicks, the helm page, and supper with a whole town",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Captain's Chair"], "when": "first win"}
+ },
+ {
+  "id": "chainwright",
+  "name": "The Chainwright",
+  "title": "Leader of the Loosed",
+  "chapter": 15,
+  "force": "Iron",
+  "size": "medium",
+  "look": "A tall woman in a long rust-red work coat, a grey hood deep over her hair. A smooth dark mask with one narrow window. Three chain links hang on her belt. The right hand has no glove, and the skin is scarred by cold iron. Her chisel is taller than she is, with a flat, beaten top.",
+  "story": "Everybody knows her mask, and nobody knows her name. She once proved with two winters of numbers that the chains feed the storm. The people who read it thanked her and took away her name. Then she fell, and the Loosed caught her in a net. For a year she did sums and spoke to nobody. After that she made a mask, so that no one had to look at a dead woman, and she began to cut. She never cuts without a letter first, and she has never met a town that believed the letter. She keeps a list of all the people who did not get out. It is short, and she knows it by heart. Her own people say that she washes her cup herself and sits with the new ones when they cannot sleep.",
+  "personality": "Quiet, exact, never cruel. Counts under her breath. Does not look at Brisa for longer than a second.",
+  "holds": "A sum from ten years ago. It says that some must fall so that the others can live. She checks it every night, and every night she hopes to find a mistake.",
+  "rest": "She gets no rest today. At 30% you tap her, and the team runs. The others stop. Brisa goes the last three steps alone and lowers her sword. The Chainwright takes off the mask. When the count is full, she steps backwards off the deck, and far below a net opens, as it did ten years ago. Then Teo opens his hands. The low half of Tarpaulin goes down without a sound. In one window a lamp is still burning.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 1.1,
+   "defence": 1.0,
+   "speed": 3.4,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "The Mask",
+    "from": 100,
+    "to": 75,
+    "text": "She works like somebody who repairs a machine: few steps, no anger. She looks past you and counts the people in the boats."
+   },
+   {
+    "name": "The Same Stance",
+    "from": 75,
+    "to": 50,
+    "text": "A crack runs through the mask. She stands the way that Brisa stands, and she knows each stroke of Brisa before it comes."
+   },
+   {
+    "name": "It Rings",
+    "from": 50,
+    "to": 30,
+    "text": "Behind her Teo's phone begins to ring. INA, it says, and he has both hands full. The music stops, and until the end the ringing is the only sound."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Clean Cut",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 45,
+    "text": "One stroke with both hands. It is the stroke that opened the Luck."
+   },
+   {
+    "name": "Measure Twice",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 70,
+    "text": "She snaps two chalk lines across the deck, right through your team. One second later the boards jump open along them."
+   },
+   {
+    "name": "Dropped Link",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 57,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 80,
+    "text": "One of the heavy links falls from her belt, and the deck jumps."
+   },
+   {
+    "name": "Left-Handed",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.8,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "It is Brisa's Keel Cut, from the other side and with the other hand. Turn in time, and it rings with the same note as Brisa's sword."
+   },
+   {
+    "name": "Waiting",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 3,
+    "answer": "either",
+    "effect": "none",
+    "opening": 100,
+    "text": "She lets her arms hang and waits. Use a skill now, and she answers it. Wait as well, and she must move first, and then she stands open."
+   },
+   {
+    "name": "Everything Falls",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 2.0,
+    "shape": "ring",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 130,
+    "text": "She strikes the stump of the chain, and the whole deck drops by a hand. Teo makes a small sound. Turn the front to her, or everybody falls over."
+   }
+  ],
+  "arena": "A bare deck at the stump of the Luck. Teo stands at the back with the chain in both hands. The high side will jump when the low half falls, so the people wait in boats beside him. The last boat is Spare. The number in the corner reaches 609 when the Chainwright has 30% left.",
+  "party_trick": "Her chalk lines run through your team and go on behind it. Never stand between her and the boats, because a line that reaches them stops the count for five seconds. At 609 a tap on her makes the team run, as always. This time only Brisa arrives, and her sword is already low.",
+  "lines": {
+   "start": "Step aside, Captain. I have cut bigger things than you.",
+   "phase2": "You still drop your left shoulder.",
+   "phase3": "Hit me, then. You were always the strong one.",
+   "end": "Six hundred and ten. Six hundred and eleven."
+  },
+  "reward": "The board shows one line: 611 of 611, and the cat. Double coins, 3 storm glass and 10 Wicks wait on the ship",
+  "gear_gift": {"tier": "SSR", "choose": 1, "of": ["Mind Your Head", "Dinner Is Ready", "Too Many Pockets", "Dry Socks"], "when": "first win"}
+ }
+]

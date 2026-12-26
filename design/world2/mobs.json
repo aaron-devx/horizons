@@ -1,0 +1,474 @@
+[
+ {
+  "id": "nayblock",
+  "name": "Nayblock",
+  "force": "Ink",
+  "role": "Melee",
+  "size": "small",
+  "look": "A knee-high office stamp on one short leg. White wood body, round knob as a bald head, two dot eyes under a frown of ink. The rubber foot is wet and violet. Tiny brass arms, hands on hips.",
+  "story": "The clerks of Inkstair stamped NO so often that the stamps learned it. Registry ink has fine chain iron in it, and when the book went dark in one night, every wet word on the isle woke up. A Nayblock knows one word and thinks that it is a full sentence.",
+  "personality": "Proud and busy. One in ten has a worn foot and prints only O. The others are very kind about it.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.0,
+   "defence": 0.85,
+   "speed": 2.6,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "Refuse",
+    "warn": 36,
+    "factor": 1.0,
+    "shape": "circle",
+    "size": 1.4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It hops up and comes down hard with its wet foot."
+   },
+   {
+    "name": "Refuse Again",
+    "warn": 48,
+    "factor": 1.25,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "Three quick hops forward, a NO on each tile. The words stay on the floor for 4 seconds."
+   }
+  ],
+  "trick": "Every stamp leaves the word NO on the floor for 4 seconds, and the word slows whoever stands on it, also other enemies. Walk away, and they follow you over their own answers.",
+  "drop": "common"
+ },
+ {
+  "id": "triplicate",
+  "name": "Triplicate",
+  "force": "Echo",
+  "role": "Swarm",
+  "size": "small",
+  "look": "Three paper people cut from one form: one white, one pink, one yellow. Thin arms, folded feet, lines of tiny print as clothes. The white one has a round face drawn in black ink. The other two have it faintly.",
+  "story": "Every request in Inkstair needs three sheets: one for the office, one for the archive, one for nobody. The copies walk behind the white sheet and do what it does. They have never had an idea of their own, and it worries them.",
+  "personality": "The white one waves its arms and gives orders. The pink one nods. The yellow one is always a little late.",
+  "stats": {
+   "hp": 0.42,
+   "attack": 0.65,
+   "defence": 0.55,
+   "speed": 3.6,
+   "poise": 18
+  },
+  "attacks": [
+   {
+    "name": "Paper Cut",
+    "warn": 34,
+    "factor": 0.75,
+    "shape": "arc",
+    "size": 1.3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The white one cuts with its edge. The pink one follows a moment later, then the yellow one. One block is enough for all three."
+   }
+  ],
+  "trick": "The copies only repeat the white one. Tap the white sheet first. When it falls, the other two stop for 2 seconds, because nobody tells them what to do.",
+  "drop": "common"
+ },
+ {
+  "id": "wellspit",
+  "name": "Wellspit",
+  "force": "Ink",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A fat glass inkwell on three long thin glass legs, like a wading table. Violet ink moves inside, and one pale eye swims in it. A silver lid is its hat. It gets clearer when it is empty.",
+  "story": "The old desks of the Registry had wells that filled themselves from the cellar. When the taps began to run by night, the wells climbed off the desks to look for the source. They spit at anything that looks like paper, and in the dark, faces do.",
+  "personality": "Shy and very thirsty. It lifts its lid politely before it spits.",
+  "stats": {
+   "hp": 0.7,
+   "attack": 0.95,
+   "defence": 0.65,
+   "speed": 2.2,
+   "poise": 30
+  },
+  "attacks": [
+   {
+    "name": "Blot",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It tips forward and spits one round blot. The blot leaves a small puddle."
+   },
+   {
+    "name": "Long Pour",
+    "warn": 60,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "It empties itself over a red line. The ink makes tired arms."
+   }
+  ],
+  "trick": "It has ink for three shots. Then it must walk to a puddle and drink. Stand the team on the puddle, and it can only look at you.",
+  "drop": "common"
+ },
+ {
+  "id": "red_tape",
+  "name": "Red Tape",
+  "force": "Ink",
+  "role": "Trapper",
+  "size": "small",
+  "look": "A fat reel of bright red ribbon that rolls on its side and walks on two ribbon ends like legs. The hole in the middle is one round dark eye. A small brass pin sits on top like a hair clip.",
+  "story": "In Inkstair, red tape is the word for every rule that holds you up, and this is the tape. It was made to tie finished papers together, but for two hundred years no paper was finished. So it ties people.",
+  "personality": "Tidy. It makes a perfect bow on everybody, and it steps back to look at the bow.",
+  "stats": {
+   "hp": 0.75,
+   "attack": 0.7,
+   "defence": 0.8,
+   "speed": 3.4,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Bind",
+    "warn": 45,
+    "factor": 0.7,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It rolls straight across the room and leaves a red ribbon behind it at knee height."
+   },
+   {
+    "name": "Bow",
+    "warn": 39,
+    "factor": 0.8,
+    "shape": "arc",
+    "size": 1.6,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "It throws a loop round one hero and pulls it tight. The bow opens after one second."
+   }
+  ],
+  "trick": "Its ribbon stays across the room and slows all who cross it. Tap the reel. When it falls, all its ribbons fall down at once.",
+  "drop": "common"
+ },
+ {
+  "id": "half_landing",
+  "name": "Half Landing",
+  "force": "Echo",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A piece of white stone stair, five steps high, that walks on two thick stair posts. Worn edges, a strip of blue carpet as a tongue. Two dark eyes in the side of the third step. Dust falls when it moves.",
+  "story": "Inkstair has been rebuilt nine times, and each time some stairs were left over that led nowhere. They kept the footsteps of the people who used them. On quiet nights the footsteps still go up, and the stairs go after them.",
+  "personality": "Slow and sad. It politely lies down when somebody old stands in front of it.",
+  "stats": {
+   "hp": 2.0,
+   "attack": 1.3,
+   "defence": 1.2,
+   "speed": 1.2,
+   "poise": 115
+  },
+  "attacks": [
+   {
+    "name": "Lie Down",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "line",
+    "size": 3,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It falls forward over a red strip and lies flat for 2 seconds."
+   },
+   {
+    "name": "Heavy Step",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 2,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "It lifts one post and puts it down hard."
+   }
+  ],
+  "trick": "After it falls, it is a stair again for 2 seconds. Walk the team onto it. From the top step, your team hits harder.",
+  "drop": "rare"
+ },
+ {
+  "id": "curlbark",
+  "name": "Curlbark",
+  "force": "Wind",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A strip of white tree bark, tall as a child. Rolled up it is a wheel with orange inside. Unrolled it stands like a page with two knot holes as eyes and a crooked twig as a mouth. Black flecks run down it.",
+  "story": "The trees of Paperbark Wood give their bark to the paper makers every spring, and this year nobody came to collect it. So the bark got down by itself and went to town. It would like to be a letter, and it is afraid that it will be a receipt.",
+  "personality": "Eager. It shows you its white side, in case you have a pen with you.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 0.95,
+   "defence": 0.7,
+   "speed": 3.8,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Roll Out",
+    "warn": 42,
+    "factor": 1.15,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It curls up and rolls straight ahead. Turned to in time, it bounces off the bow and rolls back the way it came."
+   },
+   {
+    "name": "Flat Slap",
+    "warn": 33,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 1.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It lets go of itself and snaps open."
+   }
+  ],
+  "trick": "It rolls in a straight line and cannot turn. If it hits or bounces into a tree or a wall, it sticks there open for 2 seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "wordmoth",
+  "name": "Wordmoth",
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "small",
+  "look": "A pale moth as big as a hat. Thin lines of handwriting run over cream wings, and the last word it ate is large and violet. Fur collar, two round black eyes, feelers like small pens.",
+  "story": "They live in the archives and eat words, because words are sweet when somebody meant them, and forms taste of nothing. When the letters in the wood began to rot, the moths found better food and grew as big as hats. Now they try everything that has writing on it.",
+  "personality": "A picky eater. It spits out the word 'regarding'.",
+  "stats": {
+   "hp": 0.45,
+   "attack": 0.7,
+   "defence": 0.5,
+   "speed": 4.7,
+   "poise": 15
+  },
+  "attacks": [
+   {
+    "name": "Taste",
+    "warn": 39,
+    "factor": 0.6,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It flies at one hero and licks the name off one skill. At the bow it only gets the taste of iron."
+   },
+   {
+    "name": "Wing Dust",
+    "warn": 45,
+    "factor": 0.5,
+    "shape": "cone",
+    "size": 3,
+    "answer": "either",
+    "effect": "slow",
+    "text": "It beats its wings and white dust settles on arms and eyelids."
+   }
+  ],
+  "trick": "When Taste lands, one skill of that hero goes blank and cannot be used. The word is now on the moth's wings. Tap that moth. When it falls, the skill comes back.",
+  "drop": "common"
+ },
+ {
+  "id": "parcelmite",
+  "name": "Parcelmite",
+  "force": "Echo",
+  "role": "Fast disruptor",
+  "size": "small",
+  "look": "A brown paper parcel on six thin string legs. A yellow label with a smudged address hangs in front like a tie. Two eyes look out through a tear in the paper. A corner is always bent.",
+  "story": "A parcel without an address waits seven years on a shelf, and then it belongs to nobody. Some of them did not accept this, so they go from door to door by night and knock. Nobody opens, because it is night.",
+  "personality": "Hopeful. It stops, wipes its label and asks each new hero without a word: is it you?",
+  "stats": {
+   "hp": 0.6,
+   "attack": 0.75,
+   "defence": 0.75,
+   "speed": 4.4,
+   "poise": 28
+  },
+  "attacks": [
+   {
+    "name": "Special Delivery",
+    "warn": 36,
+    "factor": 1.05,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It lowers one corner and runs into you."
+   }
+  ],
+  "trick": "Beat it and it opens at last. The small gift inside heals the party by 3%. Leave it alone for 20 seconds, and it goes to find another door.",
+  "drop": "rare"
+ },
+ {
+  "id": "ferrule",
+  "name": "Ferrule",
+  "force": "Storm",
+  "role": "Defender",
+  "size": "medium",
+  "look": "A big black umbrella that walks on its curved handle like one foot. The open cloth is its face and shield, with two silver rain drops as eyes. Eight ribs, one of them bent. A lost-property tag hangs from the tip.",
+  "story": "People forget their umbrellas in the Registry, and to get one back you need a form, so they buy a new one. After sixty years, four thousand umbrellas stood in the dark and listened to the rain. Then they went out to find somebody to keep dry.",
+  "personality": "Caring and clumsy. If a hero stands still in the rain for long, it forgets the fight and holds itself over them.",
+  "stats": {
+   "hp": 1.3,
+   "attack": 0.85,
+   "defence": 1.35,
+   "speed": 2.0,
+   "poise": 80
+  },
+  "attacks": [
+   {
+    "name": "Point",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It closes with a snap and stabs forward with its steel tip."
+   },
+   {
+    "name": "Shake Dry",
+    "warn": 51,
+    "factor": 0.8,
+    "shape": "circle",
+    "size": 2.4,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It spins open and throws cold water in a ring around itself."
+   }
+  ],
+  "trick": "Open, it stops all hits from the front and shields those who stand behind it. It must close to stab. Block the stab and hit it then, or tap the ground behind it.",
+  "drop": "common"
+ },
+ {
+  "id": "downspout",
+  "name": "Downspout",
+  "force": "Storm",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A long rain pipe of six tin pieces that walks like a caterpillar. Its open end is a round mouth with a bent tin lip. Two rivets are the eyes. Green moss on its back, clear water drips from the chin.",
+  "story": "It carried the rain down from the roofs for a hundred years and never saw where the rain came from. When it woke, it wanted to give the water back. So it climbs up, drinks on the way and pours everything on whoever is in between.",
+  "personality": "Gurgles before it speaks, and after it speaks, and in the middle.",
+  "stats": {
+   "hp": 0.8,
+   "attack": 0.8,
+   "defence": 0.9,
+   "speed": 2.4,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "Water Jet",
+    "warn": 48,
+    "factor": 0.95,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A straight jet of rain that pushes the team back three tiles. If the front points at it, the hero at the bow takes the push and nobody moves."
+   },
+   {
+    "name": "Overflow",
+    "warn": 57,
+    "factor": 1.0,
+    "shape": "zone",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It bends down and pours a cold puddle over a red floor."
+   }
+  ],
+  "trick": "Its jet hurts little, but it pushes. On stairs and roofs that is the danger. Keep the front to it, or fight it from the high side.",
+  "drop": "common"
+ },
+ {
+  "id": "slidejaw",
+  "name": "Slidejaw",
+  "force": "Iron",
+  "role": "Trapper",
+  "size": "medium",
+  "look": "A long oak card drawer that walks on four brass feet. The brass handle is its nose, the label holder above it is one square yellow eye. When it opens, rows of white cards stand up like teeth.",
+  "story": "The drawers of the Stacks were built to keep things and to give them back. In three hundred years people brought much and asked for little, and the drawers became full, then stiff, then angry. Now they shut on everything that comes near.",
+  "personality": "Holds its breath when you walk past. You can hear it hold its breath.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.15,
+   "defence": 1.1,
+   "speed": 1.8,
+   "poise": 60
+  },
+  "attacks": [
+   {
+    "name": "Shut",
+    "warn": 39,
+    "factor": 1.25,
+    "shape": "arc",
+    "size": 1.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It opens wide and closes with a bang."
+   },
+   {
+    "name": "Pull Out",
+    "warn": 54,
+    "factor": 1.35,
+    "shape": "line",
+    "size": 4,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "It shoots out of the wall to its full length and blocks the way for a moment."
+   }
+  ],
+  "trick": "It hides in the wall between real drawers and shakes a little. When it is fully open, it cannot shut for 1 second. Keep a skill for its cards.",
+  "drop": "common"
+ },
+ {
+  "id": "dripseal",
+  "name": "Dripseal",
+  "force": "Ember",
+  "role": "Helper",
+  "size": "small",
+  "look": "A short, thick candle of red sealing wax with small wax feet. A brass seal ring is its hat, a warm flame burns on top. Two sleepy eyes, half closed under melted wax. It leaves red footprints.",
+  "story": "One Dripseal stood on every important desk and closed the letters. It never knew what was inside, but it knew that closed is safe. It believes this about everything, so it closes doors, mouths and friends.",
+  "personality": "A worrier. When it has no friends left to seal, it seals its own feet to the floor by mistake.",
+  "stats": {
+   "hp": 0.65,
+   "attack": 0.7,
+   "defence": 0.7,
+   "speed": 2.4,
+   "poise": 25
+  },
+  "attacks": [
+   {
+    "name": "Seal a Friend",
+    "warn": 54,
+    "factor": 0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "either",
+    "effect": "none",
+    "text": "It walks to another enemy and presses a wax seal on it. The seal takes the next 3 hits. One skill breaks it at once."
+   },
+   {
+    "name": "Hot Drip",
+    "warn": 42,
+    "factor": 0.8,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "It shakes its head, and hot wax falls on a small red floor."
+   }
+  ],
+  "trick": "A sealed enemy takes no damage until the seal breaks. Tap the candle first, or break the seal with a skill.",
+  "drop": "common"
+ }
+]

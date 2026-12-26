@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "drover",
+  "name": "The Drover",
+  "title": "The one who counts",
+  "chapter": 21,
+  "force": "Wind",
+  "size": "huge",
+  "look": "A herder three times as tall as a house door, woven from long silver-green grass and dark storm cloud. Wide flat hat, once a kite. A crook of pale driftwood, longer than a boat. Under the hat two slow yellow lights. Small green isles float around its knees like sheep.",
+  "story": "Seventy-one years ago a herder lived on these isles with his daughter Winnie. She was eight, and she had an isle of her own with one goat on it. One morning it drifted off, and she called that she would be back by noon. He did not wait. He went out into the weather to look for her, and the weather kept him. Now there is more grass and storm in him than man. Each evening he counts the isles, and each evening he is one short. So he drives them closer, so that no other isle can get lost. They grind each other to dust, and he counts the dust too.",
+  "personality": "Careful and tender with each isle. Speaks to them by name while he crushes them.",
+  "holds": "The empty place in the flock. He will not let any isle wander again, because one wandered once.",
+  "rest": "At noon the missing isle comes by, as it has done every day for seventy-one years. He always counted in the evening. Winifred, now older than he ever was, waves from her door. He counts to two hundred and eleven. He takes off his hat, the wind goes through the grass, and the isles slowly drift apart. That afternoon nobody counts them.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 0.95,
+   "defence": 0.95,
+   "speed": 2.2,
+   "poise": 0.95
+  },
+  "phases": [
+   {
+    "name": "The Count",
+    "from": 100,
+    "to": 65,
+    "text": "He counts everyone and tidies the field with his crook. The team is a small neat flock, and he likes that very much."
+   },
+   {
+    "name": "Close the Flock",
+    "from": 65,
+    "to": 30,
+    "text": "He pushes two isles in from the sides, and the field gets smaller. Shoos come and drive the team into one heap."
+   },
+   {
+    "name": "It Is Getting Dark",
+    "from": 30,
+    "to": 0,
+    "text": "He leaves the flock and looks for one small person. A hero who is not behind the bow is lifted up to his hat, looked at, and put down again, too hard."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Crook",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 50,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 70,
+    "text": "The driftwood hook comes down in a long line and pulls. Turn the front to it, and it slides off the bow."
+   },
+   {
+    "name": "One, Two, Three, Four",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 54,
+    "factor": 0.9,
+    "shape": "circle",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "He walks around the team and counts it with the crook, in an even rhythm. Each number has a star and comes from another side. Follow him with the front."
+   },
+   {
+    "name": "Swathe",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "cone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 80,
+    "text": "He mows with one arm. Cut grass flies, and the ground behind it is bare."
+   },
+   {
+    "name": "Isle Shove",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 2.0,
+    "shape": "zone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 130,
+    "text": "A whole isle slides across the field. Walk to the gap that it leaves behind."
+   },
+   {
+    "name": "Whistle",
+    "phases": [
+     2
+    ],
+    "warn": 60,
+    "factor": 0.0,
+    "shape": "ring",
+    "size": 5,
+    "answer": "either",
+    "effect": "none",
+    "opening": 100,
+    "text": "Three Shoos come and push the team into one heap. Drag once, and the hull opens again."
+   },
+   {
+    "name": "Let Me See You",
+    "phases": [
+     3
+    ],
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 160,
+    "text": "He kneels down and shouts a name over the field. After that his hat hangs low. Tap it."
+   }
+  ],
+  "arena": "Six small isles, pressed into one field. Between them run cracks that show where the ground will move. On the right is the gap in the flock. A line of sunlight creeps over the grass from the left. It is also his health bar. When it reaches the gap, it is noon and the fight ends.",
+  "party_trick": "Like every good herder, he looks where a front points. Between two stars, turn the front away from him, to the gap in the flock. He stops to look for the missing isle, and his knees are open for four seconds. Then turn back in time, because the crook comes next.",
+  "lines": {
+   "start": "TWO HUNDRED AND TEN. ONE IS MISSING.",
+   "phase2": "CLOSER. CLOSER. THEN NOBODY GETS LOST.",
+   "phase3": "WINNIE? IT IS GETTING DARK.",
+   "end": "TWO HUNDRED AND ELEVEN."
+  },
+  "reward": "3 lodestones, 3 driftwood, 5 wicks. The crook hangs on the ship's wall. The Isle at Noon opens on the map, for one hour each day.",
+  "gear_gift": {
+   "tier": "SR",
+   "choose": 1,
+   "of": [
+    "Drover's Bell"
+   ],
+   "when": "first win"
+  }
+ },
+ {
+  "id": "first_mate",
+  "name": "The First Mate",
+  "title": "In a minute",
+  "chapter": 22,
+  "force": "Iron",
+  "size": "large",
+  "look": "A broad sailor of dark driftwood and brass steering gear under a coat of moss. The face is an old compass with a shaking red needle. Both hands have grown around a great ship's wheel. The wood under them shines like gold. One boot is worn through.",
+  "story": "When the winter storm came, the first captain moored the isles and gave her mate the wheel. In spring she went to fetch the key. \"Keep her warm,\" she said, \"I will be back in a minute.\" The Mate has kept the wheel warm for three hundred years. It turned to wood and brass at the post and did not notice, because it was busy. People came and asked for the wheel, and it asked each of them for the captain's order. Nobody knew that there was one. It has written the log every day, and it has never written a complaint.",
+  "personality": "Correct, patient, tired beyond words. Straightens its collar before each phase.",
+  "holds": "The wheel. It gives it to nobody but the captain, because it said that it would.",
+  "rest": "No captain ever gave it an order that ended. The Mate asks if it was long. Brisa stands straight and says the words that she has waited to hear for ten years: \"You are relieved. I have the watch.\" Then it gives the wheel to Isaura, because a captain calls and another hand steers. It sits down on the step, and the moss covers it like a blanket.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 1.6,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "Steady",
+    "from": 100,
+    "to": 65,
+    "text": "It does not leave the wheel. It fights with the deck: it steers, the floor leans, and everyone slides."
+   },
+   {
+    "name": "Whose Orders",
+    "from": 65,
+    "to": 30,
+    "text": "It pulls the wheel from the post and swings it. It asks each hero for the captain's order. Everyone gives a wrong answer."
+   },
+   {
+    "name": "Cold Hands",
+    "from": 30,
+    "to": 0,
+    "text": "The empty post gets cold, and the Mate knows it. It runs back again and again to warm it, and it hits everyone in its way."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Hard Over",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 90,
+    "text": "It turns the wheel. The red side of the deck drops, and all that is loose slides down there. Walk to the high side."
+   },
+   {
+    "name": "Spoke Swing",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "One spoke after the other, like a slow clock. Turn the front to it and keep it there until the last one."
+   },
+   {
+    "name": "Take a Bearing",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 8,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 70,
+    "text": "The needle in its face points at you and flies out."
+   },
+   {
+    "name": "Hands Off",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "ring",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 110,
+    "text": "It pushes everyone away from the wheel, with both arms and three hundred years of practice."
+   },
+   {
+    "name": "Full Turn",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 2.1,
+    "shape": "circle",
+    "size": 4.5,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 150,
+    "text": "It throws the wheel flat over the deck. The wheel comes back in a wide circle. For a moment the Mate has empty hands."
+   },
+   {
+    "name": "Write It Down",
+    "phases": [
+     1
+    ],
+    "warn": 60,
+    "factor": 0.0,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "either",
+    "effect": "none",
+    "opening": 170,
+    "text": "It stops and writes the fight into the log. It is only fair to hit it now, because it writes down that you did."
+   }
+  ],
+  "arena": "A round deck on top of the ruin, open on all sides. The post of the wheel stands in the middle. In phase 1 the wheel is on it, and the deck leans. In phases 2 and 3 the Mate has the wheel in its hands, and a small flame on the post shows how warm the wood still is.",
+  "party_trick": "In phase 3 the post is empty and gets cold. Tap the post: the team stands around it, four heroes like the four spokes of a wheel. Each turn of the front warms the wood a little. One full circle makes it warm. The Mate sees that, turns its back for five seconds, and its next warnings are longer.",
+  "lines": {
+   "start": "HANDS OFF THE WHEEL. THE CAPTAIN WILL BE HERE IN A MINUTE.",
+   "phase2": "ARE YOU THE CAPTAIN? THEN TELL ME MY ORDERS.",
+   "phase3": "IT IS GETTING COLD. PLEASE. SHE SAID TO KEEP IT WARM.",
+   "end": "WAS I LONG?"
+  },
+  "reward": "3 lodestones, 3 driftwood, 5 wicks, the steering book. Helm crews can now be chosen.",
+  "gear_gift": {
+   "tier": "SR",
+   "choose": 1,
+   "of": [
+    "Kept Warm"
+   ],
+   "when": "first win"
+  }
+ },
+ {
+  "id": "overboard",
+  "name": "The Overboard",
+  "title": "Is this yours?",
+  "chapter": 23,
+  "force": "Echo",
+  "size": "huge",
+  "look": "A tall wave made of lost things: doors, boats, chairs, ladders and washing. Hats foam along the top. Two ship's lamps are its eyes. In the chest stands one brown upright piano, and its keys are the mouth. Two arms of tied tablecloths. Colours old and wet.",
+  "story": "For three hundred years people dropped things into the storm. Most of it fell by mistake. Some of it did not. The things sank until they met each other, and they agreed on one point: somebody must be looking for us. So they stood up, all together, and began to bring everything back. The Overboard is very honest and very strong, and it does not know its strength. It returned a boat to a fishing village last week, through the roof. It asks each person the same question, and most people run before it has finished asking.",
+  "personality": "A lost property office with arms. Holds each thing out with great care, then lets go too hard.",
+  "holds": "Everything that was ever dropped. It cannot put one thing down until someone says, \"Yes, that is mine.\"",
+  "rest": "The people at the rail stop running. One after the other they step forward and take one thing: a hat, a spoon, a letter that was never answered. The wave gets smaller. At the end only the piano is left, and nobody lost a piano. Teo gives it to the Overboard. It has never owned anything. It sinks slowly, holds the piano with both arms, and plays one wrong chord.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.0,
+   "defence": 0.9,
+   "speed": 1.8,
+   "poise": 1.05
+  },
+  "phases": [
+   {
+    "name": "Lost Property",
+    "from": 100,
+    "to": 65,
+    "text": "It leans over the rail and hands things out. It throws them. Each thing belongs to somebody who stands at the rail."
+   },
+   {
+    "name": "Everything Must Go Back",
+    "from": 65,
+    "to": 30,
+    "text": "It climbs onto the deck and gives faster and faster. Doors open in it, and gloves and Knockers fall out."
+   },
+   {
+    "name": "One Piano",
+    "from": 30,
+    "to": 0,
+    "text": "The doors, boats and hats are gone. Only the piano is left, with two thin arms. It plays while it fights, a slow song with three missing keys. It throws its own music sheets now, and nobody at the rail knows them."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Yours?",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "shot",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "It throws a chair, a spoon or a boot at the team. Turn the front to it in time: the hero at the bow catches it, and the Overboard stops, full of hope."
+   },
+   {
+    "name": "Small Boat",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 66,
+    "factor": 1.9,
+    "shape": "circle",
+    "size": 3.5,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 100,
+    "text": "A shadow, then a whole rowing boat. It asks \"Yours?\" afterwards."
+   },
+   {
+    "name": "Wash Day",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 57,
+    "factor": 1.3,
+    "shape": "cone",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 70,
+    "text": "Three hundred years of wet sheets in one sweep."
+   },
+   {
+    "name": "Open House",
+    "phases": [
+     2
+    ],
+    "warn": 72,
+    "factor": 1.6,
+    "shape": "zone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 120,
+    "text": "Five doors fall flat on the deck in a row. One of them stands open. Stand where the open one falls, and it falls around you."
+   },
+   {
+    "name": "Low Notes",
+    "phases": [
+     3
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "The left hand of the song. Three rings, slow, in time with the music. Keep the front on the piano for all three."
+   },
+   {
+    "name": "Lid Down",
+    "phases": [
+     3
+    ],
+    "warn": 69,
+    "factor": 2.0,
+    "shape": "circle",
+    "size": 4,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 170,
+    "text": "The piano jumps, and the lid falls. Then it checks if anything is broken. Its heart is open now."
+   }
+  ],
+  "arena": "The Lantern Kite and three ferry boats, tied side by side. People from all five isles stand behind the rail, on the left, the right and at the back. The storm lies like a grey floor below. In phase 2 half of the deck is covered with returned things, and the team can stand behind them.",
+  "party_trick": "A caught thing shines at the bow, and its owner waves at the rail. Turn the front to the owner, and the bow hero throws it over: \"Yes, that is mine!\" After four things the Overboard is so happy that it opens for four seconds. In phase 3 nobody waves. Turn the front back to the Overboard. It may keep that one.",
+  "lines": {
+   "start": "YOURS?",
+   "phase2": "THIS IS YOURS. AND THIS. AND THIS. TAKE IT. TAKE IT.",
+   "phase3": "WHY DOES NOBODY COME FOR IT?",
+   "end": "...MINE."
+  },
+  "reward": "3 lodestones, 3 driftwood, 5 wicks, a small key with a tag that says DO NOT LOSE. After the end of the game, the piano stands on Far Shore. Nobody can explain it.",
+  "gear_gift": {
+   "tier": "SR",
+   "choose": 1,
+   "of": [
+    "Half a Piano"
+   ],
+   "when": "first win"
+  }
+ },
+ {
+  "id": "churn",
+  "name": "The Churn",
+  "title": "The guest who could not leave",
+  "chapter": 24,
+  "force": "Storm",
+  "size": "huge",
+  "look": "The storm itself, seen from inside: a giant tired sleeper of violet-grey cloud, stretched like cloth between five iron chains. White seams of lightning where it is pulled. A long gentle face that shows only in the flash. Eyes like two far lamps in rain.",
+  "story": "It was a winter storm like any other. It came from the west and wanted to go to the east, and it had planned to stay for three days. The builders moored their isles to wait until it was gone. But the chains went right through it, and it hung on them like a coat on a nail. The more it pulled, the tighter the chains sat. People heard it cry and called it anger. They waited for it to leave, and it waited for them to leave, for three hundred years. It has very good manners, and everyone has always shouted at it.",
+  "personality": "Polite, old-fashioned, in great pain. Says sorry after each thunder.",
+  "holds": "It holds nothing. It is held. That is why it cannot be beaten, and why it is so tired.",
+  "rest": "The bar shows how tight it is stretched. When all five storm knots are loose, the bar is empty, and it hangs softly for the first time. It cannot leave yet, because the lock is still closed. But it can breathe. Brisa promises it one more day. The Churn makes itself thin in the middle and opens a stair of still air, down to the light.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.05,
+   "defence": 0.95,
+   "speed": 1.4,
+   "poise": 1.0
+  },
+  "phases": [
+   {
+    "name": "Good Evening",
+    "from": 100,
+    "to": 65,
+    "text": "It tries to talk, and its voice is weather. Anselm stands at the side and translates. The party looks for the five knots."
+   },
+   {
+    "name": "The Chains Pull",
+    "from": 65,
+    "to": 30,
+    "text": "Far above, five crews practise with their helms, and all five chains get tight. They do not know that it hurts. Now each attack begins with a chain that jerks."
+   },
+   {
+    "name": "I Only Wanted to Blow Past",
+    "from": 30,
+    "to": 0,
+    "text": "It tries once more to go. The whole storm leans to the east, and all wind blows one way. Then the chains pull it back."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Long Breath",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "cone",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "It breathes out. Turn the front into the wind, and the bow cuts it. If nobody blocks, the team slides to the edge of the link."
+   },
+   {
+    "name": "It Strikes Iron",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 51,
+    "factor": 1.5,
+    "shape": "circle",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 100,
+    "text": "The star shines in the cloud, and one iron plate shines on the floor. Stand there and turn the front to the star. The bolt goes in at the bow and out at the stern."
+   },
+   {
+    "name": "Heavy Rain",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 63,
+    "factor": 1.3,
+    "shape": "zone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 70,
+    "text": "One half of the link stands under water. It says sorry in the middle of it. Walk to the dry half."
+   },
+   {
+    "name": "A Chain Jerks",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.9,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 120,
+    "text": "One of the five chains whips across the field. The Churn feels it more than you do."
+   },
+   {
+    "name": "The Eye",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 75,
+    "factor": 2.0,
+    "shape": "ring",
+    "size": 7,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 140,
+    "text": "A wall of wind runs around the field. Walk to the middle. It is quite calm there. The face is there too, and it looks at you."
+   },
+   {
+    "name": "Leaning East",
+    "phases": [
+     3
+    ],
+    "warn": 72,
+    "factor": 1.6,
+    "shape": "zone",
+    "size": 9,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 190,
+    "text": "All of it leans to one side, with all its strength. For a moment you see how thin it is. Keep the front to it until the chains pull it back."
+   }
+  ],
+  "arena": "Five huge links lie crossed like a star, with the storm around and above them. Five knots of lightning sit where the chains go through the cloud. Six iron plates in the floor draw lightning, and one shines at a time. The edges are cloud, and they put the team back softly.",
+  "party_trick": "The hull is a lightning rod. A bolt goes in at the bow and comes out at the stern. Stand on the bright plate, turn the front to the star, and see that the stern points at a glowing knot. The bolt runs through the team, hurts nobody and loosens the knot. Hits loosen the storm a little. This loosens it a lot.",
+  "lines": {
+   "start": "HRRRRMMM. (IT SAYS GOOD EVENING.)",
+   "phase2": "TIGHT. TOO TIGHT. SORRY. THIS IS GOING TO BE LOUD.",
+   "phase3": "I ONLY WANTED TO BLOW PAST.",
+   "end": "MIND THE LAST STEP."
+  },
+  "reward": "3 lodestones, 3 driftwood, 5 wicks, a small dry wind in a bottle. It is always warm.",
+  "gear_gift": {
+   "tier": "SR",
+   "choose": 1,
+   "of": [
+    "One-Way Ticket"
+   ],
+   "when": "first win"
+  }
+ },
+ {
+  "id": "long_hold",
+  "name": "The Long Hold",
+  "title": "The first winch",
+  "chapter": 25,
+  "force": "Iron",
+  "size": "huge",
+  "look": "The first winch ever built, as big as a church, black iron and green bronze. Five long drums stand side by side and bend like the fingers of a hand, closed around a small round lock. A chain runs from each finger into the sky. In the palm one square lamp, warm orange.",
+  "story": "The first captain built it herself, in one autumn, and she was proud of it. It could hold five isles against any storm. She gave it one word, because one word was enough for one winter. Then the key was lost, and she could not say so, and nobody ever came with a second word. It is not cruel, and it was never angry. It has held the sky for three hundred years without one mistake, and it believes that somebody is safe because of it. Every other winch in the isles was built after its plan. Brisa looks at it for a long time. \"It looks like my hand,\" she says.",
+  "personality": "It has none that it knows of. But its lamp gets brighter when somebody stands close.",
+  "holds": "Everything. The lock below its fingers is already open. It holds on because nobody told it that it could stop, and because it does not know who it would be.",
+  "rest": "It cannot be ordered to stop. Four heroes and Isaura each take one iron finger, and nobody pulls. It feels hands in its hand, and it opens by itself. The player lifts the finger, all step back, and nothing falls. It looks at its own open palm. Then it says the other word, the one that it made by itself.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 0.9,
+   "defence": 1.2,
+   "speed": 0.6,
+   "poise": 1.2
+  },
+  "phases": [
+   {
+    "name": "Fist",
+    "from": 100,
+    "to": 65,
+    "text": "The hand is closed. It turns on its wrist and hits with the knuckles. It winds the chains in, and high above the clouds begin to move."
+   },
+   {
+    "name": "Five Fingers",
+    "from": 65,
+    "to": 30,
+    "text": "Tap an iron finger, and the team breaks it open. Each open finger leaves one gold mark on the reef. When all four marks shine, the hull must stand on them within eight seconds. Then the four fingers stay open. If the hull is late, one finger closes again."
+   },
+   {
+    "name": "The Last Finger",
+    "from": 30,
+    "to": 0,
+    "text": "Only one finger still holds, and Hawser's chain is in it. It pulls with all its strength. Five keels come down through the clouds. It does not look at you any more. When the bar is empty, all attacks stop. The end needs no hit."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Knuckles",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 54,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 70,
+    "text": "The closed hand swings low over the reef. It is slow and as sure as a tide."
+   },
+   {
+    "name": "Take Hold",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 2.3,
+    "shape": "circle",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 150,
+    "text": "A shadow with five points. The hand opens, comes down and closes on that place. Then it needs time to open again."
+   },
+   {
+    "name": "Wind In",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 9,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "A chain runs over the reef towards the drum and wants to take everybody along. The star shines on the drum. Turn the front to it, and the chain slides past the bow."
+   },
+   {
+    "name": "The Order",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 7,
+    "answer": "turn",
+    "effect": "stun",
+    "opening": 120,
+    "text": "The lamp flashes. One word runs through all iron on the reef, and you feel it in your teeth: HOLD."
+   },
+   {
+    "name": "Loose End",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 63,
+    "factor": 1.9,
+    "shape": "zone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "cracked",
+    "opening": 110,
+    "text": "The chain of an open finger falls in long loops. The red floor shows each loop."
+   },
+   {
+    "name": "Open Hand",
+    "phases": [
+     3
+    ],
+    "warn": 84,
+    "factor": 2.4,
+    "shape": "circle",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 200,
+    "text": "It opens the four free fingers wide to take a better grip. For a moment it holds with one finger only, and the lamp in its palm is open. This is the moment."
+   }
+  ],
+  "arena": "A round iron reef, one step above a bright still sea. The hand grows out of the middle. The storm stands around it like a white wall. In phase 3 the light gets darker, because the undersides of five isles come down through the clouds, with roots and rudders.",
+  "party_trick": "The hull is the key. The four gold marks on the reef have the shape of the hull, and an arrow shows where the bow must be. Drag until the hull fits, like a key in a lock, and each hero takes one iron finger. Each time the arrow points another way. The fifth finger is for Isaura.",
+  "lines": {
+   "start": "HOLD.",
+   "phase2": "HOLD.",
+   "phase3": "HOLD?",
+   "end": "Held."
+  },
+  "reward": "3 lodestones, 10 driftwood, 10 wicks, and the last scene. Far Shore opens.",
+  "gear_gift": {
+   "tier": "SSR",
+   "choose": 1,
+   "of": [
+    "Nearly There",
+    "Common Thread",
+    "Twice Overboard",
+    "Stubborn Compass"
+   ],
+   "when": "first win"
+  }
+ },
+ {
+  "id": "last_bus",
+  "name": "The Last Bus",
+  "title": "Late, as usual",
+  "chapter": 26,
+  "force": "Ember",
+  "size": "huge",
+  "look": "A city night bus from Teo's world, cream and dark red, twenty years old. Two round headlights like worried eyes, one flickers. Driftwood in the grille, tall grass in the wheels, starfish on the mirror. The sign over the window shows orange words. Folding doors for a mouth.",
+  "story": "For eleven years this bus took Teo Ramos home at night. It was always late. He always said thank you when he got off, and nobody else ever did. Then came a night with a thunderstorm, and that night, for the first time in its life, the bus was on time. Teo was not there. It waited at the stop for as long as a bus can wait, and then it understood: he had gone, because it was always late. So it drove on to look for him, past the last stop, past the end of the map, through a storm and over the floor of a sea. The driver had got out long before, and wished it luck. It has come to say sorry. It is very bad at that, and it weighs twelve tons.",
+  "personality": "Ashamed, stubborn, loyal. Every word it knows comes from its own announcements.",
+  "holds": "Its only regular passenger. It thinks that if he gets on once more and arrives on time, everything is all right again.",
+  "rest": "Teo knocks on the glass and says, \"You were late. I came anyway, every night. That is what a bus stop is for.\" The engine goes quiet. The doors open, and the light inside is warm. It has enough road left for one thing. Teo chooses, and the bus takes his answer as it is. The sign goes dark, and then it shows one new word: THANKS.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 0.92,
+   "defence": 1.1,
+   "speed": 3.9,
+   "poise": 1.2
+  },
+  "phases": [
+   {
+    "name": "Slightly Delayed",
+    "from": 100,
+    "to": 65,
+    "text": "Everything it does comes too late. The star goes out, or the red floor fades, then there is one long beat of nothing, and then the hit. Learn to wait."
+   },
+   {
+    "name": "Request Stop",
+    "from": 65,
+    "to": 30,
+    "text": "It hangs signs over the beach: names of stops. The sign over its window says where it will stop next. It tells the truth, but it is one stop behind."
+   },
+   {
+    "name": "Last Stop",
+    "from": 30,
+    "to": 0,
+    "text": "It is ashamed, and now it hurries. For the first time in its life it is on time. The long beat is gone, and every rhythm that you have learned is wrong. Turn while the star shines again."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Pulling In",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 69,
+    "factor": 2.2,
+    "shape": "line",
+    "size": 12,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 130,
+    "text": "It drives through the whole beach. The red floor fades. One beat. Then the bus. Do not walk back too early. In phase 3 it comes at once.",
+    "late": 24
+   },
+   {
+    "name": "Mind the Doors",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.6,
+    "shape": "arc",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "The doors open, wait, and shut. They shut a moment later than any door you know. In phase 3 they do it on time.",
+    "late": 18
+   },
+   {
+    "name": "Everybody Off",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 63,
+    "factor": 1.4,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 100,
+    "text": "It brakes hard, and a wave of sand, seat cushions and lost umbrellas runs over the beach.",
+    "late": 20
+   },
+   {
+    "name": "Next Stop",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 78,
+    "factor": 2.0,
+    "shape": "zone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 120,
+    "text": "It jumps to one of four stop signs. The words over the window name the stop before the right one. Walk to the named stop, and you are safe."
+   },
+   {
+    "name": "Full Beam",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "cone",
+    "size": 8,
+    "answer": "turn",
+    "effect": "burn",
+    "opening": 90,
+    "text": "Both headlights go up. Turn the front to them. The hero at the bow makes a long shadow, and everybody else stands in it."
+   },
+   {
+    "name": "Please Do Not Get Off",
+    "phases": [
+     3
+    ],
+    "warn": 90,
+    "factor": 2.4,
+    "shape": "circle",
+    "size": 5,
+    "answer": "either",
+    "effect": "none",
+    "opening": 200,
+    "text": "It opens the doors and pulls everyone in, softly at first. Walk out, or turn the front to the doors. If Teo is in the party and you turn in time, it stands still for a long time."
+   }
+  ],
+  "arena": "Far Shore at night. A long beach with a road that begins in the sea and ends at a bus stop sign. Four more signs stand in the sand. An old piano plays somewhere, badly. Waves come in and wash away the tyre marks, so the beach is clean after each round.",
+  "party_trick": "A bus must stop for people who wait properly. Between two warnings, stand the team at a stop sign and turn the front to the road. The bus shows STOPPING, brakes beside you, and its engine is open for four seconds. When Teo falls, the bus stops for six seconds and turns its lights down. It waits for him.",
+  "lines": {
+   "start": "THIS BUS IS SLIGHTLY LATE. WE ARE SORRY.",
+   "phase2": "PLEASE HAVE YOUR TICKET READY, TEO RAMOS.",
+   "phase3": "LAST STOP. LAST STOP. PLEASE DO NOT GET OFF.",
+   "end": "SORRY FOR THE DELAY."
+  },
+  "reward": "3 lodestones, 10 driftwood, 10 wicks, 10 floats, and an effect that depends on the choice: the lamp-lit bus on the beach, or one parcel each week.",
+  "optional": true,
+  "place": "Far Shore (m27)",
+  "unlock": "After chapter 25. The bus stop sign shows a time of the game clock. Come back later than that time, because the bus is late. A bench or a night of sleep moves the clock, so nobody has to wait in real life.",
+  "recommended_level": 55,
+  "rule": "Late rule: 'late' is the number of extra frames between the end of the warning and the hit in phases 1 and 2. In phase 3 it is 0. An attack without 'late' is never late. In phases 1 and 2 a turn counts as in time only in these extra frames, after the star has gone out. An early turn still blocks, but it gives no bonus. In phase 3 the normal rule is back.",
+  "opening": [
+   [
+    "TEO",
+    "There is a bus stop. On a beach."
+   ],
+   [
+    "BRISA",
+    "What is a bus?"
+   ],
+   [
+    "TEO",
+    "Late, usually."
+   ],
+   [
+    "ILO",
+    "It says ten past eleven. It is eleven now."
+   ],
+   [
+    "TEO",
+    "Then we have at least half an hour."
+   ],
+   [
+    "OTTA",
+    "Something has two lights, out there on the water."
+   ],
+   [
+    "TEO",
+    "No. No way. That is mine. That is my bus."
+   ]
+  ],
+  "choice": {
+   "question": "The bus can drive this road home one more time. What does Teo do?",
+   "speaker": [
+    [
+     "TEO",
+     "One evening at my sister's table. Or a line that runs every week, without me."
+    ]
+   ],
+   "options": [
+    {
+     "id": "get_on",
+     "text": "\"One ticket, please. And back.\"",
+     "what": "Teo rides home for one evening. He eats at Ina's table and fixes her tap. Then he takes the last bus back, on time for once.",
+     "scene": [
+      [
+       "TEO",
+       "Do not wait up."
+      ],
+      [
+       "BRISA",
+       "I will wait up."
+      ],
+      [
+       "TEO",
+       "She says hello. She made too much. It is still warm."
+      ],
+      [
+       "OTTA",
+       "I like her more and more."
+      ]
+     ],
+     "price": "The road closes behind it for good. The bus is worn out and stays on Far Shore. If his radio is finished, he still hears Ina's voice. He will not see her again.",
+     "changes": "The bus stands on the beach with its lights on. It is Teo's second workshop and a warm place to rest. A photo of two people at a table hangs over the driver's seat."
+    },
+    {
+     "id": "send_parcel",
+     "text": "\"No ticket today. But I have a parcel.\"",
+     "what": "Teo gives his seat to a box: a card with all the pictures from his phone, eleven letters and one pot of Otta's soup. He tells the bus not to brake hard.",
+     "scene": [
+      [
+       "TEO",
+       "Tell her that I live by the sea now. She will not believe it."
+      ],
+      [
+       "BRISA",
+       "Will it come back?"
+      ],
+      [
+       "TEO",
+       "Yes. Late."
+      ],
+      [
+       "TEO",
+       "Socks. A toaster. And a drawing from her neighbour's kid. It was four minutes late."
+      ],
+      [
+       "BRISA",
+       "You are smiling."
+      ]
+     ],
+     "price": "He never sits at her table again. He says that it is fine. That evening he cleans one screwdriver for a very long time.",
+     "changes": "The bus runs each week. It brings one small parcel from Ina, with wicks or floats and a note. It is always late, and Teo is always at the stop before it."
+    }
+   ],
+   "same_in_both": "Teo stays in the isles and in the party. He has a shop, and people know his name. The end of chapter 25 does not change."
+  },
+  "ending": [
+   [
+    "TEO",
+    "You know, you were on time once."
+   ],
+   [
+    "TEO",
+    "I should have been there."
+   ],
+   [
+    "TEO",
+    "Thank you for the ride."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,1838 @@
+[
+ {
+  "id": "c06",
+  "number": 6,
+  "name": "A Form for Everything",
+  "area": "The halls and stairs of Inkstair",
+  "map_ids": [
+   "m07"
+  ],
+  "purpose": "Brisa asks an office for help for the first time and meets a kind man who says no. She loses Teo without a fight, because Teo chooses it. She learns that a polite wall is harder to hit than a winch.",
+  "opening": [
+   [
+    "NIM",
+    "Inkstair. Nine hundred steps. I will stay here and guard the ship."
+   ],
+   [
+    "QUENBY",
+    "Captain Vantar. You must be tired. Everybody is, after the stairs."
+   ],
+   [
+    "QUENBY",
+    "I am Osric Quenby. I am sorry about your arm. Please, sit."
+   ],
+   [
+    "BRISA",
+    "I will stand. I want my levels back. And the page of Isaura Vantar."
+   ],
+   [
+    "QUENBY",
+    "Form nine for the levels. And for the page..."
+   ],
+   [
+    "QUENBY",
+    "Excuse me. The tea is too hot. Form forty."
+   ],
+   [
+    "TEO",
+    "And a way home?"
+   ],
+   [
+    "QUENBY",
+    "That is new. I shall have to draw the form myself."
+   ],
+   [
+    "OTTA",
+    "Is there a form for lunch?"
+   ],
+   [
+    "QUENBY",
+    "Form three. In forty years I have refused nobody."
+   ],
+   [
+    "QUENBY",
+    "Mr. Ramos. That small lamp in your pocket. Does it ever go out?"
+   ],
+   [
+    "TEO",
+    "Only when I need it."
+   ]
+  ],
+  "middle": [
+   [
+    "OONA",
+    "Do you need a place in the line? One coin an hour."
+   ],
+   [
+    "TEO",
+    "You stand in line for a living?"
+   ],
+   [
+    "OONA",
+    "I sit. Standing is two coins."
+   ],
+   [
+    "BRISA",
+    "Whose coats are these?"
+   ],
+   [
+    "OONA",
+    "People left them to keep their place. Then they went home for supper."
+   ],
+   [
+    "OTTA",
+    "When was that, love?"
+   ],
+   [
+    "OONA",
+    "Before I was born."
+   ],
+   [
+    "OTTA",
+    "Is one of them yours?"
+   ],
+   [
+    "OONA",
+    "Grandad's. The green one. I check on it."
+   ],
+   [
+    "TEO",
+    "What was he waiting for?"
+   ],
+   [
+    "OONA",
+    "He never told us. He only said that he was nearly at the front."
+   ]
+  ],
+  "ending": [
+   [
+    "QUENBY",
+    "You served forty coats in one evening. Thank you. I mean that."
+   ],
+   [
+    "QUENBY",
+    "But I have counted the book. It is 4,112 levels short."
+   ],
+   [
+    "QUENBY",
+    "Mr. Ramos carries them. I must call him stolen property."
+   ],
+   [
+    "BRISA",
+    "He is a man. He came by bus."
+   ],
+   [
+    "QUENBY",
+    "Those levels belong to other people, Captain. What would you call it?"
+   ],
+   [
+    "PERPETUA",
+    "Ramos, Teo. One piece. Stolen. Sign here, please."
+   ],
+   [
+    "BRISA",
+    "Stand behind me, Teo."
+   ],
+   [
+    "TEO",
+    "Look at the kids on the stairs. Their pikes are shaking."
+   ],
+   [
+    "TEO",
+    "I will wait in your vault. I am good at waiting. I used to take the bus."
+   ],
+   [
+    "TEO",
+    "Hold my phone. Do not drop it. Everybody drops it."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "TEO",
+    "Hi! This is a recording. Mostly."
+   ]
+  ],
+  "party_talk": [
+   "TEO: I took a number. It is a letter.",
+   "OTTA: Thirty landings and not one kitchen. Who builds like this?",
+   "BRISA: He was kind to us. I do not like that."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Please Wait Here",
+    "kind": "clear",
+    "place": "The Arrival Hall. Eight windows in a wall of white wood, all shut. A sign says that there are nine. A painted line on the floor says WAIT.",
+    "goal": "Beat the Nayblocks that stamp everybody who crosses the painted line.",
+    "waves": [
+     {
+      "nayblock": 3
+     },
+     {
+      "nayblock": 4
+     }
+    ],
+    "twist": "Each stamp leaves the word NO on the floor for 4 seconds. It slows whoever stands on it. The Nayblocks can step on it too.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The team walks over fewer than 4 stamps"
+    ],
+    "reward": "Coins, 3 paperbark and a visitor's badge with your name spelled wrong"
+   },
+   {
+    "n": 2,
+    "name": "White, Pink, Yellow",
+    "kind": "gather",
+    "place": "The Copy Room. A great hand press stands in the middle and prints by itself. Paper hangs from the ceiling to dry.",
+    "goal": "Gather one white, one pink and one yellow sheet of Brisa's form.",
+    "waves": [
+     {
+      "triplicate": 3
+     },
+     {
+      "triplicate": 3,
+      "nayblock": 2
+     },
+     {
+      "triplicate": 6
+     }
+    ],
+    "twist": "The Triplicates carry the sheets. The colour that you still need shines, so tap that one. The press prints three more every 20 seconds.",
+    "stars": [
+     "Gather the three sheets",
+     "Nobody falls",
+     "Finish before the press has printed 3 times"
+    ],
+    "reward": "Coins, 3 paperbark and 2 Floats"
+   },
+   {
+    "n": 3,
+    "name": "Back in Five Minutes",
+    "kind": "mini",
+    "place": "The end of the Arrival Hall. A wooden booth stands there, and it is on no plan. A small light burns behind its shutter. The sign has hung on it for thirty years.",
+    "goal": "Get window nine to open and stay open.",
+    "waves": [
+     {
+      "nayblock": 3
+     }
+    ],
+    "enemy": "window_nine",
+    "twist": "The wood takes almost no damage. The shutter opens only after the booth has struck. Keep your skills for the light inside.",
+    "stars": [
+     "Beat Window Nine",
+     "Nobody falls",
+     "Use 3 skills while the shutter is open"
+    ],
+    "reward": "Coins, 1 seal wax and Brisa's form with a real stamp: APPROVED"
+   },
+   {
+    "n": 4,
+    "name": "Cut Here",
+    "kind": "break",
+    "place": "The Corridor of Permits. Twelve doors in a row, each held shut with red ribbon. Somebody has written CUT HERE and struck it out.",
+    "goal": "Cut the 6 red ribbons that hold the permit doors shut.",
+    "waves": [
+     {
+      "red_tape": 3
+     },
+     {
+      "red_tape": 2,
+      "nayblock": 3
+     }
+    ],
+    "twist": "Only the ribbon with a loose end can be cut. Tap it. Each cut opens a door, and a new loose end shows on another one.",
+    "stars": [
+     "Cut 6 ribbons",
+     "Nobody falls",
+     "Nobody is caught by a Red Tape"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks"
+   },
+   {
+    "n": 5,
+    "name": "The Ink Cellar",
+    "kind": "hold",
+    "place": "Under the stairs. Violet ink runs from five brass taps into stone basins. Posy's ladder is the only dry place.",
+    "goal": "Protect Posy for 60 seconds while she closes the five ink taps.",
+    "waves": [
+     {
+      "wellspit": 3
+     },
+     {
+      "wellspit": 2,
+      "triplicate": 3
+     },
+     {
+      "wellspit": 3,
+      "nayblock": 2
+     }
+    ],
+    "twist": "The low half of the floor is under ink, and Wellspits drink there. Each tap that Posy closes makes one part of the floor dry.",
+    "stars": [
+     "All five taps are closed",
+     "Posy keeps more than half her health",
+     "No Wellspit drinks more than twice"
+    ],
+    "reward": "Coins, 3 paperbark, 2 Wicks and a violet thumb print that does not wash off"
+   },
+   {
+    "n": 6,
+    "name": "One Step More",
+    "kind": "mini",
+    "place": "The Great Stair at night, between landing two and three. Forty steps, all worn. Everybody stumbles at the top.",
+    "goal": "Find the step that makes the whole town stumble, and beat it.",
+    "waves": [
+     {
+      "triplicate": 3
+     }
+    ],
+    "enemy": "forty_first_step",
+    "twist": "The stair lamps go out one by one. When the last lamp is dark, watch the floor. The footprints light up where the step runs.",
+    "stars": [
+     "Beat the Forty-First Step",
+     "Nobody falls",
+     "Stumble no more than once"
+    ],
+    "reward": "Coins, 1 seal wax and a stair with forty-one steps"
+   },
+   {
+    "n": 7,
+    "name": "Paper Slide",
+    "kind": "run",
+    "place": "The upper stair, steep and white. Three hundred years of old forms lean against the attic door. The door gives way.",
+    "goal": "Climb six landings before the old forms bury the stair.",
+    "waves": [
+     {
+      "half_landing": 1,
+      "nayblock": 2
+     },
+     {
+      "half_landing": 2,
+      "triplicate": 3
+     }
+    ],
+    "twist": "A wave of paper comes down every 10 seconds. Walk into a doorway, or behind a Half Landing that lies flat, and it goes past you.",
+    "stars": [
+     "Reach the top",
+     "Nobody falls",
+     "No wave of paper touches the team"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Floats"
+   },
+   {
+    "n": 8,
+    "name": "A Sandwich for a Coat",
+    "kind": "escort",
+    "place": "The Long Landing. Forty coats stand in one line toward a wall. There was a window in that wall once.",
+    "goal": "Walk with Oona to the green coat. She brings it a sandwich every day.",
+    "waves": [
+     {
+      "red_tape": 2,
+      "nayblock": 3
+     },
+     {
+      "half_landing": 1,
+      "wellspit": 2,
+      "triplicate": 3
+     }
+    ],
+    "twist": "Oona obeys every painted line on the floor. She stops there until the team stands beside her.",
+    "stars": [
+     "Oona reaches the green coat",
+     "Nobody falls",
+     "The sandwich is not squashed"
+    ],
+    "reward": "Coins, 3 paperbark and half a sandwich, still good"
+   },
+   {
+    "n": 9,
+    "name": "The Queue",
+    "kind": "boss",
+    "place": "The Long Landing at closing time. The lamps go down. The line turns its forty collars toward you.",
+    "goal": "Get past forty coats that will not lose their place.",
+    "waves": [],
+    "enemy": "the_queue",
+    "twist": "The team walks straight to your tap. If that way goes through the line, it is pushing in, and all forty coats answer. Walk round the end.",
+    "stars": [
+     "Beat the Queue",
+     "Nobody falls",
+     "Nobody pushes in"
+    ],
+    "reward": "Double coins, 3 seal wax, a coat button and 7 Wicks from the lamp of window nine"
+   }
+  ]
+ },
+ {
+  "id": "c07",
+  "number": 7,
+  "name": "Undelivered",
+  "area": "Paperbark Wood by night",
+  "map_ids": [
+   "m08"
+  ],
+  "purpose": "Ilo leads the party through the wood as a guest and sees what his silence did. He opens a letter for the first time in his life and signs the crew book. Brisa learns to follow somebody younger.",
+  "opening": [
+   [
+    "ILO",
+    "Registry courier. An order for you, Captain. Sign here, please."
+   ],
+   [
+    "BRISA",
+    "It says that I must leave the isle. Tonight."
+   ],
+   [
+    "ILO",
+    "I never look. I carried the one for your friend, too. It was thin."
+   ],
+   [
+    "ILO",
+    "One sheet. For a whole person. I keep thinking about that."
+   ],
+   [
+    "TEO",
+    "This is a recording. Mostly. Hi, kid with the kite."
+   ],
+   [
+    "ILO",
+    "Is he in there?"
+   ],
+   [
+    "BRISA",
+    "No. He is in the vault, behind the Stacks."
+   ],
+   [
+    "ILO",
+    "The stairs are watched. But there is a path through the wood."
+   ],
+   [
+    "BRISA",
+    "Why do you tell me that?"
+   ],
+   [
+    "ILO",
+    "I do not know. I have never told anyone anything."
+   ],
+   [
+    "OTTA",
+    "Have you eaten?"
+   ],
+   [
+    "ILO",
+    "I am on duty."
+   ]
+  ],
+  "middle": [
+   [
+    "BRISA",
+    "This tree is full of letters."
+   ],
+   [
+    "ILO",
+    "They are for the sixty ships. People still write to them."
+   ],
+   [
+    "BRISA",
+    "The ships never came back."
+   ],
+   [
+    "ILO",
+    "No. So there is no address. I was told to hang them in the wood."
+   ],
+   [
+    "OTTA",
+    "How old were you?"
+   ],
+   [
+    "ILO",
+    "Twelve. I thought that somebody else picked them up at night."
+   ],
+   [
+    "BRISA",
+    "Did you ask?"
+   ],
+   [
+    "ILO",
+    "..."
+   ],
+   [
+    "TEO",
+    "Your message could not be sent. Try again?"
+   ],
+   [
+    "TEO",
+    "Sorry. That one is automatic."
+   ],
+   [
+    "OTTA",
+    "Lamp up, loves. Something in that tree has just looked at us."
+   ]
+  ],
+  "ending": [
+   [
+    "ILO",
+    "It is still breathing. Paper should not breathe."
+   ],
+   [
+    "OTTA",
+    "It wants something, that is all. Read it one."
+   ],
+   [
+    "ILO",
+    "They are sealed."
+   ],
+   [
+    "BRISA",
+    "I know."
+   ],
+   [
+    "ILO",
+    "'Dear Papa. The roof is mended. You can come home now.'"
+   ],
+   [
+    "ILO",
+    "It is thirty-nine years old. She drew the roof."
+   ],
+   [
+    "BRISA",
+    "Read the next one."
+   ],
+   [
+    "PIERS",
+    "Courier Fenn! You are forty minutes late. You have never been late."
+   ],
+   [
+    "ILO",
+    "I know. Tell them that I am on a long round."
+   ],
+   [
+    "PIERS",
+    "Is there a form for that?"
+   ],
+   [
+    "OTTA",
+    "There is a crew book. And there is soup. Sit down, both of you."
+   ],
+   [
+    "ILO",
+    "I would like to sign the book, please."
+   ]
+  ],
+  "party_talk": [
+   "TEO: I cannot be hurt. I am a picture. It still stings.",
+   "ILO: These trees like it when you walk softly. Or I like it.",
+   "OTTA: A boy who says that he is not hungry is hungry."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "The Wrong Door",
+    "kind": "sneak",
+    "place": "The back steps of Inkstair and the gate to the wood. Three wardens swing their lamps. The youngest one hums.",
+    "goal": "Cross three circles of lamp light and reach the gate of the wood.",
+    "waves": [
+     {
+      "nayblock": 3
+     },
+     {
+      "curlbark": 3
+     }
+    ],
+    "twist": "The lamps swing in a slow, fixed time. Tap from one dark place to the next, and wait there. Light on the team wakes the next wave early.",
+    "stars": [
+     "Reach the gate",
+     "Nobody falls",
+     "No lamp finds the team"
+    ],
+    "reward": "Coins, 3 paperbark and the tune that the young warden hums"
+   },
+   {
+    "n": 2,
+    "name": "White Trees",
+    "kind": "clear",
+    "place": "The first trees. Trunks like rolled paper, white in the moon. Bark hangs down in long strips and whispers.",
+    "goal": "Clear the path of rolling bark, so that Ilo can find his marks.",
+    "waves": [
+     {
+      "curlbark": 3
+     },
+     {
+      "curlbark": 3,
+      "nayblock": 2
+     },
+     {
+      "curlbark": 5
+     }
+    ],
+    "twist": "Turn the front to a rolling Curlbark in time, and it bounces back. If a tree is behind it, it sticks there, open, for 2 seconds.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Make 5 Curlbarks hit a tree"
+    ],
+    "reward": "Coins, 3 paperbark and 2 Floats"
+   },
+   {
+    "n": 3,
+    "name": "Nine Hundred Love Letters",
+    "kind": "mini",
+    "place": "A clearing with one old lamp post. The ground is white with wing dust. Something large is reading.",
+    "goal": "Get past the great moth that has eaten the post of a whole summer.",
+    "waves": [
+     {
+      "wordmoth": 3
+     }
+    ],
+    "enemy": "my_dearest",
+    "twist": "The lamp post is the only light. When she covers it with her wings, only the writing on them can be seen.",
+    "stars": [
+     "Beat My Dearest",
+     "Nobody falls",
+     "No P.S. hits the team"
+    ],
+    "reward": "Coins, 1 seal wax and one sentence that an old man in Inkstair should have read long ago"
+   },
+   {
+    "n": 4,
+    "name": "This Side Up",
+    "kind": "gather",
+    "place": "A dip in the wood where a post cart fell over, long ago. Parcels lie in the fern. Some of them breathe.",
+    "goal": "Catch 5 lost parcels before they run off to look for an address.",
+    "waves": [
+     {
+      "parcelmite": 3
+     },
+     {
+      "parcelmite": 3,
+      "wordmoth": 2
+     },
+     {
+      "parcelmite": 4
+     }
+    ],
+    "twist": "Each Parcelmite runs away after 20 seconds. Turn the front to it, and it bumps into the bow and falls over.",
+    "stars": [
+     "Catch 5 parcels",
+     "Nobody falls",
+     "Catch 8 parcels"
+    ],
+    "reward": "Coins, 3 paperbark and a pair of knitted socks for nobody you know"
+   },
+   {
+    "n": 5,
+    "name": "Follow the Thread",
+    "kind": "escort",
+    "place": "Deep wood without a path. Ilo walks in front with his thread and a small lamp. Moths come from all sides.",
+    "goal": "Walk with Ilo to the big tree and keep his lamp burning.",
+    "waves": [
+     {
+      "wordmoth": 3,
+      "curlbark": 2
+     },
+     {
+      "wordmoth": 4,
+      "parcelmite": 2
+     }
+    ],
+    "twist": "The lamp shows the path, but it draws the moths. Tap Ilo and he covers it. Fewer moths come, but nobody can walk on until you tap him again.",
+    "stars": [
+     "Ilo reaches the tree",
+     "Nobody falls",
+     "The lamp never goes out"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks"
+   },
+   {
+    "n": 6,
+    "name": "Ten Metres Up",
+    "kind": "mini",
+    "place": "A round clearing. A tree has grown under an old post box and lifted it above the branches. It is hungry.",
+    "goal": "Bring down the post box that nobody has been able to reach for seventy years.",
+    "waves": [
+     {
+      "parcelmite": 3
+     }
+    ],
+    "enemy": "old_highpost",
+    "twist": "It swallows one hero at a time and keeps that hero safe, dry and very annoyed. Tap the box when it hangs low. After three skills it spits.",
+    "stars": [
+     "Beat Old Highpost",
+     "Nobody falls",
+     "Nobody stays in the box longer than 6 seconds"
+    ],
+    "reward": "Coins, 1 seal wax and a letter with Ilo's own name on it. He puts it in his bag and says nothing"
+   },
+   {
+    "n": 7,
+    "name": "The Letter Tree",
+    "kind": "hold",
+    "place": "One huge white tree. Thousands of letters hang from it on thread and turn in the wind. Some are new.",
+    "goal": "Hold the foot of the tree for 70 seconds while Ilo climbs and cuts letters free.",
+    "waves": [
+     {
+      "curlbark": 3,
+      "wordmoth": 2
+     },
+     {
+      "red_tape": 2,
+      "parcelmite": 3
+     },
+     {
+      "wordmoth": 4,
+      "curlbark": 3
+     }
+    ],
+    "twist": "Letters fall while Ilo works. A Wordmoth that reaches one eats it and becomes stronger. Walk over the letters first to pick them up.",
+    "stars": [
+     "Ilo finishes",
+     "Nobody falls",
+     "No letter is eaten"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Floats"
+   },
+   {
+    "n": 8,
+    "name": "The Folded Bridge",
+    "kind": "puzzle",
+    "place": "A gap between two high banks. A bridge of white bark lies folded on the far side like a paper fan. A crank stands on yours.",
+    "goal": "Turn the crank 3 times to unfold the bridge, and cross it.",
+    "waves": [
+     {
+      "red_tape": 1,
+      "curlbark": 4
+     },
+     {
+      "wellspit": 2,
+      "wordmoth": 3
+     }
+    ],
+    "twist": "With the team at the crank, each turn unfolds one part. An enemy that touches the crank folds one part back. Turn the front to the path and keep them off.",
+    "stars": [
+     "Cross the bridge",
+     "Nobody falls",
+     "The bridge never folds back"
+    ],
+    "reward": "Coins, 3 paperbark, 2 Wicks and a bridge that stays open"
+   },
+   {
+    "n": 9,
+    "name": "I Hope This Finds You",
+    "kind": "boss",
+    "place": "A hill above the wood with no trees. Every window of Inkstair can be seen from here. The stag stands and looks at them.",
+    "goal": "Stop the Dead Letter before the wind takes it apart.",
+    "waves": [],
+    "enemy": "dead_letter",
+    "twist": "The wind changes side every 15 seconds and shows it with loose sheets. The stag always runs with the wind. Turn the front to it, and it stops.",
+    "stars": [
+     "Beat the Dead Letter",
+     "Nobody falls",
+     "Never let it reach the edge of the hill"
+    ],
+    "reward": "Double coins, 3 seal wax, 7 Wicks, Ilo Fenn joins, and one full bag of letters for sixty ships"
+   }
+  ]
+ },
+ {
+  "id": "c08",
+  "number": 8,
+  "name": "Terrace Road",
+  "area": "Rain steps, terraces and farms below the Stacks",
+  "map_ids": [
+   "m09"
+  ],
+  "purpose": "A long climb in the rain with only a picture of Teo. Brisa finds out that she talks to it when nobody listens. A gate shows her what help becomes when nobody tells it to stop.",
+  "opening": [
+   [
+    "ILO",
+    "Terrace Road. Three thousand steps. It rains on all of them."
+   ],
+   [
+    "TEO",
+    "Good news. I am waterproof. Bad news. The phone is not."
+   ],
+   [
+    "OTTA",
+    "Under the lid with you."
+   ],
+   [
+    "PIERS",
+    "Captain Vantar. An order. Sign here, please."
+   ],
+   [
+    "BRISA",
+    "What does it say?"
+   ],
+   [
+    "PIERS",
+    "That you must stop."
+   ],
+   [
+    "BRISA",
+    "And if I do not sign?"
+   ],
+   [
+    "PIERS",
+    "Then I must come back tomorrow. It is a lot of steps."
+   ],
+   [
+    "BRISA",
+    "Give me the pen."
+   ],
+   [
+    "PIERS",
+    "Thank you. You have now been stopped. Good evening."
+   ],
+   [
+    "ILO",
+    "He is very good at his job."
+   ],
+   [
+    "OTTA",
+    "He forgot his umbrella."
+   ]
+  ],
+  "middle": [
+   [
+    "BRISA",
+    "Teo. Are you awake?"
+   ],
+   [
+    "TEO",
+    "Hi! This is a recording. Mostly."
+   ],
+   [
+    "BRISA",
+    "Your bowl is here. Otta will not let anyone move it."
+   ],
+   [
+    "TEO",
+    "To hear a message again, say 'again'."
+   ],
+   [
+    "BRISA",
+    "I let you walk down those stairs."
+   ],
+   [
+    "TEO",
+    "Ina? It is me. I am fine. I will be late."
+   ],
+   [
+    "TEO",
+    "Do not wait with dinner. Eat something. Please."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "TEO",
+    "Wrong recording. Sorry."
+   ],
+   [
+    "BRISA",
+    "Again."
+   ],
+   [
+    "TEO",
+    "Ina? It is me. I am fine. I will be late."
+   ]
+  ],
+  "ending": [
+   [
+    "OLWEN",
+    "Philippa Purley. My grandmother's great-grandmother."
+   ],
+   [
+    "OLWEN",
+    "She had enough. She bought a cow. It says so on the stone."
+   ],
+   [
+    "LUBIN",
+    "The cow was called Button."
+   ],
+   [
+    "BRISA",
+    "Gate. She was paid. She was warm."
+   ],
+   [
+    "TOLLKEEPER",
+    "PAID?"
+   ],
+   [
+    "BRISA",
+    "Paid."
+   ],
+   [
+    "TOLLKEEPER",
+    "THEN. GO THROUGH."
+   ],
+   [
+    "TEO",
+    "Hello? Is this on? They gave me soup. It is bad."
+   ],
+   [
+    "BRISA",
+    "That is not a recording."
+   ],
+   [
+    "TEO",
+    "No. You are close now. This one is live. Hi, Brisa."
+   ],
+   [
+    "BRISA",
+    "Eat it anyway."
+   ]
+  ],
+  "party_talk": [
+   "OTTA: Good rain. At home we would drink it.",
+   "TEO: Step one thousand and six. My feet are only light. They still complain.",
+   "ILO: I carried a door up here once. Nobody told me why."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Lost Property",
+    "kind": "clear",
+    "place": "The foot of the road. Hundreds of black umbrellas stand open in the rain, in rows, as if they waited for somebody.",
+    "goal": "Clear a way through the umbrellas.",
+    "waves": [
+     {
+      "ferrule": 3
+     },
+     {
+      "ferrule": 2,
+      "curlbark": 3
+     }
+    ],
+    "twist": "When the rain is heavy, other enemies hide under a Ferrule and take less damage. Tap the umbrella first.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Beat 3 Ferrules while they are closed"
+    ],
+    "reward": "Coins, 3 paperbark and the umbrella of Piers"
+   },
+   {
+    "n": 2,
+    "name": "Uphill Water",
+    "kind": "run",
+    "place": "Three hundred narrow steps between two walls. The drain above is broken, and all the rain takes the stairs.",
+    "goal": "Climb to the broken drain while water comes down the steps.",
+    "waves": [
+     {
+      "downspout": 3
+     },
+     {
+      "downspout": 2,
+      "ferrule": 2
+     }
+    ],
+    "twist": "A surge comes down every 12 seconds. Turn the front uphill, and the bow cuts the water like a ship. From the side, it washes the team down ten steps.",
+    "stars": [
+     "Reach the drain",
+     "Nobody falls",
+     "The team never slides"
+    ],
+    "reward": "Coins, 3 paperbark and 2 Floats"
+   },
+   {
+    "n": 3,
+    "name": "The Parade",
+    "kind": "mini",
+    "place": "A wide straight terrace with old flag holes in the ground. White lines show where a crowd should stand. There is no crowd.",
+    "goal": "Stop the great umbrella that marches here alone when it rains.",
+    "waves": [
+     {
+      "ferrule": 3
+     }
+    ],
+    "enemy": "parade_canopy",
+    "twist": "It follows the white parade line exactly. Under its cloth no rain falls, and the team heals a little there.",
+    "stars": [
+     "Beat the Parade Canopy",
+     "Nobody falls",
+     "Walk 50 steps under it"
+    ],
+    "reward": "Coins, 1 seal wax and a parade that really happened"
+   },
+   {
+    "n": 4,
+    "name": "Goats First",
+    "kind": "escort",
+    "place": "Farm terraces with low walls and beans on poles. Lubin's six goats want to go home. They do not hurry.",
+    "goal": "Bring at least 4 of the 6 goats to the farm.",
+    "waves": [
+     {
+      "parcelmite": 3,
+      "ferrule": 2
+     },
+     {
+      "downspout": 3,
+      "curlbark": 3
+     }
+    ],
+    "twist": "The goats eat paper. A goat beside a Curlbark or a Parcelmite finishes it in three bites. They will not eat umbrellas.",
+    "stars": [
+     "4 goats come home",
+     "Nobody falls",
+     "All 6 goats come home"
+    ],
+    "reward": "Coins, 3 paperbark, 2 Wicks and a cheese that has seen the rain"
+   },
+   {
+    "n": 5,
+    "name": "The Farm Behind the Water",
+    "kind": "puzzle",
+    "place": "A waterfall across the road. A light burns behind it. Two old water gates stand left and right, each with one crank.",
+    "goal": "Tap the cranks of both water gates until the waterfall opens like a curtain.",
+    "waves": [
+     {
+      "downspout": 2,
+      "wordmoth": 3
+     },
+     {
+      "half_landing": 2,
+      "ferrule": 2
+     }
+    ],
+    "twist": "One gate sends the water left, the other right. Set them so that the water carries the enemies off the terrace.",
+    "stars": [
+     "Open the waterfall",
+     "Nobody falls",
+     "Wash away 3 enemies"
+    ],
+    "reward": "Coins, 3 paperbark, 3 Floats and a dry place to sleep"
+   },
+   {
+    "n": 6,
+    "name": "Forty Fingers of Rain",
+    "kind": "mini",
+    "place": "The Weather Terrace. A glass tube on brass legs stands in its own small ring of rain. Everywhere else, the evening is dry for once.",
+    "goal": "Stop the rain gauge that makes its own rain.",
+    "waves": [
+     {
+      "downspout": 3
+     }
+    ],
+    "enemy": "full_measure",
+    "twist": "Its water mark climbs all the time. At forty it must kneel and pour itself out to the front. Walk behind it. That is your moment.",
+    "stars": [
+     "Beat Full Measure",
+     "Nobody falls",
+     "Be behind it when it pours out"
+    ],
+    "reward": "Coins, 1 seal wax and the first dry morning on the farms in nine years"
+   },
+   {
+    "n": 7,
+    "name": "The Slipping Field",
+    "kind": "hold",
+    "place": "A bean field that slides downhill, one hand each minute. Olwen's family pushes poles into the wall below it.",
+    "goal": "Protect the farmers for 70 seconds while they prop the wall.",
+    "waves": [
+     {
+      "curlbark": 4,
+      "ferrule": 2
+     },
+     {
+      "half_landing": 2,
+      "downspout": 2
+     },
+     {
+      "downspout": 2,
+      "parcelmite": 3
+     }
+    ],
+    "twist": "The whole field leans more after each wave. Rolling enemies become faster downhill. Fight from the high side.",
+    "stars": [
+     "The wall holds",
+     "Nobody falls",
+     "Not one bean pole breaks"
+    ],
+    "reward": "Coins, 3 paperbark and a bag of beans, which is the best pay on this road"
+   },
+   {
+    "n": 8,
+    "name": "Small Change",
+    "kind": "duel",
+    "place": "The empty toll houses under the gate. Each one has a small slot and a big sign. The number on the sign grows as you read it.",
+    "goal": "Beat the three walking stairs that guard the last bend.",
+    "waves": [
+     {
+      "half_landing": 3
+     },
+     {
+      "half_landing": 2,
+      "ferrule": 2
+     }
+    ],
+    "twist": "Tap the slot of a toll house to pay one coin, and all enemies stop for 2 seconds. It works three times and costs more each time.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Do not pay"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks"
+   },
+   {
+    "n": 9,
+    "name": "The Price Has Changed",
+    "kind": "boss",
+    "place": "The top bend. A stone gate stands across the road, then stands up. Its box is so full that the lid does not close.",
+    "goal": "Get through the Tollkeeper without paying four hundred thousand coins.",
+    "waves": [],
+    "enemy": "tollkeeper",
+    "twist": "Its iron doors stop your hits. Turn the front to its white star in time, and the doors hang open for 4 seconds. Walk through to the money box.",
+    "stars": [
+     "Beat the Tollkeeper",
+     "Nobody falls",
+     "Walk through its open door once"
+    ],
+    "reward": "Double coins, 3 seal wax, 7 Wicks, and a free road for everyone from now on"
+   }
+  ]
+ },
+ {
+  "id": "c09",
+  "number": 9,
+  "name": "Stolen Property",
+  "area": "The Stacks, a dungeon of moving shelves",
+  "map_ids": [
+   "m10"
+  ],
+  "purpose": "The party frees Teo and finds Isaura's proof: the chains feed the storm. Until stage 6 the light picture fights, from stage 7 the real Teo. Brisa stops asking the office and starts to read for herself.",
+  "opening": [
+   [
+    "HUGO",
+    "I close my eyes from two to three. I am not tired. I only say it."
+   ],
+   [
+    "BRISA",
+    "Why?"
+   ],
+   [
+    "HUGO",
+    "I owe your friend four hundred coins. I cannot pay a book."
+   ],
+   [
+    "BRISA",
+    "What book?"
+   ],
+   [
+    "HUGO",
+    "They write him in tomorrow. All of him. Then he stays on the shelf."
+   ],
+   [
+    "PHOEBE",
+    "Quiet, please. What are you looking for?"
+   ],
+   [
+    "BRISA",
+    "A man. Twenty-nine. Tired. Makes jokes."
+   ],
+   [
+    "PHOEBE",
+    "Then not the serious shelves. Row nine, all the way down."
+   ],
+   [
+    "PHOEBE",
+    "Take care. The shelves move at night. Nobody asked them to."
+   ],
+   [
+    "ILO",
+    "I brought orders to that door for five years. I never saw behind it."
+   ],
+   [
+    "TEO",
+    "Low battery. Nineteen percent. That is also my mood."
+   ],
+   [
+    "OTTA",
+    "Shoes off, loves. We walk quietly."
+   ]
+  ],
+  "middle": [
+   [
+    "TEO",
+    "You took your time. I can play cards now. Badly."
+   ],
+   [
+    "BRISA",
+    "Stand up."
+   ],
+   [
+    "TEO",
+    "Is my phone dry?"
+   ],
+   [
+    "BRISA",
+    "It talked to your sister."
+   ],
+   [
+    "TEO",
+    "..."
+   ],
+   [
+    "TEO",
+    "It does that when it is low."
+   ],
+   [
+    "ILO",
+    "I carried the order that put you here."
+   ],
+   [
+    "TEO",
+    "Did you read it?"
+   ],
+   [
+    "ILO",
+    "No. I read them now."
+   ],
+   [
+    "TEO",
+    "Good. How is the spelling?"
+   ],
+   [
+    "ILO",
+    "Bad."
+   ],
+   [
+    "PHOEBE",
+    "I can lend him to you for two weeks. After that there is a fine."
+   ]
+  ],
+  "ending": [
+   [
+    "INDEX",
+    "VANTAR, BRISA. VANTAR, ISAURA. COUNT CORRECT."
+   ],
+   [
+    "ILO",
+    "This drawer was locked. There are numbers in it. Two winters of them."
+   ],
+   [
+    "BRISA",
+    "She puts a line through her sevens. That is her hand."
+   ],
+   [
+    "ILO",
+    "Chain load on the left. Height of the storm on the right."
+   ],
+   [
+    "TEO",
+    "They go up together. Every time."
+   ],
+   [
+    "OTTA",
+    "Say it in small words, love."
+   ],
+   [
+    "ILO",
+    "The chains do not hold the storm away. They feed it."
+   ],
+   [
+    "OTTA",
+    "..."
+   ],
+   [
+    "BRISA",
+    "And for this they took her name."
+   ],
+   [
+    "ILO",
+    "The struck pages are in a room upstairs. I have a key."
+   ],
+   [
+    "ILO",
+    "I never asked what it opens."
+   ]
+  ],
+  "party_talk": [
+   "OTTA: So many books, and not one with a gravy stain. Nobody loves them.",
+   "TEO: Row nine is behind row four. Of course it is.",
+   "ILO: If a shelf bows, step back. It is not being polite."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Two to Three",
+    "kind": "sneak",
+    "place": "The vault gate of the Stacks. Hugo sits in his chair with his eyes shut, very stiff. Behind him are ten thousand drawers.",
+    "goal": "Reach the first ladder while Hugo pretends to sleep.",
+    "waves": [
+     {
+      "slidejaw": 3
+     },
+     {
+      "slidejaw": 2,
+      "nayblock": 3
+     }
+    ],
+    "twist": "Some drawers in the walls shake a little. Those are Slidejaws. Walk along the other side of the corridor and they stay asleep.",
+    "stars": [
+     "Reach the ladder",
+     "Nobody falls",
+     "Wake no more than 3 drawers"
+    ],
+    "reward": "Coins, 3 paperbark and Hugo's best snore"
+   },
+   {
+    "n": 2,
+    "name": "Shelf Mark",
+    "kind": "puzzle",
+    "place": "Six tall shelves on rails. A crank with a brass arrow stands in the middle. The exit is behind the wrong shelf.",
+    "goal": "Move the shelves with the crank until the exit is free.",
+    "waves": [
+     {
+      "slidejaw": 3,
+      "wellspit": 2
+     },
+     {
+      "triplicate": 6,
+      "slidejaw": 2
+     }
+    ],
+    "twist": "Tap the crank, and two shelves move at once. A shelf that slides pushes enemies in front of it and closes the way for shots.",
+    "stars": [
+     "Open the exit",
+     "Nobody falls",
+     "Use the crank no more than 5 times"
+    ],
+    "reward": "Coins, 3 paperbark and 2 Floats"
+   },
+   {
+    "n": 3,
+    "name": "Quiet, Please",
+    "kind": "mini",
+    "place": "The Great Reading Room. Two hundred empty chairs. One green lamp is lit, and it turns its head when you breathe.",
+    "goal": "Get past the lamp that has kept the room quiet for ninety years.",
+    "waves": [
+     {
+      "wordmoth": 3
+     }
+    ],
+    "enemy": "hushlamp",
+    "twist": "A small ear at the top of the screen fills with each skill. When it is full, the lamp gets angry. Use no skill for a while and it empties.",
+    "stars": [
+     "Beat the Hushlamp",
+     "Nobody falls",
+     "The ear is full no more than twice"
+    ],
+    "reward": "Coins, 1 seal wax and a reading room with people in it"
+   },
+   {
+    "n": 4,
+    "name": "Hot Wax",
+    "kind": "break",
+    "place": "The Sealed Row. Four doors, each with a red wax seal as big as a table. Small candles walk up and down in front of them.",
+    "goal": "Break the 4 great seals on the way down.",
+    "waves": [
+     {
+      "dripseal": 2,
+      "nayblock": 3
+     },
+     {
+      "dripseal": 2,
+      "slidejaw": 3
+     }
+    ],
+    "twist": "A cold seal is hard. Stand beside it until a Dripseal drops hot wax there. Walk out, then tap the seal while it glows.",
+    "stars": [
+     "Break 4 seals",
+     "Nobody falls",
+     "Break each seal while it glows"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks"
+   },
+   {
+    "n": 5,
+    "name": "Row Nine",
+    "kind": "run",
+    "place": "A corridor of shelves so high that the top is dark. A sign says NO RUNNING. The shelves behind you begin to close.",
+    "goal": "Run to the vault door before the shelves meet.",
+    "waves": [
+     {
+      "slidejaw": 3,
+      "red_tape": 1
+     },
+     {
+      "triplicate": 3,
+      "dripseal": 1,
+      "half_landing": 1
+     }
+    ],
+    "twist": "The shelves close from behind. A Half Landing that lies flat holds them open for some seconds. Let it fall between them, then run on.",
+    "stars": [
+     "Reach the vault door",
+     "Nobody falls",
+     "Touch no closing shelf"
+    ],
+    "reward": "Coins, 3 paperbark, 2 Wicks and a sign that says NO RUNNING"
+   },
+   {
+    "n": 6,
+    "name": "Two Halves of a Good Dog",
+    "kind": "mini",
+    "place": "The Long Shelf before the vault, forty metres of books. At one end sits the front of a stone dog. At the other end, the back.",
+    "goal": "Get past both ends of the longest shelf in the Stacks.",
+    "waves": [
+     {
+      "slidejaw": 3
+     }
+    ],
+    "enemy": "bookends",
+    "twist": "The two halves push the shelf together from both sides. Books that fall out make steps, and you can climb over.",
+    "stars": [
+     "Beat the Bookends",
+     "Nobody falls",
+     "Never stand between them when they push"
+    ],
+    "reward": "Coins, 1 seal wax, and one whole dog. Teo Ramos is free"
+   },
+   {
+    "n": 7,
+    "name": "Due Back in Two Weeks",
+    "kind": "hold",
+    "place": "The loan desk at the foot of the ladder. Phoebe writes a card for Teo. She has very neat handwriting. It is not fast.",
+    "goal": "Protect Phoebe for 70 seconds while she fills in the loan card.",
+    "waves": [
+     {
+      "nayblock": 3,
+      "dripseal": 1
+     },
+     {
+      "slidejaw": 3,
+      "wellspit": 2
+     },
+     {
+      "triplicate": 3,
+      "dripseal": 2,
+      "half_landing": 1
+     }
+    ],
+    "twist": "Ink that lands on the desk makes Phoebe start the line again. Stand at the desk, turn the front to the Wellspits, and the bow stops the ink.",
+    "stars": [
+     "The card is finished",
+     "Nobody falls",
+     "Not one blot on the card"
+    ],
+    "reward": "Coins, 3 paperbark and a library card: Ramos, Teo. Due back in two weeks"
+   },
+   {
+    "n": 8,
+    "name": "Crossed Sevens",
+    "kind": "gather",
+    "place": "The lowest floor. Loose pages drift between the shelves. Some have a seven with a small line through it.",
+    "goal": "Gather the 6 loose pages that Isaura wrote.",
+    "waves": [
+     {
+      "wordmoth": 3,
+      "slidejaw": 2
+     },
+     {
+      "dripseal": 2,
+      "half_landing": 2,
+      "wordmoth": 2
+     }
+    ],
+    "twist": "Many pages fall. Tap only those that have a line through the seven. A wrong page wakes a drawer. Moths want the right ones.",
+    "stars": [
+     "Gather 6 pages",
+     "Nobody falls",
+     "Take no wrong page"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Floats"
+   },
+   {
+    "n": 9,
+    "name": "Everything in Its Place",
+    "kind": "boss",
+    "place": "The round heart of the Stacks. A thousand small drawers in a tower on rails. It counts out loud, and it is always one short.",
+    "goal": "Beat the machine that wants to file the party.",
+    "waves": [],
+    "enemy": "the_index",
+    "twist": "Each shut drawer has a letter. When a hero is filed, the drawer with that hero's letter shakes. Tap that drawer.",
+    "stars": [
+     "Beat the Index",
+     "Nobody falls",
+     "Free each filed hero within 5 seconds"
+    ],
+    "reward": "Double coins, 3 seal wax, 7 Wicks, and two winters of numbers in Isaura's hand"
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "number": 10,
+  "name": "The Struck Name",
+  "area": "The Struck Room and the roofs of Inkstair",
+  "map_ids": [
+   "m11",
+   "m07"
+  ],
+  "purpose": "Brisa reads the page that ended her sister's life in the town, and finds her own signature on it. She is not only the one who lost Isaura. She also signed.",
+  "opening": [
+   [
+    "HOBART",
+    "Mind the step. Sorry. I do not get visitors. I do not get anything."
+   ],
+   [
+    "HOBART",
+    "Hobart Crail. I counted the storm once. Then I was struck."
+   ],
+   [
+    "BRISA",
+    "Who struck you?"
+   ],
+   [
+    "HOBART",
+    "My sister. She did it very neatly."
+   ],
+   [
+    "OTTA",
+    "You have fresh bread here."
+   ],
+   [
+    "HOBART",
+    "Somebody leaves it at nine every night. I never see who."
+   ],
+   [
+    "HOBART",
+    "It is cut the way that our mother cut it."
+   ],
+   [
+    "BRISA",
+    "I need the page of Isaura Vantar."
+   ],
+   [
+    "HOBART",
+    "The Examiner has it upstairs. She keeps the hard ones herself."
+   ],
+   [
+    "HOBART",
+    "If you meet her, say that the bread is good."
+   ]
+  ],
+  "middle": [
+   [
+    "QUENBY",
+    "Please, sit. The beans are mine. I come here when I cannot sleep."
+   ],
+   [
+    "BRISA",
+    "You knew what the chains do."
+   ],
+   [
+    "QUENBY",
+    "Since your sister told me. She sat on that bench. She was very good."
+   ],
+   [
+    "ILO",
+    "Then tell the people."
+   ],
+   [
+    "QUENBY",
+    "I did, once. A true storm report. I was thirty-one, and proud of it."
+   ],
+   [
+    "QUENBY",
+    "Sixty ships left that night. I waved to the first one."
+   ],
+   [
+    "QUENBY",
+    "I thought it was a holiday."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "QUENBY",
+    "So, no, Mr. Fenn. I will not wave again."
+   ],
+   [
+    "QUENBY",
+    "The north roof is not guarded at six. I say it so that nobody gets hurt."
+   ],
+   [
+    "OTTA",
+    "You have not eaten either, have you?"
+   ],
+   [
+    "QUENBY",
+    "Please do not be kind to me, madam. I still have to send the Examiner."
+   ]
+  ],
+  "ending": [
+   [
+    "PERPETUA",
+    "Shelf four. The grey file. I am sorry, Captain. For the page, I mean."
+   ],
+   [
+    "ILO",
+    "'Isaura Vantar. Struck, at the wish of her family.' It is signed."
+   ],
+   [
+    "BRISA",
+    "Read it."
+   ],
+   [
+    "ILO",
+    "It is your name."
+   ],
+   [
+    "BRISA",
+    "I was seventeen. They said that it was a letter. To say goodbye to her."
+   ],
+   [
+    "BRISA",
+    "I asked if I should read it. They said that it was late."
+   ],
+   [
+    "TEO",
+    "..."
+   ],
+   [
+    "OTTA",
+    "Come here, girl."
+   ],
+   [
+    "ILO",
+    "One page is missing. 'Helms, see page twelve.' There is no page twelve."
+   ],
+   [
+    "PHOEBE",
+    "I brought the loan book. It is on loan to the ship First Promise. Forty years late."
+   ],
+   [
+    "TEO",
+    "That ship went into the storm."
+   ],
+   [
+    "BRISA",
+    "Then ask Nim if his rope is still damp."
+   ]
+  ],
+  "party_talk": [
+   "TEO: I have worked in worse offices. They had carpets.",
+   "ILO: From up here I can see every door I ever knocked on.",
+   "OTTA: Whoever cuts bread like that is not cold inside."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Bread at Nine",
+    "kind": "sneak",
+    "place": "The back stair at night. Examiner Crail goes down with a covered plate and no lamp. She counts the steps in a whisper.",
+    "goal": "Follow the Examiner down to the hidden door. She must not turn round.",
+    "waves": [
+     {
+      "nayblock": 3,
+      "slidejaw": 2
+     },
+     {
+      "red_tape": 2,
+      "wellspit": 2
+     }
+    ],
+    "twist": "On every tenth step she stops and listens. Tap your own feet, and the team stands still. The fights wait in side rooms with thick doors.",
+    "stars": [
+     "Reach the hidden door",
+     "Nobody falls",
+     "She never hears a step"
+    ],
+    "reward": "Coins, 3 paperbark and a crumb of very good bread"
+   },
+   {
+    "n": 2,
+    "name": "Names on the Floor",
+    "kind": "gather",
+    "place": "The Struck Room. Thin strips of paper lie as deep as leaves. Each one is a name. Hobart has made paths between them.",
+    "goal": "Gather 7 strips that Hobart knows, before the drawers sweep them up.",
+    "waves": [
+     {
+      "slidejaw": 3,
+      "wordmoth": 2
+     },
+     {
+      "wellspit": 2,
+      "slidejaw": 2,
+      "dripseal": 1
+     }
+    ],
+    "twist": "Hobart calls a name, and one strip lifts from the floor. Take the paths in short walks. If the team walks over the names, he goes silent.",
+    "stars": [
+     "Gather 7 names",
+     "Nobody falls",
+     "Stay on the paths"
+    ],
+    "reward": "Coins, 3 paperbark and 2 Floats"
+   },
+   {
+    "n": 3,
+    "name": "No Such Person",
+    "kind": "mini",
+    "place": "The far wall of the Struck Room. A shape of a man is cut out of it. The shape is empty, and then the emptiness steps forward.",
+    "goal": "Stand against somebody who has no name and wants yours.",
+    "waves": [
+     {
+      "triplicate": 3
+     }
+    ],
+    "enemy": "no_such_person",
+    "twist": "It takes the leader's name and gold star for some seconds. The heroes believe it and stop hitting it. Tap it, and they look again.",
+    "stars": [
+     "Beat No Such Person",
+     "Nobody falls",
+     "Win back your name within 5 seconds"
+    ],
+    "reward": "Coins, 1 seal wax and 212 names on small strips of paper"
+   },
+   {
+    "n": 4,
+    "name": "The Attic of Forms",
+    "kind": "clear",
+    "place": "Under the roof. Rejected forms hang from every beam like washing. Rain drums on the tiles above.",
+    "goal": "Clear a way to the roof door.",
+    "waves": [
+     {
+      "nayblock": 4,
+      "dripseal": 2
+     },
+     {
+      "triplicate": 6,
+      "wellspit": 2
+     },
+     {
+      "half_landing": 2,
+      "nayblock": 3,
+      "dripseal": 1
+     }
+    ],
+    "twist": "The hanging forms hide everything. Each skill that hits tears some of them down. After three you can see the whole room.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Tear down all the forms"
+    ],
+    "reward": "Coins, 3 paperbark, 2 Wicks and form three, for lunch, signed by O. Quenby"
+   },
+   {
+    "n": 5,
+    "name": "The Registrar's Beans",
+    "kind": "hold",
+    "place": "The clerks' roof garden. Beans in old drawers, one bench, one watering can. The gutters around it wake up.",
+    "goal": "Protect the bean plants for 60 seconds.",
+    "waves": [
+     {
+      "downspout": 3
+     },
+     {
+      "downspout": 2,
+      "ferrule": 2,
+      "wordmoth": 2
+     },
+     {
+      "downspout": 3,
+      "ferrule": 2
+     }
+    ],
+    "twist": "Water jets push the plant boxes toward the edge. Tap a box and the team pulls it back, but then nobody fights. Quenby waters them and does not help.",
+    "stars": [
+     "One box is left",
+     "Nobody falls",
+     "All 4 boxes are left"
+    ],
+    "reward": "Coins, 3 paperbark, 3 Floats and five beans in an envelope, no sender"
+   },
+   {
+    "n": 6,
+    "name": "The Wrong Kind of Seal",
+    "kind": "mini",
+    "place": "The Seal House, a flat roof with a brass press in the middle. It has whiskers. It lies on its belly and looks at you.",
+    "goal": "Beat the Great Seal of Tallymark. Yes, that one.",
+    "waves": [
+     {
+      "dripseal": 3
+     }
+    ],
+    "enemy": "great_seal",
+    "twist": "It slides on its belly over the wet roof. Where its hot wax lies, it cannot slide and gets stuck.",
+    "stars": [
+     "Beat the Great Seal",
+     "Nobody falls",
+     "Get it stuck in its own wax twice"
+    ],
+    "reward": "Coins, 1 seal wax, and the true seal on Ilo's courier bag"
+   },
+   {
+    "n": 7,
+    "name": "The North Roof",
+    "kind": "run",
+    "place": "Six o'clock. Steep blue tiles, forty chimneys, rain. Below them all of Inkstair, with its lamps on.",
+    "goal": "Cross nine roofs to the Examiner's window.",
+    "waves": [
+     {
+      "downspout": 2,
+      "ferrule": 2
+     },
+     {
+      "curlbark": 3,
+      "downspout": 2,
+      "wordmoth": 2
+     }
+    ],
+    "twist": "Loose rows of tiles slide down after you step on them. Chimneys are safe. The next good row is a little darker, so tap that one.",
+    "stars": [
+     "Reach the window",
+     "Nobody falls",
+     "Slide down no more than twice"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks"
+   },
+   {
+    "n": 8,
+    "name": "The Red Pipe",
+    "kind": "break",
+    "place": "The gallery outside the Examiner's office. Three glass pipes bring red ink up from the cellar. Posy has marked them with chalk.",
+    "goal": "Break the 3 red ink pipes that feed the Examiner's pen.",
+    "waves": [
+     {
+      "red_tape": 2,
+      "wellspit": 3
+     },
+     {
+      "dripseal": 2,
+      "half_landing": 1,
+      "wellspit": 2
+     }
+    ],
+    "twist": "A broken pipe sprays red ink in a line for 5 seconds. It burns you and it burns them. Tap a pipe when they stand in front of it, then walk out.",
+    "stars": [
+     "Break 3 pipes",
+     "Nobody falls",
+     "Hit 5 enemies with the spray"
+    ],
+    "reward": "Coins, 3 paperbark and 3 Wicks. In the next fight the Examiner has less ink"
+   },
+   {
+    "n": 9,
+    "name": "The Red Pen",
+    "kind": "boss",
+    "place": "The Examiner's office. One desk, one lamp, one red pen as long as a boat hook. A grey file lies on shelf four.",
+    "goal": "Win against Perpetua Crail and get Isaura's page.",
+    "waves": [],
+    "enemy": "perpetua_crail",
+    "twist": "Her red lines stay wet on the floor for 4 seconds. Do not walk over a wet line. She does not either. A dry line is only a line.",
+    "stars": [
+     "Beat Perpetua Crail",
+     "Nobody falls",
+     "The team crosses no wet line"
+    ],
+    "reward": "Double coins, 3 seal wax, 7 Wicks, the page of Isaura Vantar, and a red pen that has written one name back in"
+   }
+  ]
+ }
+]

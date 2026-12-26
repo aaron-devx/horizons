@@ -1,0 +1,712 @@
+[
+ {
+  "id": "winch_king",
+  "name": "The Winch King",
+  "title": "He who holds the last chain",
+  "chapter": 1,
+  "force": "Iron",
+  "size": "huge",
+  "look": "A huge harbour winch that walks. A big drum of brown rope is his chest, with a gear wheel on each side. A dented iron head with two orange eyes and a crown of seven rusty hooks. Two thick arms end in giant hooks. Moss, steam pipes, torn blue and red anchor flags.",
+  "story": "The builders set him under the isle with one order: pull until the line is tight. For three hundred years there were two chains and little to do. A smith gave him a crown of hooks as a joke, and he wore it seriously. Every spring the harbour children brought him a new flag, until people forgot that he was there. Then somebody cut the north chain, opened his door with a key, and left. The line went slack, and he began to pull. It never gets tight, because there is nothing left on the other side. He pulls the isle to pieces and believes that he is saving it.",
+  "personality": "Dutiful, slow and very lonely. He speaks in short orders, because orders are all that he ever heard.",
+  "holds": "The last chain of Hawser Isle, and an order that nobody ever took back.",
+  "rest": "The chain runs off his drum, and Teo stops it with one hand and locks it. The King hears the chain go quiet. \"LINE... TIGHT?\" Brisa tells him that it is. He closes his hooks, one after another, like somebody who folds his hands. The orange light goes out. Under the throne lies a steel glove.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 0.96,
+   "defence": 1.04,
+   "speed": 1.2,
+   "poise": 1.0
+  },
+  "phases": [
+   {
+    "name": "Slack",
+    "from": 100,
+    "to": 65,
+    "text": "He throws hooks and slams his drum, one after the other, with a clear pause between them. The chain lies still on the floor."
+   },
+   {
+    "name": "Taut",
+    "from": 65,
+    "to": 30,
+    "text": "The chain rises to the height of a chest and cuts the room in two. He pulls people in and calls snaglings."
+   },
+   {
+    "name": "Snap",
+    "from": 30,
+    "to": 0,
+    "text": "One arm breaks off, and the chain snaps back through the room in a fast rhythm. He holds on with the hand that is left."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Hook Throw",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "either",
+    "effect": "none",
+    "opening": 60,
+    "text": "A giant hook flies along a line and drags over the stone on its way back. Turn the front to it, or walk off the line."
+   },
+   {
+    "name": "Drum Slam",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 120,
+    "text": "He lifts both arms and lets his whole weight fall. Turn the front to him in time, and his hooks stick in the floor."
+   },
+   {
+    "name": "Chain Sweep",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "arc",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 75,
+    "text": "The chain sweeps half of the room. Walk close to his feet, or get behind him."
+   },
+   {
+    "name": "Reel In",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 78,
+    "factor": 2.2,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 180,
+    "text": "He pulls everybody on a wide red line toward the drum. Leave the line, or stand behind a mooring post. The drum overheats after it."
+   },
+   {
+    "name": "Crew Call",
+    "phases": [
+     2
+    ],
+    "warn": 60,
+    "factor": 0,
+    "shape": "ring",
+    "size": 3,
+    "answer": "either",
+    "effect": "none",
+    "opening": 90,
+    "text": "He rings for his crew. Three snaglings climb out of the floor, very happy to be needed."
+   },
+   {
+    "name": "Snapback",
+    "phases": [
+     3
+    ],
+    "warn": 72,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 6,
+    "answer": "either",
+    "effect": "none",
+    "opening": 150,
+    "text": "The chain runs around him twice, once slowly and once fast. Turn the front to it both times, or stand right beside him."
+   }
+  ],
+  "arena": "The throne room of the winch. Four mooring posts stand around the drum and stop the chain. The floor is wet and dark, and the last chain runs up through a hole with a little morning light in it.",
+  "party_trick": "The King always looks at the team, and his brake lever is on his back. When his hooks stick in the floor, he cannot turn. Tap the lever, and the whole team runs around him and pulls it down. One hero could not move it. After three pulls the drum stops, and he is open for four seconds.",
+  "lines": {
+   "start": "SLACK. SLACK. THE KING WANTS NO SLACK.",
+   "phase2": "GUARD. HOLD. HOLD. HOLD.",
+   "phase3": "TOO MANY HANDS. ONE HAND HOLDS.",
+   "end": "LINE... TIGHT?"
+  },
+  "reward": "Double coins, 3 bell bronze, 10 Wicks, the second steel glove, and a hook from his crown for Jory's wall",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Yellow Weather"], "when": "first win"}
+ },
+ {
+  "id": "mother_updraft",
+  "name": "Mother Updraft",
+  "title": "The gull who sits on a light",
+  "chapter": 2,
+  "force": "Wind",
+  "size": "huge",
+  "look": "A gull as big as a barn, white and soft grey, with dark storm coloured wing tips and one torn tail feather. A beak like a yellow boat. Tired kind eyes with gold rings. She sits in a nest of masts, oars and washing. Warm gold light shines out from under her belly.",
+  "story": "She was a normal gull with a normal nest until the great gale, twenty years ago. In that night the wind took four eggs and brought one back. It was smooth and warm, and it glowed. It was the stern lamp of a small airship, but she had no reason to think so. She sat down on it and did not get up. A gull that sits in lift oil light for twenty years grows, because the light pulls everything upward a little. People say that she eats sailors. In truth the small gulls bring her bread, and she gives half of it back.",
+  "personality": "Gentle, stubborn and short of sleep. She tucks the lamp in after every attack.",
+  "holds": "The stern lamp of the Lantern Kite. She thinks that it is her last egg, and that it is only a little late.",
+  "rest": "Teo opens the lamp and Brisa fills it with fresh lift oil. The light jumps up, and the lamp rises out of the nest by itself. Mother Updraft watches it with an open beak. It climbs over the trees and stays there, small and bright. Her egg can fly. She calls once, flies one circle around it, puts her head under her wing, and sleeps for the first time in twenty years.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 0.95,
+   "defence": 0.9,
+   "speed": 1.0,
+   "poise": 0.95
+  },
+  "phases": [
+   {
+    "name": "On the Nest",
+    "from": 100,
+    "to": 65,
+    "text": "She does not get up. She fights sitting down, with her wings and her beak, and tucks the lamp in after each attack."
+   },
+   {
+    "name": "Standing Up",
+    "from": 65,
+    "to": 35,
+    "text": "She stands over the lamp and spreads her wings. Great gusts cross the nest, and loose masts roll from side to side."
+   },
+   {
+    "name": "The Last Egg",
+    "from": 35,
+    "to": 0,
+    "text": "She takes the lamp in her feet and flies low above the nest. Its light swings over the floor, and everybody in the light starts to float."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Wing Wall",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 4.5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "One wing sweeps the front half of the nest like a closing door. Turn the front to it. The side under the other wing is open."
+   },
+   {
+    "name": "Boat Beak",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 100,
+    "text": "The beak comes straight down. Turn the front to it in time, and it stays stuck between two masts."
+   },
+   {
+    "name": "Down Fall",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.0,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 40,
+    "text": "Heavy white feathers sail down on four red circles. They are soft and weigh as much as a door."
+   },
+   {
+    "name": "Great Gust",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 110,
+    "text": "The wind pushes everybody toward the edge. Turn the front to it, and the hero at the bow parts the wind for the others."
+   },
+   {
+    "name": "Mast Roll",
+    "phases": [
+     2
+    ],
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 60,
+    "text": "Her feet kick a mast loose, and it rolls through the whole nest on a red lane."
+   },
+   {
+    "name": "Light as an Egg",
+    "phases": [
+     3
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 150,
+    "text": "The lamp swings low, and everybody in its light floats up for a moment and falls down hard. She gets tired after it and sits down."
+   }
+  ],
+  "arena": "The nest on top of the leaning tree. The edge has no wall, only a rim of oars. The nest tips a little toward the side where she stands. In the third part the only light comes from the lamp in her feet.",
+  "party_trick": "A ship in a storm points its bow into the wind, and so does the team. Turn the front to her before Great Gust. The hero at the bow parts the wind, and the other three stand in the calm behind. When she folds her wings, tap the ground under the open wing. That is the lesson of this chapter.",
+  "lines": {
+   "start": "Krii? Krii. (She moves a little, to hide the light.)",
+   "phase2": "KRIIII! (She stands up. It is the first time in twenty years.)",
+   "phase3": "Krii, krii, krii. (She carries it. Nobody else may.)",
+   "end": "Krii? (She looks up at the light. It flies.)"
+  },
+  "reward": "Double coins, 3 bell bronze, 10 Wicks, the Gullwood Star on the sky map, lift oil for the journey, and one feather as long as a boat",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Kitestring"], "when": "first win"}
+ },
+ {
+  "id": "ballast",
+  "name": "Ballast",
+  "title": "The level stone of Lowbell",
+  "chapter": 3,
+  "force": "Iron",
+  "size": "huge",
+  "look": "A round grey stone as high as a house, worn smooth like a river pebble. Old fishing nets hang around it like a shawl, with corks and small bells in them. Words, hearts and children's marks are carved all over it. When it speaks, the carved letters fill with soft blue light.",
+  "story": "The builders put a round stone in a stone bowl in the middle of the town. While it lay still, the isle was level, and people could sleep. For three hundred years the town leaned on it, sat on it, kissed behind it and cut words into it, although a sign forbade that. It learned to speak from those words, and it has no others. When the chain gave way, it felt the lean before anybody else. It climbed out of its bowl and rolled down to the low side, to stand below the houses like a parent who stands below a child on a ladder. But it is far too heavy. With every step that it helps, the low side sinks more.",
+  "personality": "Caring and clumsy. It can only say things that somebody carved into it, so it often sounds like a sign.",
+  "holds": "The low side of the town, and every person who ever leaned on it.",
+  "rest": "The whole town comes with ropes. Nobody gives an order, and they pull together. Ballast lets itself be pulled, slowly, up to its old bowl, and the floor of the isle becomes level under all feet. Bettany puts her marble on top. It stays. The blue light goes over the stone once more and stops at the lowest line, where a child could reach.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 1.0,
+   "defence": 1.2,
+   "speed": 1.8,
+   "poise": 1.2
+  },
+  "phases": [
+   {
+    "name": "Below You",
+    "from": 100,
+    "to": 65,
+    "text": "It always rolls to the place just below the team, to catch you if you fall. The square tips to the side where it rests."
+   },
+   {
+    "name": "Everybody Home",
+    "from": 65,
+    "to": 30,
+    "text": "It pulls in its nets and gathers people, lamps and enemies toward the houses to keep them safe. Loose stones follow it."
+   },
+   {
+    "name": "Edge of Town",
+    "from": 30,
+    "to": 0,
+    "text": "The railing breaks. It rolls along the edge again and again, to be a wall between the town and the cloud, and the edge cracks under it."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Mind the Step",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.7,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 70,
+    "text": "It rolls slowly through the square along a wide red lane. It would be so happy if you were behind it."
+   },
+   {
+    "name": "Lean on Me",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 100,
+    "text": "It rocks forward and leans on you, and it is as heavy as three hundred years. Turn the front to it in time, and it tips back."
+   },
+   {
+    "name": "Net Shawl",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 0.8,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "slow",
+    "opening": 90,
+    "text": "It throws its nets over people to hold them. Turn the front to it, and only the hero at the bow wears the shawl."
+   },
+   {
+    "name": "Town Square",
+    "phases": [
+     1,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.9,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 120,
+    "text": "It hops, one single time. All windows in the street say something."
+   },
+   {
+    "name": "Hold the Edge",
+    "phases": [
+     3
+    ],
+    "warn": 72,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 150,
+    "text": "It rolls along the railing and pushes everybody inward, away from the drop. Turn the front to it, and it stops against you, very carefully."
+   },
+   {
+    "name": "Home by Dark",
+    "phases": [
+     2
+    ],
+    "warn": 60,
+    "factor": 1.1,
+    "shape": "ring",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 60,
+    "text": "The bells in its nets ring. A red ring closes toward the houses and carries off everyone in it."
+   }
+  ],
+  "arena": "The low square, which tips like a scale. A slope goes up to the old town, and three stone gutters cross it. Beside each gutter lies a barrel or a door stone that can be a wedge. In the last part the outer row of tiles falls away.",
+  "party_trick": "Ballast wants to be just below the team, and you choose where that is. Stand above a gutter and walk out of the red lane, and the stone rolls into the gutter. Tap the wedge, and all four push it in before the stone rolls on. After three wedges it lies still for five seconds. No single guard could do this.",
+  "lines": {
+   "start": "MIND THE STEP.",
+   "phase2": "DO NOT LEAN ON THE STONE.",
+   "phase3": "EVERYBODY HOME BY DARK.",
+   "end": "I WAS HERE. EDDA, AGE 6."
+  },
+  "reward": "Double coins, 3 bell bronze, 10 Wicks, a level town, and a small chisel. Edda says that she has never seen it before",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Bath Day"], "when": "first win"}
+ },
+ {
+  "id": "great_snarl",
+  "name": "The Great Snarl",
+  "title": "Every rope of the mill in one knot",
+  "chapter": 4,
+  "force": "Echo",
+  "size": "huge",
+  "look": "A knot as big as a church, made of thick tan, brown and tarred black rope. It turns slowly and has no front. Loops hang down like arms, with hooks, bells and one old boot tied in. Deep between the ropes a pale violet light moves around, as if somebody looks for something with a lamp.",
+  "story": "Gethin Strand never threw a rope end away. He put them all in one room, and each one was too good to burn and too short to sell. In the dark the ends found each other and tied themselves together, first for company and then because they could not stop. Now they are one rope of four miles in one knot. It remembers everything that it ever held: a ship, a swing, a bell, a goat. It thinks that all of this will fall if it opens even one loop. It once knew where its ends were. When it starts to look for them, it forgets the beginning of the thought and pulls itself tighter.",
+  "personality": "Worried and forgetful. It talks to itself in circles and apologises when it hits somebody.",
+  "holds": "Everything that it ever held. It does not know that most of it was let go long ago.",
+  "rest": "Brisa holds one end. Teo holds the other, and they walk apart. Loop after loop opens, and nothing falls. The old boot drops, and that is all. The rope lies straight down the whole length of the mill, for the first time. The pale light runs along it from one end to the other and finds that it is one thing. Then it goes out, like a lamp in a room where everybody sleeps.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.05,
+   "defence": 0.95,
+   "speed": 1.4,
+   "poise": 1.05
+  },
+  "phases": [
+   {
+    "name": "Where Was I",
+    "from": 100,
+    "to": 65,
+    "text": "It turns in the middle of the hall and lashes out with loose loops. Two ends slip out under it and glow, one on each side."
+   },
+   {
+    "name": "Tighter",
+    "from": 65,
+    "to": 30,
+    "text": "It is afraid and pulls itself together. Lines run from it to all the walls, and the free floor becomes smaller."
+   },
+   {
+    "name": "Everything at Once",
+    "from": 30,
+    "to": 0,
+    "text": "It tries to hold the whole hall: beams, wheels, heroes. The lines break and tie themselves again in a quick rhythm."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Loose Loop",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 70,
+    "text": "A loop as thick as a tree swings through the front. Turn to it in time, and it wraps around itself."
+   },
+   {
+    "name": "Roll Over",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 90,
+    "text": "The knot rolls through the hall along a red lane and picks up whatever lies there."
+   },
+   {
+    "name": "Hold Still",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 0.9,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 50,
+    "text": "Small loops rise from red circles and close. It only wants to know where everybody is."
+   },
+   {
+    "name": "Line to the Wall",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 80,
+    "text": "A rope shoots across the hall to the wall and becomes tight. Turn the front to it, and it bends around you."
+   },
+   {
+    "name": "I Had It",
+    "phases": [
+     3
+    ],
+    "warn": 66,
+    "factor": 1.4,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "opening": 120,
+    "text": "All loops open and snap shut, two times, with the words \"I had it\" and \"I had it here\". Keep the front on it for both."
+   },
+   {
+    "name": "Do Not Pull",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 2.0,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 160,
+    "text": "It pulls everything around it into the middle. Walk out. Afterwards both ends lie free on the floor."
+   }
+  ],
+  "arena": "The spinning hall. Ropes run from the knot to every beam. Hooks, wheels and one swing hang in the lines. Each time that a loop opens, a piece of the hall becomes free, and light falls through the roof.",
+  "party_trick": "Two ends glow on the floor, always far apart. Tap one, and all four heroes lift it. It is too heavy for one. Walk around the knot to the other end. A hit that nobody blocks knocks the rope out of your hands. When the two ends meet, the knot is so surprised that it opens for four seconds.",
+  "lines": {
+   "start": "I HAD AN END. IT WAS HERE. IT WAS HERE.",
+   "phase2": "PULL ME. NO. DO NOT PULL ME. SORRY. PULL ME.",
+   "phase3": "IF I LET GO, WHO HOLDS THE REST?",
+   "end": "OH. THERE I AM."
+  },
+  "reward": "Double coins, 3 bell bronze, 10 Wicks, four miles of rope for the last chain, and one old boot that fits nobody",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Rope Burn"], "when": "first win"}
+ },
+ {
+  "id": "sorrel_keech",
+  "name": "Sorrel Keech",
+  "title": "Scout captain of the Loosed",
+  "chapter": 5,
+  "force": "Wind",
+  "size": "large",
+  "look": "A lean woman of about forty in a grey green flight coat, with a sharp face, short copper hair and wind burned cheeks. She stands on a narrow glider of dark sailcloth. A long harpoon gun with bright orange line. Four metres of old grey rope are wound around her belt. Her right glove never comes off.",
+  "story": "She was the best climber on an isle that is no longer there. When its chain pulled it apart, she held a rope with one friend on the other end. She held it for a long time, alone, with nobody behind her, and in the end her hand opened. She wears the rest of that rope on her belt and never speaks about it. When a scout asks, she says that it is for luck. The Chainwright gave her wings and a sentence to believe in: what is not tied cannot be torn. She repeats it in the evening until she can sleep. Her scouts would follow her anywhere, and she always lands last, after she has counted them.",
+  "personality": "Quick, dry and polite in a fight. She counts her people all the time. She does not lie, but she stops talking.",
+  "holds": "Four metres of rope, and the hand that opened. She holds on to the thought that nobody could have done it better.",
+  "rest": "The glider breaks and she goes over the edge. Brisa catches the harpoon line. \"Let go,\" Keech says. \"It takes you too.\" Brisa slides. Then Otta holds Brisa, Teo holds Otta, and Pip holds Teo. They pull her up. She looks at the four of them for a long time. Then she unwinds the old rope, lays it on the mooring post, and walks away along the cliff.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.1,
+   "defence": 0.9,
+   "speed": 3.8,
+   "poise": 0.9
+  },
+  "phases": [
+   {
+    "name": "Circles",
+    "from": 100,
+    "to": 65,
+    "text": "She flies outside the cliff and shoots harpoon lines at the chain and at you. Then she comes in along her own line, and there you can meet her."
+   },
+   {
+    "name": "On the Grass",
+    "from": 65,
+    "to": 30,
+    "text": "She lands and fights on foot with the harpoon as a spear, fast and close. Her glider pulls at its rope behind her and gives gusts."
+   },
+   {
+    "name": "Last One Out",
+    "from": 30,
+    "to": 0,
+    "text": "She sends her scouts away and goes on alone. She ties herself to the chain with a double knot, so that this time her hand cannot open."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Harpoon",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "The harpoon flies along a thin line. Turn the front to it in time, and it goes into the mooring post. Now her own line holds her."
+   },
+   {
+    "name": "Come In Low",
+    "phases": [
+     1,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 70,
+    "text": "She flies along her line through the whole arena on a red lane. Walk out, then hit her when she lands."
+   },
+   {
+    "name": "Spear Step",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 42,
+    "factor": 1.1,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "Three quick thrusts. The third one comes a little later than you think, so keep the front on her."
+   },
+   {
+    "name": "Cut the Ground",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "cone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "cracked",
+    "opening": 80,
+    "text": "She pulls the harpoon out of the rock, and a red piece of the cliff edge goes with it."
+   },
+   {
+    "name": "What Is Not Tied",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 66,
+    "factor": 0.9,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "The glider wing opens with a bang, and the gust rolls every loose thing to the edge. Turn the front to it, and the team is not loose."
+   },
+   {
+    "name": "Double Knot",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 2.1,
+    "shape": "circle",
+    "size": 3.5,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 180,
+    "text": "She swings around the chain on her own rope and comes down in the middle. The knot holds her for a long moment, and she cannot leave."
+   }
+  ],
+  "arena": "The cliff head at sunrise. The last chain comes out of the cloud and enters the rock through an iron ring. One mooring post stands beside it. The edge is open on three sides, and small pieces of it break off in the third part.",
+  "party_trick": "When the harpoon sticks in the post, tap the line. The whole team takes hold of it. Their hands are full, so they do not hit, but every skill still works, and she cannot get away. Each hero who stands makes it longer. One hero holds for one second. Four hold for five.",
+  "lines": {
+   "start": "Captain Vantar. She said that you would not move. She said it as if it hurt.",
+   "phase2": "Eighteen. All down safe. Now you and I.",
+   "phase3": "Do not catch me. Nobody can hold that long.",
+   "end": "Four of you. On one rope. ... I see."
+  },
+  "reward": "Double coins, 3 bell bronze, 10 Wicks, four metres of old rope, and the sky road to Inkstair",
+  "gear_gift": {"tier": "SSR", "choose": 1, "of": ["Last Rung", "Stay Put", "Five Minutes Early", "Hold On to Your Hat"], "when": "first win"}
+ }
+]

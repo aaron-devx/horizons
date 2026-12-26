@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+*.mp3 binary
+*.woff2 binary
+*.jpg binary
+game/data.js linguist-generated=true
+game/art.js linguist-generated=true
+design/** linguist-documentation

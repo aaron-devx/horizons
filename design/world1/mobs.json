@@ -1,0 +1,474 @@
+[
+ {
+  "id": "snagling",
+  "name": "Snagling",
+  "force": "Wind",
+  "role": "Melee",
+  "size": "small",
+  "look": "A living knot of old tan rope, as high as a hero's chest. Round body, short arms and legs with frayed ends. Two small yellow eyes glow in a dark gap between the coils.",
+  "story": "Old rope keeps the shape of the things that it held. When the north chain went quiet, the rope heaps of Lowbell stood up and looked for something to tie. They rush at people because people are the only thing that still moves.",
+  "personality": "Hugs its enemy when it falls over. It does not know that this is an attack.",
+  "stats": {
+   "hp": 1,
+   "attack": 1,
+   "defence": 0.8,
+   "speed": 2.8,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "Lash",
+    "warn": 33,
+    "factor": 1.0,
+    "shape": "arc",
+    "size": 1.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It whips one frayed arm across the front."
+   },
+   {
+    "name": "Lunge",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It winds itself up, then jumps forward with both arms open."
+   }
+  ],
+  "trick": "It winds up before the Lunge and cannot turn any more. Walk past it, or turn the front to it, and it falls over its own feet.",
+  "drop": "common"
+ },
+ {
+  "id": "rivet_crab",
+  "name": "Rivet Crab",
+  "force": "Iron",
+  "role": "Defender",
+  "size": "medium",
+  "look": "A broad crab with a rusty hull plate as its shell. Brown and orange rust, round rivets in two rows. One claw is much bigger. Two eyes on short stalks look over the edge of the plate.",
+  "story": "Rock crabs of the isle grow no hard shell of their own. They crawl under a piece of ship plate and rivet it on with their spit. The older the crab, the better the ship that it wears.",
+  "personality": "Very proud of its plate. If you hit the plate, it polishes that spot with one claw.",
+  "stats": {
+   "hp": 1.7,
+   "attack": 1.15,
+   "defence": 1.3,
+   "speed": 1.6,
+   "poise": 90
+  },
+  "attacks": [
+   {
+    "name": "Clamp",
+    "warn": 42,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 1.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The big claw opens, waits, and snaps shut."
+   },
+   {
+    "name": "Shell Spin",
+    "warn": 54,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It pulls in its legs and slides along a red line like a thrown plate. Walk off the line."
+   }
+  ],
+  "trick": "Its front takes only 35% damage. Turn the front to its Clamp in time, and it lies on its back. Or walk around it: it turns more slowly than you walk.",
+  "drop": "common"
+ },
+ {
+  "id": "hookgull",
+  "name": "Hookgull",
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "small",
+  "look": "A thin grey and white gull with dark wing tips. The beak is a bent iron fish hook. Orange feet, one angry round eye. A dark shadow on the ground shows where it flies.",
+  "story": "Gulls used to follow the fishing kites. When the fishing stopped, they learned to fish on land. The hook on the beak comes from three hundred years of opening other people's bags.",
+  "personality": "Steals first and looks later. Its nest holds nineteen spoons and one door handle.",
+  "stats": {
+   "hp": 0.65,
+   "attack": 0.9,
+   "defence": 0.6,
+   "speed": 4.6,
+   "poise": 25
+  },
+  "attacks": [
+   {
+    "name": "Swoop",
+    "warn": 36,
+    "factor": 1.1,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It rises, folds its wings, and dives along a thin line."
+   },
+   {
+    "name": "Snatch",
+    "warn": 48,
+    "factor": 0.6,
+    "shape": "arc",
+    "size": 1.4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It hooks a buckle and takes a little of one hero's ultimate gauge. Beat it to get the gauge back."
+   }
+  ],
+  "trick": "After a successful Snatch it shines and tries to fly off with the loot. You must choose: tap the thief, or look at the danger in front.",
+  "drop": "common"
+ },
+ {
+  "id": "winchhand",
+  "name": "Winchhand",
+  "force": "Iron",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A walking engine: a round rusty barrel body on two short iron legs. One amber lamp as an eye. A crane arm with a chain holds a heavy block. Grey steam at the back.",
+  "story": "Small harbour engines carried cargo for the winch in the cave. When it began to pull at midnight, they walked in from the quay to help. They still look for cargo, and a hero has about the right size.",
+  "personality": "Before it throws, it looks over its shoulder for the foreman. There has been no foreman for sixty years.",
+  "stats": {
+   "hp": 2,
+   "attack": 1.3,
+   "defence": 1.1,
+   "speed": 1.3,
+   "poise": 110
+  },
+  "attacks": [
+   {
+    "name": "Block Swing",
+    "warn": 57,
+    "factor": 1.7,
+    "shape": "arc",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The block goes around on its chain in a wide swing."
+   },
+   {
+    "name": "Block Throw",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It throws the block far along a red line and pulls it back. The block hits everything on the line, also cranks."
+   }
+  ],
+  "trick": "While it pulls the block back, it has nothing in its hand. Walk off the red line, then tap it at once.",
+  "drop": "common"
+ },
+ {
+  "id": "cutstring",
+  "name": "Cutstring",
+  "force": "Storm",
+  "role": "Shooter",
+  "size": "small",
+  "look": "A diamond kite of bright blue paper cloth, patched, with a worried painted face. A tail of white bows. A long cut string hangs down to the ground and ends in small blue sparks.",
+  "story": "Somebody cut the strings of forty kites in one night. A kite without a string does not feel free. It feels dropped. It throws whatever it catches at the first person who could have held on.",
+  "personality": "The painted smile is from the maker. The eyebrows are its own.",
+  "stats": {
+   "hp": 0.6,
+   "attack": 0.95,
+   "defence": 0.55,
+   "speed": 3.0,
+   "poise": 15
+  },
+  "attacks": [
+   {
+    "name": "Bow Shot",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It shakes its tail, and three white bows fly in a row like darts."
+   },
+   {
+    "name": "Static Drop",
+    "warn": 54,
+    "factor": 1.1,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "A pebble full of sparks falls on a red circle and makes legs heavy."
+   }
+  ],
+  "trick": "In the air it takes half damage from close attacks. Walk the team over its string, and it falls at your feet and lies open for two seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "broodstump",
+  "name": "Broodstump",
+  "force": "Wind",
+  "role": "Helper",
+  "size": "medium",
+  "look": "A wide mossy tree stump that walks on six thick roots. A straw nest with three pale eggs sits on its head. Two knot holes are kind sleepy eyes. Green moss, one small flower.",
+  "story": "When the big trees of Gullwood fell, the nests fell with them. The stumps picked up the nests and carried them out of the wind. They never gave them back, because nobody asked.",
+  "personality": "Rocks from side to side to calm the eggs. In a hard fight it also hums.",
+  "stats": {
+   "hp": 1.5,
+   "attack": 0.6,
+   "defence": 1.1,
+   "speed": 1.2,
+   "poise": 85
+  },
+  "attacks": [
+   {
+    "name": "Root Stomp",
+    "warn": 51,
+    "factor": 1.2,
+    "shape": "circle",
+    "size": 1.8,
+    "answer": "either",
+    "effect": "none",
+    "text": "It lifts three roots and stamps. Turn the front to it, or walk out. The nest does not move at all."
+   }
+  ],
+  "trick": "A beaten hookgull drops into its nest, rests for eight seconds, and flies again at half health. So tap the stump first. Without gulls it heals its friends slowly with moss.",
+  "drop": "common"
+ },
+ {
+  "id": "kerbling",
+  "name": "Kerbling",
+  "force": "Iron",
+  "role": "Swarm",
+  "size": "tiny",
+  "look": "A square grey paving stone the size of a loaf, with four quick little stone feet. Wet and shiny, moss on one edge. Two small white dots of chalk are its eyes.",
+  "story": "The streets of Lowbell are three hundred years old, and some stones got tired of lying down. When the isle leaned, they came loose and ran downhill together. No kerbling wants to be the last one.",
+  "personality": "Always counts the others. If one is missing, all of them stop and look behind.",
+  "stats": {
+   "hp": 0.35,
+   "attack": 0.55,
+   "defence": 0.9,
+   "speed": 3.6,
+   "poise": 12
+  },
+  "attacks": [
+   {
+    "name": "Toe Drop",
+    "warn": 36,
+    "factor": 0.8,
+    "shape": "arc",
+    "size": 1.0,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It hops up and lands on a foot. It is a small pain, but a very clear one."
+   }
+  ],
+  "trick": "They run in one line behind the one with a white chalk cross. Tap that one first, and the rest run into each other and fall over.",
+  "drop": "common"
+ },
+ {
+  "id": "rollick",
+  "name": "Rollick",
+  "force": "Ember",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A fat oak barrel on two short bandy legs, held by three black iron hoops. Warm orange light shines out of the bung hole and between the boards. It rolls on its side.",
+  "story": "The cellars kept the old lamp oil of the harbour in barrels. Forgotten oil gets warm and restless. A rollick has waited in the dark for years for somebody to say that it may go out and play.",
+  "personality": "Laughs with a deep glug when it rolls. It cannot stop laughing, and it cannot stop.",
+  "stats": {
+   "hp": 1.6,
+   "attack": 1.25,
+   "defence": 1.0,
+   "speed": 2.2,
+   "poise": 95
+  },
+  "attacks": [
+   {
+    "name": "Big Roll",
+    "warn": 51,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It tips on its side and rolls straight ahead until something stops it."
+   },
+   {
+    "name": "Bung Pop",
+    "warn": 45,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 5,
+    "answer": "turn",
+    "effect": "burn",
+    "text": "The hot plug shoots out of its belly and comes back on a string."
+   }
+  ],
+  "trick": "The Big Roll hits everybody on the line, also its friends. It rolls faster downhill. Stand in front of a wall, then walk out, and the wall stuns it for two seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "spoonbell",
+  "name": "Spoonbell",
+  "force": "Echo",
+  "role": "Helper",
+  "size": "small",
+  "look": "A small brass bell on two thin legs, shiny gold with a green spot. It has lost its tongue and holds a wooden spoon in one hand instead. Big round eyes under the rim.",
+  "story": "The harbour once had a bell for every kitchen. When people stopped eating together, the bells hung quiet and lost their tongues. One of them found a spoon, and then all the others wanted one too.",
+  "personality": "Waits for silence before it rings. If nobody listens, it clears its throat.",
+  "stats": {
+   "hp": 0.8,
+   "attack": 0.5,
+   "defence": 0.9,
+   "speed": 2.2,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Supper Call",
+    "warn": 60,
+    "factor": 0.3,
+    "shape": "ring",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It hits itself with the spoon. If you do not turn to it, every enemy inside the ring is faster and stronger for five seconds."
+   },
+   {
+    "name": "Spoon Tap",
+    "warn": 39,
+    "factor": 0.7,
+    "shape": "arc",
+    "size": 1.2,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "One tap on the head. It hurts the pride and makes the next hits weaker."
+   }
+  ],
+  "trick": "Turn the front to it while the spoon swings back, and the note goes wrong. Then every enemy near it covers its ears for two seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "bobbinjack",
+  "name": "Bobbinjack",
+  "force": "Iron",
+  "role": "Trapper",
+  "size": "medium",
+  "look": "A tall wooden spool on four thin iron legs like knitting needles. Bright red thread is wound around its waist. A small round head with one brass button as an eye.",
+  "story": "The mill had two hundred bobbins, and each one had a place in the row. Six years without work is long for something that was made to turn. They tie lines from post to post, so that at least something is finished.",
+  "personality": "Neat and polite. It ties a pretty bow at the end of every trap.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 0.8,
+   "defence": 0.8,
+   "speed": 2.6,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "Trip Line",
+    "warn": 48,
+    "factor": 0.5,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It shoots a red thread from one post to another. The first one who crosses it falls."
+   },
+   {
+    "name": "Needle Leg",
+    "warn": 39,
+    "factor": 1.1,
+    "shape": "cone",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It stands on three legs and stabs with the fourth."
+   }
+  ],
+  "trick": "A line stays for ten seconds and trips anybody once, also enemies. Stand behind it and let them come. If the bobbinjack falls, all of its lines fall.",
+  "drop": "common"
+ },
+ {
+  "id": "shearling",
+  "name": "Loosed Shearling",
+  "force": "Wind",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A young person in a grey green coat with rolled sleeves, a scarf over the nose, and a cut rope end tied on one arm. Holds big sheep shears in both hands. Nervous bright eyes.",
+  "story": "Their isle was pulled to pieces by its own chain. The Chainwright gave them soup, a coat and a pair of shears. Cutting is the first thing that ever helped, so they cut.",
+  "personality": "Says sorry after each hit. When it is the last one standing, it drops the shears and runs.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 1.05,
+   "defence": 0.8,
+   "speed": 3.2,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "Snip",
+    "warn": 36,
+    "factor": 1.0,
+    "shape": "arc",
+    "size": 1.4,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "The shears close on a strap or a buckle. For four seconds that hero has less defence."
+   },
+   {
+    "name": "Running Cut",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Runs forward with open shears and closed eyes."
+   }
+  ],
+  "trick": "Brave in a group, afraid alone. The last shearling of a wave gives up, and that ends the wave early. So tap everybody else first.",
+  "drop": "common"
+ },
+ {
+  "id": "sandbagger",
+  "name": "Loosed Sandbagger",
+  "force": "Storm",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A heavy scout who hangs under a small glider of old bed sheets, brown and mustard yellow. Four fat sandbags on the belt. Flying goggles, short legs that kick. Shadow on the ground.",
+  "story": "The Loosed have more bed sheets than gliders, so they sew. A big scout needs sand to stay low and steady. Each bag that falls makes the flight a little better and the landing much worse.",
+  "personality": "Counts the bags out loud. After the fourth one the voice becomes very quiet.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.15,
+   "defence": 0.75,
+   "speed": 2.4,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "Bag Drop",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 1.8,
+    "answer": "walk",
+    "effect": "none",
+    "text": "A sandbag falls on a red circle and leaves a heap that slows everybody."
+   },
+   {
+    "name": "Boot Pass",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Glides low over the ground with both boots in front."
+   }
+  ],
+  "trick": "It has four bags only. After the fourth it is too light and floats up without help. Then one hit, or simply waiting, ends the fight for it.",
+  "drop": "common"
+ }
+]

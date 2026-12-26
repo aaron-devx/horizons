@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "c01",
+  "number": 1,
+  "name": "The Cut Chain",
+  "area": "Lowbell quay, Ropewalk Field and Winch Cave",
+  "map_ids": [
+   "m01",
+   "m02",
+   "m03"
+  ],
+  "purpose": "Brisa loses thirty levels in one night, gets a stranger who has them all, and stops a machine that cannot stop itself. Full scenes: sc_101 at 1-1 and 1-2, sc_102 before 1-3, sc_103 and sc_104 before 1-4, sc_105 at 1-7, sc_106 and sc_107 after 1-9. Who is there: Brisa alone in 1-1 and 1-2, with Teo in 1-3, with Otta from 1-4. The fourth place is free from 1-5 for a hero from the Lantern, and nobody needs one to win. What is new: 1-1 tap the ground, tap an enemy, first skill. 1-2 white star. 1-3 red floor. 1-4 a Guard at the bow. 1-5 party skill. 1-6 ultimate. 1-7 Auto skills. 1-8 two ultimates in a row. 1-9 nothing new. Each button stays hidden until its stage. In 1-1 no enemy shows a star, and until 1-6 a hookgull only uses Swoop.",
+  "opening": [
+   [
+    "PIP",
+    "Captain! The bell rope moved. Nobody touched it."
+   ],
+   [
+    "BRISA",
+    "The wind touched it."
+   ],
+   [
+    "PIP",
+    "There is no wind."
+   ],
+   [
+    "BRISA",
+    "Then ring it, Pip. Ring it hard."
+   ],
+   [
+    "PIP",
+    "Which ring? I have learned four."
+   ],
+   [
+    "BRISA",
+    "All of them."
+   ]
+  ],
+  "middle_after": 3,
+  "middle": [
+   [
+    "OTTA",
+    "Sit. Nobody saves my harbour hungry."
+   ],
+   [
+    "BRISA",
+    "We have no time."
+   ],
+   [
+    "OTTA",
+    "You have bread. Bread is faster than arguing."
+   ],
+   [
+    "BRISA",
+    "Otta, I cannot guard you. Not today."
+   ],
+   [
+    "OTTA",
+    "Love, I was not asking you to guard me."
+   ],
+   [
+    "TEO",
+    "That is one link? It is bigger than my flat."
+   ],
+   [
+    "BRISA",
+    "It held for three hundred years."
+   ],
+   [
+    "OTTA",
+    "It did not break. Look at the edge."
+   ],
+   [
+    "BRISA",
+    "Smooth. Somebody cut it. Teo, what did you do?"
+   ],
+   [
+    "TEO",
+    "I leaned on it!"
+   ],
+   [
+    "OTTA",
+    "The ground jumped. Lean on something else, dear."
+   ]
+  ],
+  "ending": [
+   [
+    "WINCH KING",
+    "LINE... TIGHT?"
+   ],
+   [
+    "BRISA",
+    "Yes. The line is tight. You can rest."
+   ],
+   [
+    "WINCH KING",
+    "REST."
+   ],
+   [
+    "TEO",
+    "I held an island. And I broke it. Look."
+   ],
+   [
+    "EDDA",
+    "Does the chain hold?"
+   ],
+   [
+    "BRISA",
+    "One chain. One cracked link. A few weeks."
+   ],
+   [
+    "EDDA",
+    "I have planned with less."
+   ],
+   [
+    "BRISA",
+    "I held my sister's glove when she fell. So who wore this one last night?"
+   ],
+   [
+    "EDDA",
+    "Her page is in Inkstair. Ask the Registry."
+   ],
+   [
+    "BRISA",
+    "I do not leave my post."
+   ],
+   [
+    "OTTA",
+    "Your post has a few weeks, love."
+   ],
+   [
+    "BRISA",
+    "Somebody find me a pilot."
+   ]
+  ],
+  "party_talk": [
+   "TEO: Everything here is tied to something. Should I be tied to something?",
+   "OTTA: You turn us, I block, he worries. Everybody has a job.",
+   "BRISA: I know this field. It used to be further from the edge."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Night Watch",
+    "kind": "clear",
+    "place": "Lowbell quay at night. Wet steps, yellow lamps, nets on racks. The bell tower stands over everything.",
+    "goal": "Tap the ground to walk. Tap an enemy to attack it. Throw the rope things off the quay.",
+    "waves": [
+     {
+      "snagling": 3
+     },
+     {
+      "snagling": 4
+     },
+     {
+      "snagling": 3
+     }
+    ],
+    "twist": "Brisa is level 30, and one hit is enough. Before wave 3 the chain parts, and she is level 1. New: her first skill. Tap Keel Cut. It costs 1 skill point.",
+    "stars": [
+     "Clear the stage",
+     "Brisa keeps half of her health",
+     "Hit two enemies with one Keel Cut"
+    ],
+    "reward": "Three times the coins, 3 tarred hemp, and one very tired arm"
+   },
+   {
+    "n": 2,
+    "name": "He Landed on Fish",
+    "kind": "hold",
+    "place": "The net racks at the end of the quay. A stranger in a hood sits in a heap of fish and blue light.",
+    "goal": "Stand between the stranger and the snaglings until Pip has rung the bell.",
+    "waves": [
+     {
+      "snagling": 3
+     },
+     {
+      "snagling": 4
+     }
+    ],
+    "twist": "New: the white star. One slow snagling shines. Hold the ground and drag the front to it. Brisa blocks about half. The rest hurts, because she is no Guard.",
+    "stars": [
+     "Clear the stage",
+     "The stranger is never hit",
+     "Turn in time three times"
+    ],
+    "reward": "Teo gets up and joins the party. 3 tarred hemp, 2 Wicks, and a smell of fish that stays until 1-4"
+   },
+   {
+    "n": 3,
+    "name": "The Hat Collector",
+    "kind": "mini",
+    "place": "Ropewalk Field in the morning. Long grass, wooden rope frames, and one thin figure on a hill who waves too much.",
+    "goal": "Get the hats of Lowbell back. Teo walks with Brisa now, and the team shares its skill points.",
+    "waves": [
+     {
+      "hookgull": 3
+     }
+    ],
+    "enemy": "eleven_hats",
+    "twist": "New: red floor. Nobody can block it, so tap a place outside. Each skill blows one hat off his head and makes him smaller and much sadder.",
+    "stars": [
+     "Beat Eleven Hats",
+     "Nobody falls",
+     "Blow off three hats with skills"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a hat for Teo that he may not refuse"
+   },
+   {
+    "n": 4,
+    "name": "The Clean Edge",
+    "kind": "gather",
+    "place": "The cut north chain in long grass. One link is bigger than a house. Its cut side shines like a mirror.",
+    "goal": "Find five bright iron chips in the grass before the gulls carry them away. Tap a chip to take it.",
+    "waves": [
+     {
+      "hookgull": 3,
+      "snagling": 2
+     },
+     {
+      "hookgull": 3,
+      "snagling": 4
+     }
+    ],
+    "twist": "New: Otta walks at the bow. Turn the front to a white star, and her lid stops nearly all of it. A gull that shines has stolen a chip.",
+    "stars": [
+     "Clear the stage",
+     "Otta blocks three white stars",
+     "No gull leaves with a chip"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and five chips that Pip draws a box around"
+   },
+   {
+    "n": 5,
+    "name": "The Field Tears",
+    "kind": "run",
+    "place": "The old rope walk, a straight path between frames. Behind you the meadow breaks off into cloud, piece by piece.",
+    "goal": "Reach the stone road to the cave before the ground under you is gone.",
+    "waves": [
+     {
+      "rivet_crab": 1,
+      "snagling": 2
+     },
+     {
+      "rivet_crab": 2,
+      "hookgull": 2
+     }
+    ],
+    "twist": "New: the party skill. Tap the middle of the wheel for Full Sail, and the team runs faster. Red ground breaks off. A crab is a wall, so walk around it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody stands on ground that falls"
+    ],
+    "reward": "3 tarred hemp, 2 Floats, and a shorter way back to town"
+   },
+   {
+    "n": 6,
+    "name": "She Goes Round",
+    "kind": "mini",
+    "place": "A round yard before Winch Cave. The grass is worn away in one perfect circle. Small shoe marks are pressed in the old mud.",
+    "goal": "Stop the capstan that walks in circles, or it will wear a hole through the isle.",
+    "waves": [
+     {
+      "rivet_crab": 1,
+      "snagling": 3
+     }
+    ],
+    "enemy": "merrigo",
+    "twist": "New: the ultimate. One rope is gold from the start. Tap that hero when Merrigo is dizzy. Her bars never reach the middle of the circle, but her feet do.",
+    "stars": [
+     "Beat Merrigo",
+     "Nobody falls",
+     "Make Merrigo dizzy twice"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and free rides for every child in Lowbell"
+   },
+   {
+    "n": 7,
+    "name": "The Order Plate",
+    "kind": "puzzle",
+    "place": "The iron door of Winch Cave. Water falls past it into the dark. A plate says: PULL UNTIL THE LINE IS TIGHT.",
+    "goal": "Tap the crank and stand there until it has turned three times. That lifts the door.",
+    "waves": [
+     {
+      "winchhand": 1,
+      "snagling": 2
+     },
+     {
+      "winchhand": 1,
+      "snagling": 3,
+      "hookgull": 2
+     }
+    ],
+    "twist": "New: Auto skills. Switch it on, and the heroes use their small skills alone. You watch the crank. A thrown block that hits the crank counts as one turn.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let a winchhand turn the crank for you"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and the words on the plate, which Teo cannot forget"
+   },
+   {
+    "n": 8,
+    "name": "Gear Hall",
+    "kind": "break",
+    "place": "A hall of wet gears as high as houses. Three thick feed lines run to the throne. The floor hums in your teeth.",
+    "goal": "Tap the three feed lines and break them, so that the King pulls with less power.",
+    "waves": [
+     {
+      "winchhand": 1,
+      "rivet_crab": 2
+     },
+     {
+      "winchhand": 1,
+      "hookgull": 3,
+      "snagling": 2
+     }
+    ],
+    "twist": "New: two ropes can be gold at once. Tap both. The second hero waits and shows Next. Two halves of the floor turn and carry the team away from the lines.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Break two lines within ten seconds"
+    ],
+    "reward": "3 tarred hemp, 3 Floats, a weaker first pull of the Winch King, and three more party skills. Choose one before each stage"
+   },
+   {
+    "n": 9,
+    "name": "The Winch King",
+    "kind": "boss",
+    "place": "The throne of the harbour winch. The last chain runs up into the dark, and it sings like a string that is too tight.",
+    "goal": "Make the King open his hand before the isle tears.",
+    "waves": [],
+    "enemy": "winch_king",
+    "twist": "Nothing is new here except the King. When his hooks stick in the floor, tap the brake lever on his back. He never looks there. Three pulls stop the drum.",
+    "stars": [
+     "Beat the Winch King",
+     "Nobody falls",
+     "Win without being caught by Reel In"
+    ],
+    "reward": "Double coins, 3 bell bronze, 10 Wicks, the second steel glove, and the road to Gullwood"
+   }
+  ]
+ },
+ {
+  "id": "c02",
+  "number": 2,
+  "name": "Lift Oil",
+  "area": "Gullwood",
+  "map_ids": [
+   "m05"
+  ],
+  "purpose": "Nim has a ship, a cracked lens and many good reasons to stay on the ground. Brisa learns to lead people who are afraid, because she is one of them.",
+  "opening": [
+   [
+    "NIM",
+    "Finest ship in the isles. She only needs oil."
+   ],
+   [
+    "BRISA",
+    "And a pilot who flies."
+   ],
+   [
+    "NIM",
+    "And oil. Let us start with the oil."
+   ],
+   [
+    "EDDA",
+    "The old press in Gullwood made it. Nobody goes there now."
+   ],
+   [
+    "TEO",
+    "Why does nobody go there?"
+   ],
+   [
+    "EDDA",
+    "The gulls got bigger."
+   ],
+   [
+    "OTTA",
+    "How much bigger?"
+   ],
+   [
+    "EDDA",
+    "I wrote \"barn\". Then I closed the ledger."
+   ]
+  ],
+  "middle_after": 6,
+  "middle": [
+   [
+    "TEO",
+    "The barrel is pulling me up. Is it meant to do that?"
+   ],
+   [
+    "OTTA",
+    "It is lift oil, dear. Hold it like a cat that hates you."
+   ],
+   [
+    "BRISA",
+    "Look at this kite string. A clean edge. Like the chain."
+   ],
+   [
+    "TEO",
+    "Who cuts forty kites?"
+   ],
+   [
+    "NIM",
+    "People who do not want us to read the wind."
+   ],
+   [
+    "BRISA",
+    "You did not say that like a man who guesses."
+   ],
+   [
+    "NIM",
+    "I saw a lamp on the cliffs last week. I told nobody."
+   ],
+   [
+    "BRISA",
+    "Why not?"
+   ],
+   [
+    "NIM",
+    "Somebody would have asked me to fly there."
+   ],
+   [
+    "BRISA",
+    "Next time, tell me. I will not ask."
+   ],
+   [
+    "NIM",
+    "..."
+   ],
+   [
+    "NIM",
+    "You could ask a little."
+   ]
+  ],
+  "ending": [
+   [
+    "NIM",
+    "That lamp. That was my lamp."
+   ],
+   [
+    "NIM",
+    "I lost it in the great gale. The night when I turned back."
+   ],
+   [
+    "TEO",
+    "She thought that it was an egg."
+   ],
+   [
+    "OTTA",
+    "It flew, did it not? Then it was an egg."
+   ],
+   [
+    "NIM",
+    "It hangs up there like a star. A man could steer by that."
+   ],
+   [
+    "BRISA",
+    "A man could."
+   ],
+   [
+    "BETTANY",
+    "Captain! The quay is broken. My marble will not stay."
+   ],
+   [
+    "BRISA",
+    "Which way does it roll?"
+   ],
+   [
+    "BETTANY",
+    "Down. It never used to have a down."
+   ]
+  ],
+  "party_talk": [
+   "TEO: Why does every tree lean the same way? Did somebody tell them a secret?",
+   "OTTA: Do not look a gull in the eye. It thinks you are offering.",
+   "BRISA: Isaura could walk this wood without waking one bird."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "The Leaning Wood",
+    "kind": "clear",
+    "place": "The first trees of Gullwood. All trunks lean the same way, like people who listen at a door.",
+    "goal": "Open the path into the wood.",
+    "waves": [
+     {
+      "snagling": 3,
+      "hookgull": 2
+     },
+     {
+      "rivet_crab": 2,
+      "hookgull": 3
+     }
+    ],
+    "twist": "Every ten seconds the wood leans in the wind. The grass bows first. Then everybody slides two steps, enemies too.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Beat an enemy while it slides"
+    ],
+    "reward": "Three times the coins, 3 tarred hemp, 1 Wick"
+   },
+   {
+    "n": 2,
+    "name": "Forty Loose Kites",
+    "kind": "gather",
+    "place": "A clearing full of coloured kites with cut strings. In the middle stands an old kite post with forty empty hooks.",
+    "goal": "Pull down four good kites and hang them back on the post.",
+    "waves": [
+     {
+      "cutstring": 3
+     },
+     {
+      "cutstring": 3,
+      "snagling": 3
+     }
+    ],
+    "twist": "A kite in the air is hard to hit, but its string drags on the ground. Walk the team over the string, and the kite falls at your feet.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Bring two kites down with one walk"
+    ],
+    "reward": "3 tarred hemp, 2 Floats, and a post that shows the wind again"
+   },
+   {
+    "n": 3,
+    "name": "Somebody Hold Me",
+    "kind": "mini",
+    "place": "The bald hill in the wood. No trees, only wind. A wooden reel jumps through the grass behind a red box kite.",
+    "goal": "Calm the big kite that pulls at everybody.",
+    "waves": [
+     {
+      "cutstring": 3
+     }
+    ],
+    "enemy": "comealong",
+    "twist": "Its reel runs along the ground. Tap the reel, and the team takes the string. Then walk away from the kite. Each step pulls it further down.",
+    "stars": [
+     "Beat Comealong",
+     "Nobody falls",
+     "Pull the kite down three times"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a red kite for the stern of the ship"
+   },
+   {
+    "n": 4,
+    "name": "The Walking Nests",
+    "kind": "clear",
+    "place": "A mossy hollow where tree stumps carry nests on their heads. One giant feather stands in the mud like a flag.",
+    "goal": "Clear the hollow without letting the gulls come back again and again.",
+    "waves": [
+     {
+      "broodstump": 1,
+      "hookgull": 3
+     },
+     {
+      "broodstump": 2,
+      "hookgull": 3,
+      "cutstring": 2
+     }
+    ],
+    "twist": "A beaten gull drops into the nearest nest, rests, and flies again. Tap the stump first, or push it far away from the gulls.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No gull gets up twice"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and a list from Bronagh with the names of all the gulls"
+   },
+   {
+    "n": 5,
+    "name": "Quiet as Wool",
+    "kind": "sneak",
+    "place": "The sleeping trees. Two hundred gulls with their heads under their wings. White down lies on the path like wool.",
+    "goal": "Cross the sleeping wood to the oil press.",
+    "waves": [
+     {
+      "hookgull": 4
+     },
+     {
+      "hookgull": 3,
+      "broodstump": 1
+     }
+    ],
+    "twist": "Walk while the wind is loud, with short taps. When it stops, the team must stand still. One step in the silence wakes three gulls in a bad mood.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Wake no gull before the last clearing"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and a pillow for Otta that was not a gift from the gulls"
+   },
+   {
+    "n": 6,
+    "name": "The Hungry Press",
+    "kind": "mini",
+    "place": "A roofless oil house between the roots of three trees. A huge wooden screw stands in it and drips. The floor shines.",
+    "goal": "Get one barrel of lift oil from the press that squeezes everything.",
+    "waves": [
+     {
+      "snagling": 3,
+      "rivet_crab": 1
+     }
+    ],
+    "enemy": "aunt_verjuice",
+    "twist": "The floor is full of oil. In a pool the team slides two steps further than you tapped. That is bad near the hot drip, and good under the stone.",
+    "stars": [
+     "Beat Aunt Verjuice",
+     "Nobody falls",
+     "Let her squeeze her own bucket"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and one barrel of lift oil that does not want to stay down"
+   },
+   {
+    "n": 7,
+    "name": "The Pilot Floats",
+    "kind": "escort",
+    "place": "The ridge path above the press. Wind on the left, cloud on the right, and a very good view that Nim does not look at.",
+    "goal": "Nim hangs on the oil barrel and drifts along the path. Keep the kites off his rope.",
+    "waves": [
+     {
+      "cutstring": 4
+     },
+     {
+      "cutstring": 3,
+      "hookgull": 3,
+      "broodstump": 1
+     }
+    ],
+    "twist": "Nim flies. He says that he is only being carried. Each gust moves the barrel along, so walk with it and fight below his boots.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nim's boots never touch the ground"
+    ],
+    "reward": "3 tarred hemp, 3 Floats, and a pilot with his eyes open"
+   },
+   {
+    "n": 8,
+    "name": "Up the Trunk",
+    "kind": "run",
+    "place": "The biggest tree leans out over the edge. Its trunk is as wide as a street, and a nest of ship masts sits at the top.",
+    "goal": "Run up the trunk to the nest while it bends lower and lower.",
+    "waves": [
+     {
+      "snagling": 4,
+      "hookgull": 2
+     },
+     {
+      "broodstump": 1,
+      "cutstring": 3,
+      "hookgull": 2
+     }
+    ],
+    "twist": "Every call from the nest bends the tree. Empty eggshells as big as boats roll down on red lanes.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Reach the nest before the fifth call"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and one eggshell that Otta wants to use as a sink"
+   },
+   {
+    "n": 9,
+    "name": "Mother Updraft",
+    "kind": "boss",
+    "place": "A nest as wide as a market square, made of masts, oars and washing. Something in the middle glows like a warm window.",
+    "goal": "Learn what she sits on, and let it fly.",
+    "waves": [],
+    "enemy": "mother_updraft",
+    "twist": "Gusts push everybody toward the edge. A ship points its bow into the wind. Turn the front to her in time, and the team stands.",
+    "stars": [
+     "Beat Mother Updraft",
+     "Nobody falls",
+     "Nobody is blown off the nest"
+    ],
+    "reward": "Double coins, 3 bell bronze, 10 Wicks, a second road light in the sky, and oil for the whole journey"
+   }
+  ]
+ },
+ {
+  "id": "c03",
+  "number": 3,
+  "name": "The Low Side",
+  "area": "The stair streets of Lowbell",
+  "map_ids": [
+   "m01"
+  ],
+  "purpose": "The cracked chain stretches and the whole isle leans. Brisa wants to hold every door by herself, and the town shows her that forty hands can move a stone.",
+  "opening": [
+   [
+    "BETTANY",
+    "Captain. I have tested eleven floors. All of them are wrong."
+   ],
+   [
+    "EDDA",
+    "The chain gave two fingers last night. The isle leans."
+   ],
+   [
+    "TEO",
+    "How much is two fingers?"
+   ],
+   [
+    "BARNABY",
+    "My oven is straight! For the first time in thirty years!"
+   ],
+   [
+    "EDDA",
+    "That much."
+   ],
+   [
+    "BRISA",
+    "Who lives on the low side?"
+   ],
+   [
+    "EDDA",
+    "Sixty-one families and one goat. They say that they will not move."
+   ],
+   [
+    "BRISA",
+    "They move today."
+   ],
+   [
+    "OTTA",
+    "Say please, love."
+   ],
+   [
+    "BRISA",
+    "They move today, please."
+   ]
+  ],
+  "middle_after": 6,
+  "middle": [
+   [
+    "CUTHBERT",
+    "Captain, I report a theft. Somebody stole the level stone."
+   ],
+   [
+    "EDDA",
+    "It weighs more than my office."
+   ],
+   [
+    "CUTHBERT",
+    "I know. I only have the form for small thefts."
+   ],
+   [
+    "TEO",
+    "There is a groove in the street. It goes downhill."
+   ],
+   [
+    "BRISA",
+    "Nobody stole it. It left."
+   ],
+   [
+    "DORCAS",
+    "It felt the lean. It is going down there to help."
+   ],
+   [
+    "OTTA",
+    "A stone that size cannot help down there."
+   ],
+   [
+    "DORCAS",
+    "My husband was the same."
+   ],
+   [
+    "BRISA",
+    "How many people are still below?"
+   ],
+   [
+    "EDDA",
+    "One family of five. The goat is safe."
+   ]
+  ],
+  "ending": [
+   [
+    "BETTANY",
+    "Quiet, please. I am testing."
+   ],
+   [
+    "TEO",
+    "..."
+   ],
+   [
+    "BETTANY",
+    "It stays. The marble stays."
+   ],
+   [
+    "PIP",
+    "Captain, there are words on the stone. \"I was here. Edda, age 6.\""
+   ],
+   [
+    "EDDA",
+    "That is a common name."
+   ],
+   [
+    "OTTA",
+    "It is not, dear."
+   ],
+   [
+    "JORY",
+    "The cracked link wants a second rope beside it. A long one."
+   ],
+   [
+    "BRISA",
+    "Only the old mill made those. The mill is shut."
+   ],
+   [
+    "JORY",
+    "There was a lamp in the mill last night."
+   ],
+   [
+    "JORY",
+    "And one in your old house."
+   ],
+   [
+    "BRISA",
+    "..."
+   ]
+  ],
+  "party_talk": [
+   "TEO: I put my cup down and it walked away from me.",
+   "OTTA: Bend your knees and think of soup. It is all balance.",
+   "BRISA: I know every step in this street. They all moved."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Everything Rolls",
+    "kind": "clear",
+    "place": "Kettle Steps, a stair street between tall houses. The washing hangs crooked, and a cat holds on to a door.",
+    "goal": "Clear the street so that people dare to come out.",
+    "waves": [
+     {
+      "kerbling": 5
+     },
+     {
+      "kerbling": 5,
+      "snagling": 2
+     }
+    ],
+    "twist": "Every ten seconds a kitchen loses something: onions, a cartwheel, a bath. It rolls down the red lane and hits everybody there, also kerblings.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let the bath hit four kerblings"
+    ],
+    "reward": "Three times the coins, 3 tarred hemp, 1 Wick, and a bag of bruised onions"
+   },
+   {
+    "n": 2,
+    "name": "The Chair Stays",
+    "kind": "escort",
+    "place": "The cellar lane below Kettle Steps. Open cellar doors, wet stone, and hand ropes along both walls.",
+    "goal": "Push Dorcas Pennyfold, 91, up the hill in her chair. She refuses to leave it.",
+    "waves": [
+     {
+      "rollick": 1,
+      "kerbling": 4
+     },
+     {
+      "rollick": 2,
+      "kerbling": 3
+     }
+    ],
+    "twist": "Stand behind the chair, and it goes up. Walk away, and it rolls back. A rollick comes in a straight line. Walk out late, and it hits its own friends.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Dorcas does not spill her tea"
+    ],
+    "reward": "3 tarred hemp, 2 Floats, and an honest opinion about your hair"
+   },
+   {
+    "n": 3,
+    "name": "Forty Years in the Cellar",
+    "kind": "mini",
+    "place": "The deep cellar of the Dray house. Paper flowers on the walls, forty years old. One huge barrel with a white ribbon.",
+    "goal": "Bring the wedding cask up before the cellar floods. It does not want to go.",
+    "waves": [
+     {
+      "rollick": 1,
+      "kerbling": 3
+     }
+    ],
+    "enemy": "wedding_cask",
+    "twist": "The cellar floor leans. When the cask rolls to one wall, everything in the room rolls with it, also the chairs for the guests.",
+    "stars": [
+     "Beat the Wedding Cask",
+     "Nobody falls",
+     "Put the cork back in twice"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and one glass of forty year old cider for each adult"
+   },
+   {
+    "n": 4,
+    "name": "Soup for the Low Side",
+    "kind": "hold",
+    "place": "The Full Ladle with both doors open. Pots swing from the ceiling, and thirty people wait with bowls.",
+    "goal": "Protect the big soup pot for ninety seconds.",
+    "waves": [
+     {
+      "spoonbell": 1,
+      "snagling": 4
+     },
+     {
+      "spoonbell": 1,
+      "kerbling": 4,
+      "rollick": 1
+     }
+    ],
+    "twist": "When a spoonbell rings, every enemy near it gets faster. Turn the front to it in time, and the note goes wrong and stuns them all.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Not one bowl is spilled"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and seconds for everybody"
+   },
+   {
+    "n": 5,
+    "name": "Seven Doors",
+    "kind": "gather",
+    "place": "Lower Cistern Street. Water stands at the doors, and lamps float where the tables were.",
+    "goal": "Tap seven doors to knock, and lead the people to the stairs.",
+    "waves": [
+     {
+      "kerbling": 4,
+      "hookgull": 2
+     },
+     {
+      "rollick": 1,
+      "spoonbell": 1,
+      "snagling": 3
+     }
+    ],
+    "twist": "The low half of the street is under water and makes everybody slow. After every second door the water takes one more house.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Find the goat"
+    ],
+    "reward": "3 tarred hemp, 3 Floats, and the goat, which now follows Teo"
+   },
+   {
+    "n": 6,
+    "name": "Seven Ships",
+    "kind": "mini",
+    "place": "Anchor Yard, a small round place by the old low quay. Seven houses lean in, each one tied to the stone post in the middle.",
+    "goal": "Cut the seven families loose from a post that will not let them go.",
+    "waves": [
+     {
+      "kerbling": 5
+     }
+    ],
+    "enemy": "makefast",
+    "twist": "Seven ropes cross the yard at knee height. A red rope is about to snap tight, so walk away. A rope that glows is loose. Tap it, and one hit cuts it.",
+    "stars": [
+     "Beat Makefast",
+     "Nobody falls",
+     "Cut two ropes in five seconds"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a hand rope all the way up the hill"
+   },
+   {
+    "n": 7,
+    "name": "The Old Cistern",
+    "kind": "puzzle",
+    "place": "A hall of pillars under the town. Black water, white lamps, and a brass wheel that nobody has turned for eighty years.",
+    "goal": "Tap the wheel and turn it three times, so that the water runs to the high side.",
+    "waves": [
+     {
+      "rivet_crab": 2,
+      "spoonbell": 1
+     },
+     {
+      "rollick": 2,
+      "spoonbell": 1,
+      "kerbling": 3
+     }
+    ],
+    "twist": "Each turn moves the water, and the floor tips the other way. Everything that rolls changes its direction.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Turn the wheel and send a rollick back"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and dry cellars in four streets"
+   },
+   {
+    "n": 8,
+    "name": "The Stone Comes Down",
+    "kind": "run",
+    "place": "Long Stair, from the empty square to the last houses. A groove as wide as a cart runs down the middle.",
+    "goal": "Reach the last family before the level stone does.",
+    "waves": [
+     {
+      "kerbling": 6
+     },
+     {
+      "rollick": 2,
+      "snagling": 3
+     }
+    ],
+    "twist": "The stone rolls behind you. It wants to be below you, to catch you. Walk into a doorway and let it pass. It says sorry each time.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The stone passes you three times without a touch"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and a family of five with nine suitcases"
+   },
+   {
+    "n": 9,
+    "name": "Ballast",
+    "kind": "boss",
+    "place": "The low square at the edge of town. One crooked lamp, one railing, and then only cloud.",
+    "goal": "Lead the great stone up the slope, away from the houses that it wants to hold.",
+    "waves": [],
+    "enemy": "ballast",
+    "twist": "The square tips like a scale. The stone always wants to be just below the team. Lead it into a gutter, then tap a wedge before it rolls on.",
+    "stars": [
+     "Beat Ballast",
+     "Nobody falls",
+     "No house on the low side breaks"
+    ],
+    "reward": "Double coins, 3 bell bronze, 10 Wicks, and a town that is level enough for marbles"
+   }
+  ]
+ },
+ {
+  "id": "c04",
+  "number": 4,
+  "name": "The Old Ropemill",
+  "area": "The Old Ropemill and the Vantar house",
+  "map_ids": [
+   "m02"
+  ],
+  "purpose": "The party needs one very long rope and finds a camp of the Loosed beside it. In her old home Brisa finds Isaura's workbench, and the lamp on it is still warm. Map m02 is right: the mill and the house stand at the far end of Ropewalk Field. The rooms need their own pictures.",
+  "opening": [
+   [
+    "GETHIN",
+    "The door sticks. Lift it a little. No. The other little."
+   ],
+   [
+    "BRISA",
+    "You locked this mill six years ago. Why?"
+   ],
+   [
+    "GETHIN",
+    "I could not sell the last rope. And I could not cut it."
+   ],
+   [
+    "TEO",
+    "So it is still in there?"
+   ],
+   [
+    "GETHIN",
+    "All of it. Every end that I was too proud to throw away."
+   ],
+   [
+    "OTTA",
+    "What is that sound?"
+   ],
+   [
+    "GETHIN",
+    "That is what I came to ask you."
+   ],
+   [
+    "BRISA",
+    "Smoke. Somebody cooked here today."
+   ],
+   [
+    "OTTA",
+    "Beans. Burned ones. Poor souls."
+   ]
+  ],
+  "middle_after": 4,
+  "middle": [
+   [
+    "BRISA",
+    "This was her bench. I was not allowed to touch it."
+   ],
+   [
+    "TEO",
+    "The lamp is still warm."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "TEO",
+    "I can say something stupid, if that helps."
+   ],
+   [
+    "BRISA",
+    "Not yet."
+   ],
+   [
+    "OTTA",
+    "One cup. Washed, and put away upside down."
+   ],
+   [
+    "BRISA",
+    "Thieves do not wash up."
+   ],
+   [
+    "OTTA",
+    "No, love. They do not."
+   ],
+   [
+    "TEO",
+    "These drawings show the winch. The north link. And the cliffs."
+   ],
+   [
+    "BRISA",
+    "The cliffs are next. Now, Teo. Say it."
+   ],
+   [
+    "TEO",
+    "Your thieves are very tidy."
+   ]
+  ],
+  "ending": [
+   [
+    "GETHIN",
+    "Four miles. One piece. I walked it twice."
+   ],
+   [
+    "JORY",
+    "It goes beside the cracked chain. It does not replace it."
+   ],
+   [
+    "BRISA",
+    "How long do we have?"
+   ],
+   [
+    "JORY",
+    "Weeks. Perhaps good weeks."
+   ],
+   [
+    "TEO",
+    "The General saluted me. I did not know where to put my hands."
+   ],
+   [
+    "PIP",
+    "Captain! Lamps on the cliffs! I counted nineteen!"
+   ],
+   [
+    "BRISA",
+    "Did you run?"
+   ],
+   [
+    "PIP",
+    "I walked. Very, very fast."
+   ],
+   [
+    "BRISA",
+    "Next time, run."
+   ]
+  ],
+  "party_talk": [
+   "TEO: This building is one long room. Did they forget the other rooms?",
+   "BRISA: Third step creaks. It creaked for everybody except Isaura.",
+   "OTTA: You two fought over that swing for six summers."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "The Long Walk",
+    "kind": "clear",
+    "place": "The mill at the far end of Ropewalk Field. A wooden hall so long that its other end is a small white dot. Ropes hang from the roof like rain.",
+    "goal": "Fight your way from one end of the rope hall to the other.",
+    "waves": [
+     {
+      "bobbinjack": 2,
+      "snagling": 3
+     },
+     {
+      "bobbinjack": 2,
+      "snagling": 3,
+      "rivet_crab": 1
+     }
+    ],
+    "twist": "Bobbinjacks tie thin lines across the hall. A line trips the first one who walks into it. Stand behind it, and let that be a snagling.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Trip three enemies on their own lines"
+    ],
+    "reward": "Three times the coins, 3 tarred hemp, 1 Wick"
+   },
+   {
+    "n": 2,
+    "name": "Beans and Shears",
+    "kind": "break",
+    "place": "A camp in the high grass behind the mill. Five tents, five crates, and a pot of black beans on a cold fire.",
+    "goal": "Break five crates of chain shears before the Loosed carry them away.",
+    "waves": [
+     {
+      "shearling": 3
+     },
+     {
+      "shearling": 4,
+      "bobbinjack": 1
+     }
+    ],
+    "twist": "The wind opens the grass in moving lanes. In high grass they do not see the team, and your first hit from there makes them stumble.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Leave the bean pot standing"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and Corin Hobday, 16, who puts down his shears and says sorry"
+   },
+   {
+    "n": 3,
+    "name": "The Spare",
+    "kind": "mini",
+    "place": "The wheel house of the mill. Four great wheels turn in the wall. A fifth one leans in a corner, clean and never used.",
+    "goal": "Stop the spare wheel before it helps the mill to pieces.",
+    "waves": [
+     {
+      "bobbinjack": 1,
+      "snagling": 3
+     }
+    ],
+    "enemy": "fifth_wheel",
+    "twist": "Four belts cross the floor. The wheel jumps on a belt and comes back from the other side of the room. It always rolls to the place where you stand.",
+    "stars": [
+     "Beat the Fifth Wheel",
+     "Nobody falls",
+     "Make it hit all four walls"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a mill that turns again"
+   },
+   {
+    "n": 4,
+    "name": "The Empty House",
+    "kind": "puzzle",
+    "place": "The Vantar house. Dust on every chair, but one clean track goes up the stairs. Two heights are cut in the door frame.",
+    "goal": "Tap three bell cords in the right order to open the workshop.",
+    "waves": [
+     {
+      "shearling": 2,
+      "cutstring": 2
+     },
+     {
+      "shearling": 2,
+      "spoonbell": 1,
+      "kerbling": 3
+     }
+    ],
+    "twist": "Otta hums the old supper tune, and three lamps follow her. She always gets the last note wrong, so the last lamp is wrong too.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Open the door at the first try"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and a key that Brisa thought was lost"
+   },
+   {
+    "n": 5,
+    "name": "The Warm Lamp",
+    "kind": "hold",
+    "place": "Isaura's workshop. A clean bench, sharp pencils, drawings of a chain on every wall, and one warm lamp.",
+    "goal": "Protect Teo's phone for ninety seconds while it copies the drawings.",
+    "waves": [
+     {
+      "shearling": 4
+     },
+     {
+      "shearling": 3,
+      "cutstring": 3,
+      "bobbinjack": 1
+     }
+    ],
+    "twist": "Shearlings cut the lamp cords. In the dark you see only white stars and red floors. Tap a lamp to light it again.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The phone gets no scratch"
+    ],
+    "reward": "3 tarred hemp, 3 Floats, and forty pictures, one of them of Teo's thumb"
+   },
+   {
+    "n": 6,
+    "name": "Attention!",
+    "kind": "mini",
+    "place": "The yard behind the house. A swing, a washing post, and a worn ring in the grass where two girls learned to fight.",
+    "goal": "Pass the inspection of the last soldier of the house.",
+    "waves": [
+     {
+      "shearling": 2,
+      "snagling": 2
+     }
+    ],
+    "enemy": "general_nuisance",
+    "twist": "He knows every move that the sisters practised. He bows before each round. Turn the front to him while he bows. That is your salute.",
+    "stars": [
+     "Beat General Nuisance",
+     "Nobody falls",
+     "Answer three of his bows"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a wooden medal"
+   },
+   {
+    "n": 7,
+    "name": "Loose Ends",
+    "kind": "gather",
+    "place": "The rope store under the mill. Coils as high as houses. Some of them breathe.",
+    "goal": "Tap six rope ends and pull them out of the pile before they slip away.",
+    "waves": [
+     {
+      "snagling": 5,
+      "bobbinjack": 1
+     },
+     {
+      "snagling": 4,
+      "bobbinjack": 2,
+      "winchhand": 1
+     }
+    ],
+    "twist": "The ends pull back. When the rope is slack, walk away from the pile. When it goes tight, stand still, or it slips out of eight hands.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never lose an end"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and six ends that all belong to the same rope"
+   },
+   {
+    "n": 8,
+    "name": "The Floor Walks",
+    "kind": "duel",
+    "place": "The spinning floor. Planks and belts run toward a dark gate, where something big turns over in its sleep.",
+    "goal": "Beat three strong groups while the floor carries everybody to the gate.",
+    "waves": [
+     {
+      "winchhand": 1,
+      "bobbinjack": 2
+     },
+     {
+      "winchhand": 1,
+      "shearling": 2
+     },
+     {
+      "winchhand": 1,
+      "rivet_crab": 1,
+      "spoonbell": 1
+     }
+    ],
+    "twist": "The floor never stops. Fight a little, tap away from the gate, then fight again. The last three tiles before the gate are red.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody touches the gate"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and the last page of Gethin's order book"
+   },
+   {
+    "n": 9,
+    "name": "The Great Snarl",
+    "kind": "boss",
+    "place": "The great spinning hall. Every beam is wrapped in rope. In the middle lies a knot as big as a church, and it mutters.",
+    "goal": "Find both ends of a rope that has forgotten them.",
+    "waves": [],
+    "enemy": "great_snarl",
+    "twist": "Two ends glow on the floor, far apart. Tap one, and the team takes it along. Walk with it to the other. When the two ends meet, the knot opens.",
+    "stars": [
+     "Beat the Great Snarl",
+     "Nobody falls",
+     "Bring the two ends together three times"
+    ],
+    "reward": "Double coins, 3 bell bronze, 10 Wicks, and a rope of four miles without one knot"
+   }
+  ]
+ },
+ {
+  "id": "c05",
+  "number": 5,
+  "name": "Leave the Post",
+  "area": "Bell Tower Cliffs",
+  "map_ids": [
+   "m04",
+   "m01",
+   "m28"
+  ],
+  "purpose": "The Loosed come for the last chain. Brisa holds the cliff with other hands behind her, gives Pip the watch, and leaves her post for the first time in her life.",
+  "opening": [
+   [
+    "PIP",
+    "Nineteen lamps. Then eighteen. One of them dropped his."
+   ],
+   [
+    "EDDA",
+    "They want the last chain. They will come from the tower side."
+   ],
+   [
+    "BRISA",
+    "I will hold the cliff."
+   ],
+   [
+    "OTTA",
+    "We."
+   ],
+   [
+    "BRISA",
+    "We will hold the cliff."
+   ],
+   [
+    "CORIN",
+    "They have harpoons. And sandbags. And Captain Keech."
+   ],
+   [
+    "BRISA",
+    "You were with them."
+   ],
+   [
+    "CORIN",
+    "I was. The beans were very bad."
+   ],
+   [
+    "PIP",
+    "Where do I stand, Captain?"
+   ],
+   [
+    "BRISA",
+    "The gate."
+   ],
+   [
+    "PIP",
+    "Nothing happens at the gate."
+   ],
+   [
+    "EDDA",
+    "Write that down. We may need a laugh later."
+   ]
+  ],
+  "middle_after": 6,
+  "middle": [
+   [
+    "PIP",
+    "Dora rang at two in the night. I heard her. I wrote it down."
+   ],
+   [
+    "BRISA",
+    "Who read it?"
+   ],
+   [
+    "PIP",
+    "..."
+   ],
+   [
+    "BRISA",
+    "Who read it, Pip?"
+   ],
+   [
+    "PIP",
+    "Nobody. I am a cadet."
+   ],
+   [
+    "BRISA",
+    "Give me the book."
+   ],
+   [
+    "BRISA",
+    "\"The bell was right. Heard by P. Tansy.\" There. I signed it."
+   ],
+   [
+    "PIP",
+    "You spelled Tansey wrong, Captain."
+   ],
+   [
+    "BRISA",
+    "Then correct it. It is your report."
+   ]
+  ],
+  "ending": [
+   [
+    "EDDA",
+    "The lamps, the bell, the chain. I checked all three today."
+   ],
+   [
+    "BRISA",
+    "Pip. Stand straight."
+   ],
+   [
+    "PIP",
+    "I am straight, Captain."
+   ],
+   [
+    "BRISA",
+    "Then this is yours. The watch, until I come back."
+   ],
+   [
+    "PIP",
+    "What if the bell rope moves, and nobody touched it?"
+   ],
+   [
+    "BRISA",
+    "Then ring it, Pip. Ring it hard."
+   ],
+   [
+    "PIP",
+    "I am not crying. It is the wind."
+   ],
+   [
+    "BRISA",
+    "There is no wind."
+   ],
+   [
+    "PIP",
+    "Then I will write that down."
+   ],
+   [
+    "NIM",
+    "Captain? We can go. You are still holding the mooring rope."
+   ],
+   [
+    "BRISA",
+    "I know."
+   ],
+   [
+    "BRISA",
+    "..."
+   ]
+  ],
+  "party_talk": [
+   "OTTA: I counted the soup bowls. We are eleven people short of an army.",
+   "TEO: They fly on laundry and string. I respect it. I hate it.",
+   "BRISA: From here I can see every roof. I never looked at them for this long."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Sandbag Weather",
+    "kind": "clear",
+    "place": "The cliff path above Lowbell. Old stone posts stand along the edge, and small gliders hang in the sky like washing.",
+    "goal": "Drive the first scouts off the cliff path.",
+    "waves": [
+     {
+      "sandbagger": 2,
+      "shearling": 2
+     },
+     {
+      "sandbagger": 2,
+      "shearling": 3
+     }
+    ],
+    "twist": "Sandbags fall on red circles. A stone post takes one bag for the team. A sandbagger with no bags left is too light, and floats away.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let one sandbagger throw all of his bags"
+    ],
+    "reward": "Three times the coins, 3 tarred hemp, 1 Wick, and a lot of free sand"
+   },
+   {
+    "n": 2,
+    "name": "Low, Middle, High",
+    "kind": "puzzle",
+    "place": "The bell terrace below the tower. Three bells hang on one beam, and long brown grass bends before each gust.",
+    "goal": "Tap the three bells from low to high to call the big wind.",
+    "waves": [
+     {
+      "sandbagger": 3,
+      "hookgull": 2
+     },
+     {
+      "sandbagger": 2,
+      "spoonbell": 1,
+      "shearling": 2
+     }
+    ],
+    "twist": "The right order calls a gust that throws every glider to the ground. The wrong order calls gulls. They think that it is supper.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Bring down three gliders with one gust"
+    ],
+    "reward": "3 tarred hemp, 2 Floats, and the bell puzzle page for Pip's log"
+   },
+   {
+    "n": 3,
+    "name": "Nearly Through",
+    "kind": "mini",
+    "place": "A bend of the cliff where a chain post stands. Sawdust of iron lies on the grass, and beside it a cloth with sandwiches.",
+    "goal": "Stop the old couple who are sawing through the chain post.",
+    "waves": [
+     {
+      "shearling": 3
+     }
+    ],
+    "enemy": "the_crosscuts",
+    "twist": "Two people, one long saw, one life bar. The white star jumps from him to her and back. When you answer both, the saw sticks.",
+    "stars": [
+     "Beat the Crosscuts",
+     "Nobody falls",
+     "Make the saw stick three times"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and half a sandwich"
+   },
+   {
+    "n": 4,
+    "name": "Under the Lamps",
+    "kind": "sneak",
+    "place": "A narrow ledge under the tower at night. Gliders circle above with lamps, and their light slides over the rock.",
+    "goal": "Reach the gate before the scouts know that you are coming.",
+    "waves": [
+     {
+      "sandbagger": 2,
+      "shearling": 2
+     },
+     {
+      "shearling": 2,
+      "cutstring": 3
+     }
+    ],
+    "twist": "Circles of light slide over the ledge. Walk in the gaps. Each stone post throws a shadow, and in the shadow a light passes over you and sees four more posts.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let a light pass over you in the shadow of a post"
+    ],
+    "reward": "3 tarred hemp, 2 Wicks, and stiff knees"
+   },
+   {
+    "n": 5,
+    "name": "Nothing Happens at the Gate",
+    "kind": "hold",
+    "place": "Pip's gate, a small arch with one lamp and one chair. The log book hangs on a nail.",
+    "goal": "Hold the gate with Pip. He does not leave, so you do not leave.",
+    "waves": [
+     {
+      "shearling": 3,
+      "bobbinjack": 1
+     },
+     {
+      "shearling": 3,
+      "sandbagger": 1,
+      "spoonbell": 1
+     },
+     {
+      "winchhand": 1,
+      "shearling": 3
+     }
+    ],
+    "twist": "Pip stands beside the bow with his own shield. When you turn the front, he turns too. Two shields side by side let nothing through.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Pip is never hit"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and a very long page in the log"
+   },
+   {
+    "n": 6,
+    "name": "The Bell That Rings Wrong",
+    "kind": "mini",
+    "place": "A hollow in the cliff, full of nettles. A cracked bell lies in it, as big as a hut, with ninety years of moss.",
+    "goal": "Quiet the old bell, who has been warning the town since two in the night.",
+    "waves": [
+     {
+      "spoonbell": 1,
+      "hookgull": 3
+     }
+    ],
+    "enemy": "sour_dora",
+    "twist": "Her note runs over the ground as three rings. Turn the front to her and stand still until the third. She is weaker when you stand close.",
+    "stars": [
+     "Beat Sour Dora",
+     "Nobody falls",
+     "Block all three rings of one toll"
+    ],
+    "reward": "Coins, 3 tarred hemp, 1 bell bronze, and a new old bell for Pip's gate"
+   },
+   {
+    "n": 7,
+    "name": "Harpoons in the Links",
+    "kind": "break",
+    "place": "On the last chain itself. Each link is as long as a cart, and Gethin's new rope lies beside the old iron.",
+    "goal": "Cut six harpoon lines from the chain before the gliders pull.",
+    "waves": [
+     {
+      "sandbagger": 2,
+      "hookgull": 3
+     },
+     {
+      "shearling": 3,
+      "sandbagger": 2
+     }
+    ],
+    "twist": "The chain swings slowly. When it swings to the left, the left side turns red. Tap a harpoon line to cut it, then walk to the safe side.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Cut all six lines before the second wave ends"
+    ],
+    "reward": "3 tarred hemp, 3 Floats, and a chain without holes"
+   },
+   {
+    "n": 8,
+    "name": "Lamps from the Far End",
+    "kind": "gather",
+    "place": "Lowbell quay, as on the first night. Seven lamps are out. The bell tower is black against the sky.",
+    "goal": "Light seven lamps, the far one first, and finish at Edda's door.",
+    "waves": [
+     {
+      "snagling": 3,
+      "shearling": 2
+     },
+     {
+      "shearling": 3,
+      "sandbagger": 1,
+      "cutstring": 2
+     }
+    ],
+    "twist": "Tap a lamp to light it. Each lamp that burns brings a neighbour with a pan or a broom. They guard that lamp, so that you can go on.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "All seven lamps burn at the end"
+    ],
+    "reward": "3 tarred hemp, 3 Wicks, and a town that is awake"
+   },
+   {
+    "n": 9,
+    "name": "Captain Keech",
+    "kind": "boss",
+    "place": "The cliff head where the last chain enters the rock. One iron ring, one mooring post, high grass, and the whole sky.",
+    "goal": "Hold the last chain against Sorrel Keech and her harpoon glider.",
+    "waves": [],
+    "enemy": "sorrel_keech",
+    "twist": "Turn the front to her harpoon in time, and it sticks in the post. Then tap the line. The whole team holds it, and she cannot fly away.",
+    "stars": [
+     "Beat Sorrel Keech",
+     "Nobody falls",
+     "Catch her harpoon line three times"
+    ],
+    "reward": "Double coins, 3 bell bronze, 10 Wicks, four metres of old rope, and the sky road to Inkstair"
+   }
+  ]
+ }
+]

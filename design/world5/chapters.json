@@ -1,0 +1,1924 @@
+[
+ {
+  "id": "c21",
+  "number": 21,
+  "name": "Slackwater",
+  "area": "Slackwater and Driftgrass",
+  "map_ids": [
+   "m22",
+   "m23"
+  ],
+  "purpose": "The plan needs people who can steer, and the Old Helm drifts somewhere in the grass. Brisa meets a town that was never tied to anything. She learns that loose is not the same as lost.",
+  "scene_notes": {
+   "opening": "The ship lands on a green isle. Nobody catches the rope that Brisa throws. It falls on the grass and lies there.",
+   "middle": "Plays after stage 6. Nell wipes half of her map away with her sleeve while she talks.",
+   "ending": "It is noon. A small isle with one house and one goat drifts by, close enough to touch. An old woman waves. The Drover takes off its hat. Then the grass lies down in the wind, and only the crook is left."
+  },
+  "opening": [
+   [
+    "NIM",
+    "Fine landing! Where do I tie her up?"
+   ],
+   [
+    "JOSPER",
+    "You do not. We have no knots here."
+   ],
+   [
+    "BRISA",
+    "Then what stops this town from floating away?"
+   ],
+   [
+    "JOSPER",
+    "Nothing. We float away. Then we float back."
+   ],
+   [
+    "JUNIA",
+    "GOOD MORNING! FISH STREET IS IN THE WEST! THE BAKER IS BELOW US!"
+   ],
+   [
+    "TEO",
+    "Did she just read out where the streets are?"
+   ],
+   [
+    "ISAURA",
+    "Six days until the storm reaches Lowbell. And I like this town."
+   ],
+   [
+    "BRISA",
+    "I do not. The ground is moving."
+   ],
+   [
+    "OTTA",
+    "So does soup, love. It is still soup."
+   ]
+  ],
+  "middle": [
+   [
+    "NELL",
+    "My map is right. It was right at nine."
+   ],
+   [
+    "BRISA",
+    "It is half past nine."
+   ],
+   [
+    "NELL",
+    "Then it is history. That is why I draw in chalk."
+   ],
+   [
+    "ISAURA",
+    "These isles should lie far apart. Something pushes them together."
+   ],
+   [
+    "NELL",
+    "The Drover. It counts them every evening. It is always one short."
+   ],
+   [
+    "BRISA",
+    "Which one is missing?"
+   ],
+   [
+    "NELL",
+    "Nobody asked. We were busy running away."
+   ],
+   [
+    "NELL",
+    "The Old Helm is inside that flock. If you want it, talk to the herder."
+   ]
+  ],
+  "ending": [
+   [
+    "WINIFRED",
+    "Good day, Papa."
+   ],
+   [
+    "THE DROVER",
+    "TWO HUNDRED AND ELEVEN."
+   ],
+   [
+    "WINIFRED",
+    "I said I would be back by noon. I was. You had gone out to look for me."
+   ],
+   [
+    "THE DROVER",
+    "EVERY NOON?"
+   ],
+   [
+    "WINIFRED",
+    "Every noon. You only ever counted in the evening."
+   ],
+   [
+    "BRISA",
+    "Nobody held that isle. And it came back."
+   ],
+   [
+    "ISAURA",
+    "Some things do."
+   ],
+   [
+    "NELL",
+    "The Old Helm is north of here. Until two o'clock."
+   ],
+   [
+    "BRISA",
+    "Then why are we standing still?"
+   ],
+   [
+    "NELL",
+    "Nobody here is standing still, Captain."
+   ]
+  ],
+  "party_talk": [
+   "BRISA: I tied my bed to a tree. The tree left.",
+   "TEO: I asked for the toilet. She said, on Tuesdays it is on the left.",
+   "ILO: You cannot deliver a letter here. You can only throw it and hope."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "No Knots Here",
+    "kind": "clear",
+    "place": "A round meadow isle at the edge of Slackwater. Tall silver grass, no post, no ring, no rope. Landmark: Brisa's rope, lying in the grass.",
+    "goal": "Beat every Tussle in the meadow.",
+    "waves": [
+     {
+      "tussle": 4
+     },
+     {
+      "tussle": 6
+     }
+    ],
+    "twist": "The whole isle turns slowly. The gate to the next street comes past every 20 seconds. Tap it when it is there.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Use the gate the first time it comes past"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 2,
+    "name": "Fish Street, Until Noon",
+    "kind": "escort",
+    "place": "Five small street isles with crooked houses that bump and part again. Forty people from Tarpaulin live on the last one, with the cat. Landmark: the crier's yellow stool.",
+    "goal": "Walk with Junia while she shouts the street names at three corners.",
+    "waves": [
+     {
+      "tussle": 3,
+      "shoo": 1
+     },
+     {
+      "tussle": 3,
+      "shoo": 2
+     }
+    ],
+    "twist": "Gaps between the streets open and close. Cross when two streets touch. Junia never waits, because she is used to it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Junia is never hit"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 3,
+    "name": "The Friendly Acre",
+    "kind": "mini",
+    "place": "The market isle. A small isle with one cottage comes closer, and closer. Landmark: a red front door with no number.",
+    "goal": "Stop the Friendly Acre before it hugs the market flat.",
+    "waves": [
+     {
+      "shoo": 3
+     }
+    ],
+    "twist": "The fight field is two isles. When the Acre bumps, its own ground joins yours, and you can walk up to its door.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never stand in the gap when the isles meet"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "friendly_acre"
+   },
+   {
+    "n": 4,
+    "name": "White Chalk",
+    "kind": "gather",
+    "place": "Driftgrass. The grass is taller than the heroes. Landmark: white chalk stones that shine between the stalks.",
+    "goal": "Bring five chalk stones to Nell, so that she can draw today's map.",
+    "waves": [
+     {
+      "driftjack": 2,
+      "tussle": 2
+     },
+     {
+      "driftjack": 3,
+      "tussle": 2
+     }
+    ],
+    "twist": "You see only heads and grass tops. Tap the grass, and the team cuts a path. It stays cut. Make your own ways.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Cut less than half of the grass"
+    ],
+    "reward": "Coins, 3 driftwood, map of Driftgrass in chalk"
+   },
+   {
+    "n": 5,
+    "name": "The Flock Moves",
+    "kind": "run",
+    "place": "A line of nine small isles, pushed along from behind like sheep. Landmark: driftwood signposts that all point the wrong way.",
+    "goal": "Run across nine isles before the last one is squeezed shut.",
+    "waves": [
+     {
+      "mizzle": 3
+     },
+     {
+      "mizzle": 2,
+      "driftjack": 2
+     }
+    ],
+    "twist": "Isles crash together behind you, one each ten seconds. The rain of a Mizzle makes the whole team slow. Tap it first, or run.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Arrive with two isles to spare"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 6,
+    "name": "As Big as People Say",
+    "kind": "mini",
+    "place": "A hollow full of the tallest grass in the flock. Landmark: a sign that says BEWARE, with five different drawings on it.",
+    "goal": "Find out what the Big Rustle really is.",
+    "waves": [
+     {
+      "tussle": 4
+     }
+    ],
+    "twist": "You see only the grass that moves. Tap the grass to cut it, and the thing inside gets smaller.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Cut all the tall grass"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "big_rustle"
+   },
+   {
+    "n": 7,
+    "name": "Three Signposts",
+    "kind": "puzzle",
+    "place": "The counting place of the Drover. Rows of small sticks in the earth, 211 of them. Landmark: one stick, worn thin by a thumb.",
+    "goal": "Turn three signposts until all of them point to the empty gap in the flock.",
+    "waves": [
+     {
+      "shoo": 3,
+      "mizzle": 2
+     },
+     {
+      "driftjack": 3,
+      "shoo": 2
+     }
+    ],
+    "twist": "Stand beside a signpost and turn the front: the sign follows the bow. Every gust turns one post a quarter round, if nobody stands there.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Turn all three signs before the second wave ends"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 8,
+    "name": "Hold the Chalk Still",
+    "kind": "hold",
+    "place": "Nell's small raft isle between two big ones. Landmark: her drawing board on a barrel.",
+    "goal": "Protect Nell for 60 seconds while she draws the way to the herder.",
+    "waves": [
+     {
+      "tussle": 5,
+      "mizzle": 1
+     },
+     {
+      "driftjack": 3,
+      "shoo": 2
+     },
+     {
+      "driftjack": 2,
+      "mizzle": 3
+     }
+    ],
+    "twist": "The two big isles press in, and the field gets narrower with every wave. Rain washes chalk away, so keep the Mizzles far from Nell.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No rain falls on the map"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 9,
+    "name": "The Evening Count",
+    "kind": "boss",
+    "place": "The middle of the flock. Two hundred and ten isles lie side by side, and the sky is dark before noon. Landmark: one gap, one isle wide.",
+    "goal": "Keep the Drover busy until noon.",
+    "waves": [
+     {
+      "tussle": 4,
+      "shoo": 2
+     }
+    ],
+    "twist": "He looks where your front points. Show him the gap in his flock, and he forgets to guard his knees. When the sun line reaches the gap, it is noon.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Show him the gap three times"
+    ],
+    "reward": "Coins, 3 lodestones, 3 driftwood, 5 Wicks, the driftwood crook for the ship's wall",
+    "enemy": "drover"
+   }
+  ]
+ },
+ {
+  "id": "c22",
+  "number": 22,
+  "name": "The Old Helm",
+  "area": "The Old Helm",
+  "map_ids": [
+   "m24"
+  ],
+  "purpose": "The party learns why the isles were moored, and for how long. Brisa learns the first rule of the helm: the captain calls, another hand steers. She has to trust her sister with the wheel.",
+  "scene_notes": {
+   "opening": "A green ruin like a ship's bridge, grown over with moss. It is very quiet. Somebody inside hums one tune, again and again.",
+   "middle": "Plays after stage 6. A shelf of log books, one for each year. The handwriting never changes. After the last line nobody speaks for a moment, and Otta looks for a pot.",
+   "ending": "The First Mate salutes. The wheel turns past Brisa and stops in front of Isaura. The Mate sits down on the step. It is the first time that it sits. Moss covers it like a blanket."
+  },
+  "opening": [
+   [
+    "ISAURA",
+    "The first builders learned to steer here."
+   ],
+   [
+    "TEO",
+    "It is a very green ruin."
+   ],
+   [
+    "ILO",
+    "There is a note on the door. \"Moored for the winter. Back in spring.\""
+   ],
+   [
+    "BRISA",
+    "Which spring?"
+   ],
+   [
+    "ILO",
+    "It does not say."
+   ],
+   [
+    "ANSELM",
+    "Somebody is awake in there. It hums, so that it does not fall asleep."
+   ],
+   [
+    "OTTA",
+    "Three hundred years without a break. I know that type."
+   ],
+   [
+    "BRISA",
+    "Why does everyone look at me?"
+   ]
+  ],
+  "middle": [
+   [
+    "ILO",
+    "The Mate kept a log. \"Day 1. Storm ahead. We moor until it has passed.\""
+   ],
+   [
+    "ILO",
+    "\"Day 90. Spring. The captain has gone to fetch the key.\""
+   ],
+   [
+    "ILO",
+    "\"Day 91. The captain is still fetching the key. I keep the wheel warm.\""
+   ],
+   [
+    "TEO",
+    "How many days are in there?"
+   ],
+   [
+    "ILO",
+    "All of them."
+   ],
+   [
+    "BRISA",
+    "Read the last one."
+   ],
+   [
+    "ILO",
+    "\"The captain will be here in a minute.\""
+   ],
+   [
+    "OTTA",
+    "I will make something hot."
+   ]
+  ],
+  "ending": [
+   [
+    "THE FIRST MATE",
+    "WAS I LONG?"
+   ],
+   [
+    "BRISA",
+    "You were right on time. I have the watch. You are relieved."
+   ],
+   [
+    "THE FIRST MATE",
+    "RELIEVED. THAT IS THE WORD. I HAD FORGOTTEN THE WORD."
+   ],
+   [
+    "THE FIRST MATE",
+    "FIRST RULE. THE CAPTAIN CALLS. ANOTHER HAND STEERS."
+   ],
+   [
+    "ISAURA",
+    "Bri. It gave the wheel to me."
+   ],
+   [
+    "BRISA",
+    "I saw."
+   ],
+   [
+    "ISAURA",
+    "It is still warm."
+   ],
+   [
+    "TEO",
+    "So the whole sky is stuck because somebody lost a key?"
+   ],
+   [
+    "ILO",
+    "It looks like that."
+   ],
+   [
+    "TEO",
+    "That is the most normal thing I have heard since I landed."
+   ]
+  ],
+  "party_talk": [
+   "OTTA: Moss on the chairs. Somebody has waited here for a very long time.",
+   "ISAURA: The left lamp means right. The right lamp means tea.",
+   "BRISA: I would never stand at one post for three hundred years. Stop laughing."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "The Green Door",
+    "kind": "break",
+    "place": "A stair of wide wet steps up to a round door. Everything is soft and green. Landmark: the note on the door, under glass.",
+    "goal": "Tap the moss on three steering stones. When all three are clean, the door opens.",
+    "waves": [
+     {
+      "hushmoss": 3
+     },
+     {
+      "hushmoss": 2,
+      "tussle": 4
+     }
+    ],
+    "twist": "Moss swallows every sound. You cannot hear a warning here, so watch for the white star.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Break the stones in one wave"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 2,
+    "name": "The Chart Room",
+    "kind": "clear",
+    "place": "A round room with a compass rose in the floor, ten steps wide. Landmark: its iron needle, longer than a boat.",
+    "goal": "Beat every enemy on the compass floor.",
+    "waves": [
+     {
+      "northling": 3
+     },
+     {
+      "northling": 3,
+      "hushmoss": 2
+     }
+    ],
+    "twist": "The great needle sweeps round like a clock hand. It pushes everyone it meets, also enemies.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The needle never touches the team"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 3,
+    "name": "Old Contrary",
+    "kind": "mini",
+    "place": "The drawer room, thousands of small drawers. One is open. Landmark: a brass plate, OUT OF ORDER.",
+    "goal": "Beat the compass that was right once.",
+    "waves": [
+     {
+      "northling": 3
+     }
+    ],
+    "twist": "The floor has four painted corners. Old Contrary points at one of them. That corner is the safe one.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Stand in the safe corner four times"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "old_contrary"
+   },
+   {
+    "n": 4,
+    "name": "Steering Lesson",
+    "kind": "puzzle",
+    "place": "The school deck, a wooden floor on one big hinge. Landmark: a small practice wheel, made for children.",
+    "goal": "Roll a stone ball into the hollow at the end of the deck.",
+    "waves": [
+     {
+      "hardaport": 1,
+      "tussle": 3
+     },
+     {
+      "hardaport": 2,
+      "tussle": 2
+     }
+    ],
+    "twist": "Tap the left or right half of the small wheel, and the deck leans that way. The ball rolls, the enemies slide, and Hardaports cannot turn back.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Roll the ball over three enemies"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 5,
+    "name": "The Long Gear",
+    "kind": "run",
+    "place": "A tunnel for the rudder shaft, with gear teeth in the walls. Landmark: a wheel as high as a house that starts to roll.",
+    "goal": "Reach the far hatch before the great gear does.",
+    "waves": [
+     {
+      "driftjack": 3,
+      "northling": 2
+     },
+     {
+      "driftjack": 3,
+      "tussle": 3
+     }
+    ],
+    "twist": "The gear stops for six seconds when it rolls over an enemy. Leave some of them behind you.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The gear stops three times"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 6,
+    "name": "Are We There Yet",
+    "kind": "mini",
+    "place": "A waiting room with one bench and a clock without hands. Landmark: a suitcase, very neat.",
+    "goal": "Survive the oldest question of all journeys.",
+    "waves": [
+     {
+      "hushmoss": 3
+     }
+    ],
+    "twist": "Each time the Passenger asks, the floor shows one bright spot. Stand the team there, turn the front to him, and wait with him for a moment.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Answer every question"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "first_passenger"
+   },
+   {
+    "n": 7,
+    "name": "The Builders' Toast",
+    "kind": "gather",
+    "place": "A long stone table under the open sky, laid for a party that never came. Landmark: words cut into the wall: TO SPRING.",
+    "goal": "Carry five cups of rain to the table and drink the toast that the builders missed.",
+    "waves": [
+     {
+      "hushmoss": 2,
+      "driftjack": 2,
+      "northling": 2
+     },
+     {
+      "hardaport": 1,
+      "hushmoss": 2,
+      "mizzle": 2
+     }
+    ],
+    "twist": "The hero at the stern carries the cup. It spills if this hero is hit, so keep the front to the enemy. The rain of a Mizzle fills it again.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No cup is spilled"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 8,
+    "name": "Keep Her Steady",
+    "kind": "hold",
+    "place": "The bridge below the great wheel. Windows on all sides, clouds outside. Landmark: the second wheel, stiff with rust.",
+    "goal": "Protect Isaura for 70 seconds while she wakes the old steering.",
+    "waves": [
+     {
+      "driftjack": 4,
+      "northling": 2
+     },
+     {
+      "hardaport": 2,
+      "shoo": 3
+     },
+     {
+      "northling": 3,
+      "hushmoss": 2,
+      "driftjack": 2
+     }
+    ],
+    "twist": "She calls port or starboard. Two seconds later the room leans that way. Walk to the other side first, and only the enemies slide.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Isaura is never hit"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 9,
+    "name": "The Wheel Is Warm",
+    "kind": "boss",
+    "place": "The top of the Old Helm. A round deck, an open sky, one wheel. Landmark: the wood of the wheel shines like gold where hands have held it.",
+    "goal": "Relieve the First Mate.",
+    "waves": [
+     {
+      "hardaport": 1,
+      "northling": 2
+     }
+    ],
+    "twist": "In the last phase the post gets cold. Tap it, then drag in a circle. Four heroes are four spokes, and the wood gets warm.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The wheel never goes cold"
+    ],
+    "reward": "Coins, 3 lodestones, 3 driftwood, 5 Wicks, the steering book of the first builders",
+    "enemy": "first_mate"
+   }
+  ]
+ },
+ {
+  "id": "c23",
+  "number": 23,
+  "name": "All Hands",
+  "area": "All five isles",
+  "map_ids": [
+   "m07",
+   "m01",
+   "m06",
+   "m12",
+   "m17",
+   "m22"
+  ],
+  "purpose": "Five helms need fifteen people. Brisa must do the hardest thing she knows and ask for help. The people that the player helped now help back.",
+  "helm_rules": {
+   "seats": 3,
+   "text": "Each isle needs a crew of three. The player picks from all people with a finished quest or trust 3. One person can sit at one helm only. Each seat asks for one value and shows its sign and a number, for example an eye and a 4. Each person card shows the same four signs with a number from 1 to 5. No other words are needed.",
+   "signs": {
+    "strength": "arm: pulls",
+    "wit": "eye: steers",
+    "nerve": "foot: stays at the post",
+    "heart": "heart: keeps the crew together"
+   },
+   "empty_seat": "A volunteer from the street takes any empty seat, so nobody can get stuck. A volunteer has 2 in every value. That is always too low, so the seat counts as wrong.",
+   "always_there": "Edda Rusk, Pip Tansey, Nim Addery and Osric Quenby always come, also when the player did none of their quests.",
+   "bad_fit": "A bad fit never fails the story. It only makes the stage harder or funnier. The crew learns from it, and in chapter 25 it pulls as hard as the others.",
+   "later": "In chapter 25 each isle lands in its own way. It counts who sits there when stage 25-9 starts. A good crew lands softly. A bad crew lands with a splash, and one surprised goat sits on a roof.",
+   "touch": "The crew card opens before stages 1, 2, 4, 5 and 7. It shows three seats at the top and a row of people below. Tap a seat: the people who fit it move to the front of the row. Tap a person, and the person sits down. Or drag a person from the row to a seat. Tap a filled seat to make it empty again. A gold ring means that the person fits. A grey ring means that the person does not fit, but may sit there. A person who already sits at another helm shows a small picture of that isle. Tap the person, and they move over, and a volunteer takes the old seat. The button \"All hands\" starts the stage, also with empty seats.",
+   "change": "Before stage 25-9 the player can open all five crew cards on the ship and change them, as often as they like."
+  },
+  "scene_notes": {
+   "opening": "Brisa stands before the big map with a list of one name, her own. Otta puts a pen on the table and waits.",
+   "middle": "Plays after stage 6. Pip's list is so long that it hangs over the rail. Quenby has rolled up his sleeves. He has never done it before, and one of them falls down again.",
+   "ending": "The Overboard holds one thing after the other out to the people on the deck. They step forward, one by one. It keeps the piano. It sinks slowly and plays one chord, badly. Then the deck is quiet, and there is a small key on the wood."
+  },
+  "opening": [
+   [
+    "ISAURA",
+    "Five isles. Five helms. Three people for each."
+   ],
+   [
+    "BRISA",
+    "I can take Hawser alone."
+   ],
+   [
+    "OTTA",
+    "And the other fourteen places?"
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "OTTA",
+    "Go on, love. It is one short word."
+   ],
+   [
+    "BRISA",
+    "Help."
+   ],
+   [
+    "TEO",
+    "Wow. The Winch King hurt her less."
+   ],
+   [
+    "ANSELM",
+    "Fly fast. I can hear the storm from here now."
+   ],
+   [
+    "NIM",
+    "All aboard! We pick up everyone who ever owed us a favour!"
+   ]
+  ],
+  "middle": [
+   [
+    "PIP",
+    "Captain! I made a list of everyone who wants to pull! In ink!"
+   ],
+   [
+    "BRISA",
+    "This list is very long, Pip."
+   ],
+   [
+    "PIP",
+    "I ran out of ink."
+   ],
+   [
+    "QUENBY",
+    "I pulled the wrong way for forty years. May I try the other way?"
+   ],
+   [
+    "EDDA",
+    "There is a place beside me. Bring gloves. Do not bring a form."
+   ],
+   [
+    "QUENBY",
+    "I left the forms at home."
+   ],
+   [
+    "EDDA",
+    "All of them?"
+   ],
+   [
+    "QUENBY",
+    "Nearly."
+   ]
+  ],
+  "ending": [
+   [
+    "THE OVERBOARD",
+    "YOURS?"
+   ],
+   [
+    "EDDA",
+    "My wedding hat. I told him that the wind took it."
+   ],
+   [
+    "THE OVERBOARD",
+    "YOURS?"
+   ],
+   [
+    "QUENBY",
+    "My letter to the sixty ships. \"Come back.\" I threw it after them."
+   ],
+   [
+    "QUENBY",
+    "Yes. It is mine."
+   ],
+   [
+    "THE OVERBOARD",
+    "YOURS?"
+   ],
+   [
+    "TEO",
+    "Nobody lost a piano? Really? Then it is yours. Keep it."
+   ],
+   [
+    "THE OVERBOARD",
+    "...MINE."
+   ],
+   [
+    "ILO",
+    "It is gone. There is a key on the deck, with a tag on it."
+   ],
+   [
+    "BRISA",
+    "\"Do not lose.\""
+   ],
+   [
+    "TEO",
+    "Of course."
+   ]
+  ],
+  "party_talk": [
+   "BRISA: I asked nine people for help today. I need to sit down. I will not sit down.",
+   "OTTA: Look at that. Everyone I ever fed, in one place.",
+   "TEO: In my world we call this a group chat."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Under the Big Desk",
+    "kind": "hold",
+    "place": "Inkstair, the great hall. The reading desk is pushed aside. Under it stands a helm with a cloth over it. Landmark: a sign, PLEASE DO NOT STEER.",
+    "goal": "Protect the helm crew of Tallymark for 60 seconds while the wheel wakes up.",
+    "waves": [
+     {
+      "oddglove": 4
+     },
+     {
+      "oddglove": 5
+     }
+    ],
+    "twist": "Lost gloves climb out of three hundred years of lost property. Two that meet hold hands and clap. Use one skill on a pair, and both go home.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The crew is never hit"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks",
+    "helm": {
+     "isle": "Tallymark",
+     "where": "Inkstair, below the desk of the great book",
+     "needs": [
+      {
+       "stat": "wit",
+       "min": 4,
+       "job": "reads the old wheel"
+      },
+      {
+       "stat": "nerve",
+       "min": 3,
+       "job": "stays when the hall leans"
+      },
+      {
+       "stat": "heart",
+       "min": 3,
+       "job": "calms the clerks"
+      }
+     ],
+     "fits": "The isle turns, and no page falls off a shelf. The crew throws one stun at the biggest group.",
+     "one_seat_wrong": "The crew looks for the right form first. One extra wave of three Oddgloves comes.",
+     "two_or_more_wrong": "The isle turns the wrong way round, politely. Hold out 20 seconds longer. A clerk stamps the mistake."
+    }
+   },
+   {
+    "n": 2,
+    "name": "The Rudder Vault",
+    "kind": "escort",
+    "place": "A stair deep under Lowbell Harbour to a stone rudder as big as a street. Landmark: a gap in the helm with the exact shape of Brisa's blade.",
+    "goal": "Bring Brisa and the helm crew of Hawser down three landings to the wheel.",
+    "waves": [
+     {
+      "oddglove": 3,
+      "knocker": 1
+     },
+     {
+      "oddglove": 3,
+      "knocker": 2
+     }
+    ],
+    "twist": "At the wheel, Brisa puts Breakwater into the gap. It fits. She steers for 15 seconds and does not fight. Stand the team in front of her and turn to every star.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The crew walks without a stop"
+    ],
+    "reward": "Coins, 3 driftwood, the wall of builders' names",
+    "helm": {
+     "isle": "Hawser",
+     "where": "The Rudder Vault under Lowbell",
+     "needs": [
+      {
+       "stat": "strength",
+       "min": 4,
+       "job": "pulls the big wheel"
+      },
+      {
+       "stat": "nerve",
+       "min": 4,
+       "job": "stays at the edge"
+      },
+      {
+       "stat": "heart",
+       "min": 3,
+       "job": "counts loudly, so that all pull at once"
+      }
+     ],
+     "fits": "Hawser moves one hand to the left. The whole town cheers, and the crew heals the party a little.",
+     "one_seat_wrong": "Hawser goes backwards. All soup in Lowbell moves to one side. Everyone is slow for eight seconds.",
+     "two_or_more_wrong": "Hawser turns a full circle. Everyone is dizzy, and two more Knockers fall down the stairs with you."
+    }
+   },
+   {
+    "n": 3,
+    "name": "Lord Goodmorning",
+    "kind": "mini",
+    "place": "The market steps of Lowbell. The washing lines are empty, although it is washing day. Landmark: one wooden peg on the top step.",
+    "goal": "Greet Lord Goodmorning properly.",
+    "waves": [
+     {
+      "oddglove": 4
+     }
+    ],
+    "twist": "Pip Tansey stands on the top step. Turn the front to the Lord in time, and Pip salutes with you. Then the Lord must bow.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Return every greeting"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "lord_goodmorning"
+   },
+   {
+    "n": 4,
+    "name": "Sixty Small Wheels",
+    "kind": "puzzle",
+    "place": "The half of Tarpaulin that still flies. Each ship brought its own wheel. Landmark: sixty wheels in one row along the rail.",
+    "goal": "Tap the deck plates with the beat of the crew's song until all sixty wheels turn together.",
+    "waves": [
+     {
+      "knocker": 2,
+      "mizzle": 3
+     },
+     {
+      "knocker": 2,
+      "oddglove": 3,
+      "shoo": 2
+     }
+    ],
+    "twist": "A light runs along the plates with the song. Tap the plate that lights up, and the team stamps on it. Four taps on the beat turn fifteen wheels.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never miss the beat twice in a row"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks",
+    "helm": {
+     "isle": "The Drowned Fleet",
+     "where": "The long rail of Tarpaulin",
+     "needs": [
+      {
+       "stat": "heart",
+       "min": 4,
+       "job": "starts the song"
+      },
+      {
+       "stat": "strength",
+       "min": 3,
+       "job": "turns the first wheel"
+      },
+      {
+       "stat": "wit",
+       "min": 3,
+       "job": "hears who is too late"
+      }
+     ],
+     "fits": "Sixty wheels, one sound. Every good step also hits all enemies with a soft wave.",
+     "one_seat_wrong": "They begin with the second verse. The beat is faster.",
+     "two_or_more_wrong": "Three songs at the same time. The beat changes with each wave, and the town goes round and round. The children want it again."
+    }
+   },
+   {
+    "n": 5,
+    "name": "Warm the Helm",
+    "kind": "break",
+    "place": "The yard of Quench. The helm sits in a lump of old ice. Landmark: a line of people with kettles.",
+    "goal": "Break the ice from five spokes before the kettles are empty.",
+    "waves": [
+     {
+      "knocker": 2,
+      "driftjack": 3
+     },
+     {
+      "hardaport": 1,
+      "oddglove": 4
+     }
+    ],
+    "twist": "Tap a spoke, and the team breaks its ice. Kettle water makes a warm path across the snow. On it the team is quick. It freezes again after ten seconds.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Break all five spokes in the first wave"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats",
+    "helm": {
+     "isle": "The Chainworks",
+     "where": "The yard of Quench",
+     "needs": [
+      {
+       "stat": "strength",
+       "min": 4,
+       "job": "pulls first"
+      },
+      {
+       "stat": "strength",
+       "min": 3,
+       "job": "pulls second"
+      },
+      {
+       "stat": "nerve",
+       "min": 4,
+       "job": "holds while the ice cracks"
+      }
+     ],
+     "fits": "The helm breaks free with one sound. Two spokes are done at the start.",
+     "one_seat_wrong": "They pull too early. Two broken spokes freeze again.",
+     "two_or_more_wrong": "They pull too hard, and the isle jumps. All snow falls off all roofs. It buries half of the enemies, and half of the party."
+    }
+   },
+   {
+    "n": 6,
+    "name": "Door-to-Door",
+    "kind": "mini",
+    "place": "The snow field behind Quench. A street of front doors stands there, with no houses. Landmark: one doormat, HOME.",
+    "goal": "Knock at the right door.",
+    "waves": [
+     {
+      "knocker": 3
+     }
+    ],
+    "twist": "All doors look the same. Only one has warm light under it. Walk up to it and tap it twice. Your finger is the knock.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Knock at the warm door three times"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "door_to_door"
+   },
+   {
+    "n": 7,
+    "name": "Fetch the Bakery",
+    "kind": "gather",
+    "place": "Slackwater in a strong wind. The town has blown apart. Landmark: the bakery, far out, with its oven still on.",
+    "goal": "Pull six house isles back with long poles and bring them to the Old Helm.",
+    "waves": [
+     {
+      "tussle": 4,
+      "shoo": 2
+     },
+     {
+      "oddglove": 4,
+      "mizzle": 2
+     }
+    ],
+    "twist": "While the team stands at a pole, a house comes closer. A hit that nobody blocks lets it slide back a little. So stay, and turn the front.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The bakery is home before the bread burns"
+    ],
+    "reward": "Coins, 3 driftwood, warm bread for the whole party",
+    "helm": {
+     "isle": "The Slack Isles",
+     "where": "The Old Helm, in the middle of the flock",
+     "needs": [
+      {
+       "stat": "heart",
+       "min": 4,
+       "job": "keeps 211 isles friendly"
+      },
+      {
+       "stat": "wit",
+       "min": 3,
+       "job": "calls the course"
+      },
+      {
+       "stat": "nerve",
+       "min": 3,
+       "job": "stays calm when nothing stands still"
+      }
+     ],
+     "fits": "The flock moves like one isle. Each house comes home a little faster.",
+     "one_seat_wrong": "The streets arrive in a new order. One house slides back once.",
+     "two_or_more_wrong": "The bakery lands on the roof of the school. Two houses must be fetched again. The school votes to keep it that way."
+    }
+   },
+   {
+    "n": 8,
+    "name": "Things Fall Up",
+    "kind": "duel",
+    "place": "The deck of the Lantern Kite, between all five isles. The storm is close below. Landmark: five signal lamps, one for each isle.",
+    "goal": "Beat the heavy ones on the deck while five crews turn five isles by one hand.",
+    "waves": [
+     {
+      "hardaport": 2,
+      "knocker": 2
+     },
+     {
+      "hardaport": 2,
+      "knocker": 1,
+      "mizzle": 2
+     }
+    ],
+    "twist": "The storm throws lost things up onto the deck. They always fall where the team stands. Walk out of the red floor, and stay away from the lamps.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "All five lamps burn at the end"
+    ],
+    "reward": "Coins, 3 driftwood, 5 Floats"
+   },
+   {
+    "n": 9,
+    "name": "Three Hundred Years of Oops",
+    "kind": "boss",
+    "place": "The Lantern Kite and three ferry boats, tied side by side as one wide deck. Landmark: a piano, coming up through the clouds.",
+    "goal": "Take back what is yours.",
+    "waves": [
+     {
+      "oddglove": 4,
+      "knocker": 2
+     }
+    ],
+    "twist": "Catch a thing with the front. Somebody at the rail will know it and wave. Turn the front to that person to give it back.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Give six things back to their owners"
+    ],
+    "reward": "Coins, 3 lodestones, 3 driftwood, 5 Wicks, a small key with a tag",
+    "enemy": "overboard"
+   }
+  ]
+ },
+ {
+  "id": "c24",
+  "number": 24,
+  "name": "The Storm Stair",
+  "area": "The Storm Stair",
+  "map_ids": [
+   "m25"
+  ],
+  "purpose": "The party climbs down a chain into the storm. The storm is a prisoner, and it is polite. Anselm asks it a question for the first time, and Brisa sits down for the first time.",
+  "scene_notes": {
+   "opening": "The last link before the clouds. Below, the storm turns slowly, like somebody in a bed that is too short.",
+   "middle": "Plays after stage 6. A dry round pocket in the storm, with a wooden bench. Brisa sits. She is asleep before her hands are in her lap. Isaura puts her own coat over her.",
+   "ending": "The storm lies loose between its chains, and it makes a path. They go down through grey, then white, then nothing. Then blue. Nobody speaks until Ilo does."
+  },
+  "opening": [
+   [
+    "NIM",
+    "The ship cannot go down there. I looked with my eyes open, and then closed."
+   ],
+   [
+    "ISAURA",
+    "The chain goes down. So we walk on the chain."
+   ],
+   [
+    "ANSELM",
+    "I have listened to it for twenty years. I never asked it anything."
+   ],
+   [
+    "BRISA",
+    "Then ask."
+   ],
+   [
+    "THE CHURN",
+    "HRRRRMMM."
+   ],
+   [
+    "ANSELM",
+    "It says good evening."
+   ],
+   [
+    "TEO",
+    "That was good evening?"
+   ],
+   [
+    "ANSELM",
+    "It has a strong accent."
+   ],
+   [
+    "OTTA",
+    "Then say good evening back. We are guests."
+   ]
+  ],
+  "middle": [
+   [
+    "OTTA",
+    "Look at that. A bench, in the middle of a storm."
+   ],
+   [
+    "BRISA",
+    "We have no time for a bench."
+   ],
+   [
+    "OTTA",
+    "You have said that for ten years. Sit."
+   ],
+   [
+    "BRISA",
+    "One minute."
+   ],
+   [
+    "TEO",
+    "Is she asleep?"
+   ],
+   [
+    "ISAURA",
+    "She snores. She always did."
+   ],
+   [
+    "ILO",
+    "The minute is over."
+   ],
+   [
+    "OTTA",
+    "I am counting it. I count slowly."
+   ]
+  ],
+  "ending": [
+   [
+    "THE CHURN",
+    "HOW LONG?"
+   ],
+   [
+    "ANSELM",
+    "It asks how long it must wait."
+   ],
+   [
+    "BRISA",
+    "One more day. Then the lock opens, and you can go."
+   ],
+   [
+    "ANSELM",
+    "It only wanted to blow past. The chains caught its coat."
+   ],
+   [
+    "ISAURA",
+    "They moored to wait until it was gone. It waited until they were gone."
+   ],
+   [
+    "THE CHURN",
+    "MIND THE LAST STEP."
+   ],
+   [
+    "ILO",
+    "There is light below us. Blue. It moves. Is that the floor?"
+   ],
+   [
+    "TEO",
+    "No. That is the sea."
+   ],
+   [
+    "ANSELM",
+    "Ah. So that is what the word was for."
+   ]
+  ],
+  "party_talk": [
+   "ANSELM: Please speak kindly here. It hears everything, and it remembers.",
+   "TEO: I have no signal down here. Oh. One bar. It moved to see me.",
+   "ILO: I counted the links. Then I stopped, because it did not help."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "First Link",
+    "kind": "clear",
+    "place": "The top of the Storm Stair. Each link of the chain is as long as a street. Landmark: Hawser's keel above, already small.",
+    "goal": "Clear the first three links.",
+    "waves": [
+     {
+      "forkling": 3,
+      "mizzle": 2
+     },
+     {
+      "forkling": 4,
+      "mizzle": 2
+     }
+    ],
+    "twist": "The chain swings slowly. At the end of each swing, everyone slides one step to the side.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody stands between two Forklings when they light up"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 2,
+    "name": "Rain That Goes Up",
+    "kind": "run",
+    "place": "A long steep piece of chain in heavy rain. The drops rise. Landmark: a lost weathercock that spins in the middle.",
+    "goal": "Run down six links before the lightning has run down behind you.",
+    "waves": [
+     {
+      "forkling": 3,
+      "shoo": 3
+     },
+     {
+      "mizzle": 4,
+      "forkling": 3
+     }
+    ],
+    "twist": "Lightning jumps from link to link. A link that hums is next. A silent link is safe.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The lightning never catches you"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 3,
+    "name": "It Has Never Landed",
+    "kind": "mini",
+    "place": "A flat broken link, like a table in the clouds. Landmark: hundreds of thin black lines on the iron, all of them beside the edge.",
+    "goal": "Give Little Nearly something to land on.",
+    "waves": [
+     {
+      "forkling": 3
+     }
+    ],
+    "twist": "The iron is wet. Every near miss leaves a dry spot. Stand the team on a dry spot, and the next bolt comes to you, with a star.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Turn in time on a dry spot three times"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "little_nearly"
+   },
+   {
+    "n": 4,
+    "name": "Do Not Wake the Weather",
+    "kind": "sneak",
+    "place": "A shelf of thick white cloud. Small storms sleep here in rows. Landmark: a crack of light at the far end.",
+    "goal": "Reach the light without waking the sleeping storms.",
+    "waves": [
+     {
+      "shoo": 3,
+      "driftjack": 3
+     },
+     {
+      "forkling": 3,
+      "driftjack": 3
+     }
+    ],
+    "twist": "You see only three steps far. When lightning flashes, you see everything for one second. Short walks are quiet. Long walks wake the sleepers.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Wake no sleeping storm"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 5,
+    "name": "Anselm Asks",
+    "kind": "hold",
+    "place": "A round link that hangs quite still, in the middle of the noise. Landmark: Anselm on his knees, his ear on the iron.",
+    "goal": "Protect Anselm for 60 seconds while he asks the storm one question.",
+    "waves": [
+     {
+      "mizzle": 3,
+      "northling": 3
+     },
+     {
+      "forkling": 3,
+      "hardaport": 1,
+      "mizzle": 2
+     },
+     {
+      "driftjack": 3,
+      "shoo": 3
+     }
+    ],
+    "twist": "The storm tries to answer. Each answer is thunder: a star in the cloud, then one ring that runs over the link. Turn the front to it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Turn in time to every answer"
+    ],
+    "reward": "Coins, 3 driftwood, one line of the fourth verse"
+   },
+   {
+    "n": 6,
+    "name": "The Lull",
+    "kind": "mini",
+    "place": "A dry, warm, quiet pocket. The storm turns all around it, without a sound. Landmark: one wooden bench.",
+    "goal": "Do not fall asleep.",
+    "waves": [],
+    "twist": "No wave comes first. Nothing happens for ten seconds. That is part of it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody falls asleep"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "lull"
+   },
+   {
+    "n": 7,
+    "name": "Weak Link",
+    "kind": "break",
+    "place": "A link that is worn as thin as an arm. Landmark: five knots of blue lightning that pull it apart.",
+    "goal": "Break five storm knots before the link snaps.",
+    "waves": [
+     {
+      "forkling": 4,
+      "knocker": 2
+     },
+     {
+      "hardaport": 2,
+      "forkling": 3
+     }
+    ],
+    "twist": "Tap a knot, and the team breaks it. Then the chain jumps, and all enemies lie on their backs for two seconds.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Break two knots with one skill"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 8,
+    "name": "Three Weathercocks",
+    "kind": "puzzle",
+    "place": "A wide ring of cloud below the thin link. The wind goes round and round. Landmark: three lost weathercocks, stuck in the iron.",
+    "goal": "Turn three weathercocks to the same side, and the wind opens a door.",
+    "waves": [
+     {
+      "shoo": 4,
+      "forkling": 3
+     },
+     {
+      "driftjack": 4,
+      "mizzle": 3
+     }
+    ],
+    "twist": "Tap a weathercock to turn it. The wind blows where most of them point. Use it to push enemies off the path, before it pushes you.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Finish with the wind behind the team"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 9,
+    "name": "Good Evening",
+    "kind": "boss",
+    "place": "The heart of the storm. Five chains cross here, and the Churn hangs between them. Landmark: a tired face that you see only when lightning flashes.",
+    "goal": "Loosen the storm from its five chains.",
+    "waves": [
+     {
+      "forkling": 4,
+      "mizzle": 2
+     }
+    ],
+    "twist": "The bar at the top is not health. It shows how tight the storm is stretched. Lightning can loosen a knot, if it goes through the hull.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Send five bolts into the knots"
+    ],
+    "reward": "Coins, 3 lodestones, 3 driftwood, 5 Wicks, a small dry wind in a bottle",
+    "enemy": "churn"
+   }
+  ]
+ },
+ {
+  "id": "c25",
+  "number": 25,
+  "name": "Landfall",
+  "area": "Anchor Deep",
+  "map_ids": [
+   "m26"
+  ],
+  "purpose": "The lock, the last fight and the end. The first winch learns that its hand can open. Teo gives back what he borrowed. Brisa lets go of the glove and takes the hand.",
+  "scene_notes": {
+   "opening": "An iron reef on a calm sea. The storm stands around it like a white wall, so nobody can see how far the water goes. No wind at all. Brisa pulls at the hem of her coat. It hangs straight down.",
+   "middle": "Plays after stage 6. The wall behind the pool. The letters are neat at the top, and tired at the bottom.",
+   "long_hold_end": "This moment teaches the last touch. The bar is empty and all attacks stop. But the last iron finger still holds, and the other four begin to close again to help it. The gold marks shine once more. The player holds a finger on the ground and drags the hull onto them. Each hero takes one iron finger, and Isaura takes the fifth. While the player's finger stays down, the hull stays open, without a time limit, and nobody pulls. They only hold its hand. The lamp gets warmer. The chains get quieter, one after the other. After four seconds the last finger opens by itself. Now the finger lifts, and five people step back. The chains run out and go nowhere. Nothing falls. It looks at its own open palm. \"Held.\" If the player lifts the finger too early, the iron hand closes slowly, the marks shine again, and nobody is hurt. If the player never lifts the finger, the open hand waits, and Otta says softly: \"It can do that alone now, love.\"",
+   "ending": "First comes long_hold_end. The iron hand has pulled so hard that the five isles now hang low above the reef. The party climbs onto Hawser. There are no enemies for one minute. The player taps the ground and walks to the helm, where Isaura waits. Brisa puts Breakwater into the helm and gives Isaura the wheel. Teo lifts his phone. Blue light goes up to all five isles, and the number on his screen runs from 4,112 down to 1. Then his last bar goes out. (This is story only. Heroes keep their party level after the end.) On five isles cooks, clerks and guards pull together. A loose chain takes Isaura over the edge. Anselm jumps to the wheel and keeps it where she left it. Now comes the last touch of the game: last_touch, last_touch_hold, last_touch_release. After it the player only watches. Hawser comes down on the sea, and four isles follow. The storm gets thin and blows past, like it always wanted. For the first time, people see the line where the sky ends.",
+   "last_touch": "The picture stops in the middle of the fall. Isaura is just below the edge of Hawser. Brisa lies on the edge with one arm down, her hand open above Isaura's steel glove. It is always Brisa, whoever leads the party. Behind her Otta, Teo and Ilo hold her coat and each other, one behind the other, like a rope. The music stops. One round warm light lies on the ground beside Brisa, as big as a fingertip. No text and no arrow. The light breathes, and it waits. When the player puts a finger down, anywhere on the ground, Brisa's hand closes around the glove.",
+   "last_touch_hold": "While the finger stays down, the team holds the line with all its strength. The boots slide. The gold line of the hull shakes. It is as strong as it can be, and it does not get better. The player hears leather that creaks, four people who breathe, and one slow low beat. If vibration is on, the phone trembles softly under the finger. Brisa says: \"I have you.\" Isaura says: \"You have my glove, Bri.\" Now the player can see it. The glove slips. Beside it is Isaura's other hand, bare, open and very near. But Brisa's hand is full.",
+   "last_touch_release": "The finger lifts. Brisa opens her hand. The shaking stops, and every sound stops. The glove falls, turns once and gets small. For half a second there is nothing. Then Brisa has the bare hand. It makes one soft sound, like a hand on a table. The music comes back with one note. All four fall backwards, and Isaura lands on top of them. Brisa does not look for the glove. This was the last input of the game. \"Landfall!\" comes by itself.",
+   "last_touch_waiting": "Some players will not lift the finger. That is all right. There is no clock on the screen, the glove slips but never comes off, and nobody falls. After 8 seconds of holding, Isaura says softly: \"Let go, Bri.\" After 20 seconds Otta says: \"Take your time, love. We have you.\" After 40 seconds Isaura says: \"Not the glove, Bri. My hand.\" After that nobody speaks. The beat gets slower and calmer, and the bare hand stays open. The game waits as long as the player does.",
+   "last_touch_rules": "Only to lift the finger counts. To drag does nothing. If the finger lifts in the first three seconds, Brisa only takes a better grip, and the light waits for the finger again. A phone call, a message or a closed app is not an answer: the picture stops again, and the light comes back. A second finger changes nothing. With the setting \"Tap instead of hold\", one tap closes the hand and the next tap opens it. Calls, second fingers and this setting work the same way in long_hold_end. The stage is saved as cleared when the Long Hold says \"Held\", so nobody can lose anything here.",
+   "last_picture": "Two sisters sit at the edge with wet feet, small, from behind. They still hold hands. The line of the horizon goes from one side of the phone to the other. The name of the game appears on it."
+  },
+  "opening": [
+   [
+    "OTTA",
+    "Listen."
+   ],
+   [
+    "TEO",
+    "I hear nothing."
+   ],
+   [
+    "OTTA",
+    "Yes."
+   ],
+   [
+    "BRISA",
+    "My coat hangs straight down. Is it broken?"
+   ],
+   [
+    "ISAURA",
+    "That is no wind, Bri. That is what it looks like."
+   ],
+   [
+    "ILO",
+    "I have checked the key nine times. It is still here."
+   ],
+   [
+    "BRISA",
+    "Check it again."
+   ],
+   [
+    "ISAURA",
+    "There is the lock. Five chains, and one iron hand."
+   ]
+  ],
+  "middle": [
+   [
+    "ILO",
+    "Somebody wrote on this wall. It was the first captain."
+   ],
+   [
+    "ILO",
+    "\"I dropped the key on the first day of spring.\""
+   ],
+   [
+    "ILO",
+    "\"I told them that the winter was long. Then I went down to look for it.\""
+   ],
+   [
+    "TEO",
+    "Three hundred years. Because nobody could say \"sorry, I lost the key\"."
+   ],
+   [
+    "ISAURA",
+    "I know how that works. I let you think that I was dead."
+   ],
+   [
+    "BRISA",
+    "I signed a page and never asked what it said."
+   ],
+   [
+    "OTTA",
+    "Good. Now everyone has said it. Did it hurt?"
+   ],
+   [
+    "BRISA",
+    "Yes."
+   ],
+   [
+    "ILO",
+    "One more line. \"I told the winch to hold. I never told it about spring.\""
+   ]
+  ],
+  "ending": [
+   [
+    "THE LONG HOLD",
+    "Held."
+   ],
+   [
+    "ISAURA",
+    "The chains are open. The helms need one minute to bite."
+   ],
+   [
+    "TEO",
+    "Then everyone gets their levels back. Sorry it took so long."
+   ],
+   [
+    "PIP",
+    "Captain! The cook is pulling! Everyone is pulling!"
+   ],
+   [
+    "BRISA",
+    "Isaura! Turn her now!"
+   ],
+   [
+    "BRISA",
+    "I have you."
+   ],
+   [
+    "ISAURA",
+    "You have my glove, Bri."
+   ],
+   [
+    "BRISA",
+    "Landfall!"
+   ],
+   [
+    "PIP",
+    "Captain? What is that line, far out there?"
+   ],
+   [
+    "TEO",
+    "That is the horizon."
+   ],
+   [
+    "ISAURA",
+    "Bri. You can let go now."
+   ],
+   [
+    "BRISA",
+    "In a minute."
+   ]
+  ],
+  "epilogue_title": "Fair Wind, one month later",
+  "epilogue": [
+   [
+    "QUENBY",
+    "Every name that we struck out. I will read all of them. It takes three days."
+   ],
+   [
+    "ISAURA",
+    "They gave me a sentence. I must build."
+   ],
+   [
+    "BRISA",
+    "For how long?"
+   ],
+   [
+    "ISAURA",
+    "Until it is finished. Tarpaulin gets the best beach."
+   ],
+   [
+    "JOLYON",
+    "Shoes off, everyone! Swimming lesson! After thirty years! With water!"
+   ],
+   [
+    "TEO",
+    "One message came before the last bar went out. It is from my sister."
+   ],
+   [
+    "TEO",
+    "\"Got it. Proud of you. Eat something.\""
+   ],
+   [
+    "OTTA",
+    "I like her."
+   ],
+   [
+    "BRISA",
+    "Pip. You have the watch. One evening."
+   ],
+   [
+    "PIP",
+    "Hold fast, Captain!"
+   ],
+   [
+    "BRISA",
+    "Fair wind, Pip."
+   ]
+  ],
+  "party_talk": [
+   "TEO: Nobody told me that there would be fish.",
+   "ANSELM: Twenty years of thunder. Now I can hear my own feet.",
+   "BRISA: It is too quiet. Somebody say something. Not you, Teo."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Low Water",
+    "kind": "clear",
+    "place": "The edge of the iron reef. Bright pools, orange rust, white shells. Landmark: the first wave that any of them has ever seen. It is very small.",
+    "goal": "Beat the visitors of the tide pools.",
+    "waves": [
+     {
+      "washtide": 1,
+      "driftjack": 3
+     },
+     {
+      "washtide": 2,
+      "driftjack": 3
+     }
+    ],
+    "twist": "The tide comes and goes every 20 seconds. High water makes everyone slow. Low water opens a dry path.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Rest in a Washtide's splash once"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 2,
+    "name": "Every Step Is Loud",
+    "kind": "sneak",
+    "place": "A field of iron plates and wet green weed. No wind, no noise. Landmark: a very large back that rises and falls behind the reef.",
+    "goal": "Cross the reef without waking what sleeps behind it.",
+    "waves": [
+     {
+      "sinker": 2,
+      "washtide": 1
+     },
+     {
+      "sinker": 3,
+      "washtide": 1
+     }
+    ],
+    "twist": "Iron rings when you walk on it. Weed is quiet. A Sinker's shadow shows where it will drop.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Walk on weed only"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 3,
+    "name": "Grandfather Itch",
+    "kind": "mini",
+    "place": "A bay beside the last chain. The chain is rubbed smooth and bright at one height. Landmark: the back itself, as wide as a harbour.",
+    "goal": "Scratch the right place.",
+    "waves": [
+     {
+      "washtide": 2,
+      "oddglove": 3
+     }
+    ],
+    "twist": "He does not know that you are there. Each time he scratches, the whole reef moves two steps. Look for the starfish.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Find the itch in under 90 seconds"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "grandfather_itch"
+   },
+   {
+    "n": 4,
+    "name": "Five Wet Rooms",
+    "kind": "puzzle",
+    "place": "Halls below the reef with doors, wheels and stairs, half full of sea. Landmark: a row of old raincoats on hooks, three hundred years dry.",
+    "goal": "Move the water from room to room until the way down is open.",
+    "waves": [
+     {
+      "sinker": 2,
+      "forkling": 3
+     },
+     {
+      "washtide": 1,
+      "northling": 4
+     }
+    ],
+    "twist": "Tap a wheel: it empties this room and fills the next one. High water lifts a boat. Low water opens a door.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Use the wheel five times or fewer"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 5,
+    "name": "His Stop",
+    "kind": "escort",
+    "place": "A long quay inside the reef, with steps into the sea. Landmark: a sign, ARRIVALS. Nobody ever stood under it.",
+    "goal": "Walk with the First Passenger to the water. He has a ticket.",
+    "waves": [
+     {
+      "oddglove": 4,
+      "sinker": 1
+     },
+     {
+      "knocker": 2,
+      "washtide": 1,
+      "oddglove": 3
+     }
+    ],
+    "twist": "He stops to look at every fish. Clear the way ahead while he looks. He will not be hurried now.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "He sees all six fish"
+    ],
+    "reward": "Coins, 3 driftwood, one very old ticket, stamped"
+   },
+   {
+    "n": 6,
+    "name": "Still Looking",
+    "kind": "mini",
+    "place": "A round dark pool at the end of the lowest hall. The floor is scratched by three hundred years of searching. Landmark: words on the wall.",
+    "goal": "Show the pool what it is looking for.",
+    "waves": [],
+    "twist": "The lamp hangs at the bow and lights only what the front looks at. The woman from the pool always goes to the dark stones.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Show the key at the first chance"
+    ],
+    "reward": "Coins, 1 lodestone, 3 driftwood",
+    "enemy": "still_looking"
+   },
+   {
+    "n": 7,
+    "name": "Five Brakes",
+    "kind": "break",
+    "place": "A low round hall under the reef. Five iron brakes stand in a ring around a deep pool, and Sinkers rise from it. Landmark: one brake with a small painted flower on it.",
+    "goal": "Let the heavy enemies break the five brakes, so that the drums above can turn.",
+    "waves": [
+     {
+      "sinker": 2,
+      "hardaport": 2
+     },
+     {
+      "forkling": 4,
+      "sinker": 2
+     },
+     {
+      "driftjack": 4,
+      "knocker": 2,
+      "washtide": 1
+     }
+    ],
+    "twist": "No hero can break a brake, but heavy enemies can. Stand beside one, wait for the red floor, and walk out. New Sinkers come until all five are broken.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "One red floor breaks two brakes"
+    ],
+    "reward": "Coins, 3 driftwood, 3 Floats"
+   },
+   {
+    "n": 8,
+    "name": "The Key Turns",
+    "kind": "hold",
+    "place": "The door of the lock, small and plain, with a normal keyhole. Landmark: a doormat.",
+    "goal": "Protect Isaura for 70 seconds while she turns a key that has not turned for three hundred years.",
+    "waves": [
+     {
+      "driftjack": 4,
+      "washtide": 1,
+      "northling": 2
+     },
+     {
+      "hardaport": 2,
+      "washtide": 1,
+      "forkling": 3
+     },
+     {
+      "sinker": 3,
+      "washtide": 1,
+      "knocker": 2
+     }
+    ],
+    "twist": "The key turns in four clicks. Each click calls enemies to another side of the door. Turn the front to it. The lock opens, but the iron hand above stays closed.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Isaura is never hit"
+    ],
+    "reward": "Coins, 3 driftwood, 2 Wicks"
+   },
+   {
+    "n": 9,
+    "name": "Hold",
+    "kind": "boss",
+    "place": "The top of the reef, under five chains. The hand of the first winch is closed around the open lock. Landmark: high above, the keels of five isles come through the clouds.",
+    "goal": "Open the hand of the Long Hold.",
+    "waves": [
+     {
+      "sinker": 2,
+      "washtide": 2
+     }
+    ],
+    "twist": "The hull fits the iron hand like a key. After the fight come one minute without enemies, and one last touch.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No iron finger closes again"
+    ],
+    "reward": "Coins, 3 lodestones, 10 driftwood, 10 Wicks, a horizon",
+    "enemy": "long_hold"
+   }
+  ]
+ }
+]

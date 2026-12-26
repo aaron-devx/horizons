@@ -1,0 +1,617 @@
+[
+ {
+  "id": "npc_pip",
+  "name": "Pip Tansey",
+  "age": 14,
+  "work": "Guard cadet",
+  "lives": "The guard house, in the bed beside the door",
+  "look": "Small and thin, big blue guard coat with rolled sleeves, a cap that sits too low, ink on two fingers. A log book hangs on a string around his neck.",
+  "personality": "Eager and exact. He asks one question more than you have time for.",
+  "story": "Pip came to the guard house at nine, after his mother went to work on a freight ship. Brisa gave him a broom, and he guarded the broom. He writes down everything, because he once saw a loose rail, said nothing, and a man fell. The man was fine, and Pip was not. He wants somebody to read what he writes. In these five chapters he learns that a report is only the first half, and that the second half is to go and knock at the door.",
+  "wants": "A real post, and one person who reads page two.",
+  "secret": "He practises his salute in front of the soup pot, because it is the only mirror in the harbour.",
+  "voice": "Fast, with exact numbers. \"Bell rung at five, Captain. Well, five and a bit. I wrote down the bit.\"",
+  "day": {
+   "dawn": "Rings the bell at the tower and writes down the wind",
+   "day": "Counts the links of the chain, then stands at the gate from noon",
+   "dusk": "Writes the report on the guard house step. It is four pages long",
+   "night": "Night watch beside the lamp, with a blanket"
+  },
+  "gives": "Rumours of the day in the right order, a small map with danger marks, and from chapter 5 the watch over Lowbell.",
+  "quest": {
+   "name": "The Clean Chip",
+   "text": "Pip found a chip of iron at his gate after the night of the cut: three sides are worn, and one is smooth and shiny. He fears that nobody reads the report of a cadet. You can draw the chip into his log, or borrow it and show it to Edda. If you draw it, Pip hangs that page on the gate for everybody to see. If you borrow it, Edda reads all four pages, and you must bring the chip back before dusk."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you his list of eleven places where the railing is loose. Each one hides something small"
+   ],
+   [
+    "5",
+    "Stands in the helm crew without being asked. He has already written the watch plan"
+   ]
+  ],
+  "first_seen": "c01"
+ },
+ {
+  "id": "npc_edda",
+  "name": "Edda Rusk",
+  "age": 58,
+  "work": "Harbourmaster",
+  "lives": "The harbour office. Her bed is behind the map wall",
+  "look": "Straight back, grey hair in a tight knot, dark green coat with brass buttons. Reading glasses on a cord, and a ledger under one arm. One lamp lighter in the belt.",
+  "personality": "Dry and neat. She is brave in private and calm in public, and she knows which one costs more.",
+  "story": "Edda became harbourmaster at thirty, in the week in which the last one packed his bags and left her the keys. She decided that a town needs one person who does not run. She has not run since then. She lights the lamps from the far end, so that she finishes at her own door. The night of the cut showed her that calm words do not hold a chain. Now she says the true thing first, and then tells people what to carry.",
+  "wants": "That nobody falls while it is her turn.",
+  "secret": "One inspection of the chain has a date and no signature. She was tired. She also once cut her name into a stone, at the age of six.",
+  "voice": "Short, with a dry end. \"No. Lower your voice. Yes, if the south chain goes.\"",
+  "day": {
+   "dawn": "Puts out the lamps and checks the bell rope",
+   "day": "Writes the log, sees visitors, inspects the chain at one o'clock",
+   "dusk": "Walks along the chain, then lights the lamps from the far end",
+   "night": "Eats at the Full Ladle and listens. Her window stays lit until late"
+  },
+  "gives": "Main tasks of the harbour, the town ledger with all open quests, and a harbour pass that makes shops in other towns friendlier.",
+  "quest": {
+   "name": "The Blank Line",
+   "text": "One chain inspection from this spring has a date and no name, and Edda shows you the page before you ask. You can tell her to sign it now with today's date, or to leave the line empty so that people see it. If she signs, the town trusts the book again. If she leaves it, two other people come and admit what they did not check, and Pip gets three new places for his list."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Lends you the key of the old customs chest. She says that it is empty. It is nearly empty"
+   ],
+   [
+    "5",
+    "Steers for the helm crew. She brings the lamp lighter and her own chair"
+   ]
+  ],
+  "first_seen": "c01"
+ },
+ {
+  "id": "npc_nim",
+  "name": "Nim Addery",
+  "age": 49,
+  "work": "Pilot of the Lantern Kite",
+  "lives": "On the ship, which has not moved for eight months",
+  "look": "Tall and round, long yellow scarf, flying cap with ear flaps, a big waxed moustache. Clean boots. Too clean for a pilot.",
+  "personality": "Boasts, waits, and is kind to everybody. He polishes things when he is afraid.",
+  "story": "Nim followed the glow of the north chain for twenty years and never needed a map. In the great gale he turned back and lost his stern lamp, and he told the town a better story. Since then each flight became a little shorter. When the chain was cut, his road went dark in one second. He looks up now and does not know where anything is. The new star above Gullwood is his own old lamp, and it is the first thing in the sky that he learned by himself.",
+  "wants": "Not to fly. And that somebody asks him again tomorrow.",
+  "secret": "He has a packed bag under his bunk. He packs it again each night.",
+  "voice": "Big words, then a small excuse. \"Finest ship in the isles! She would fly today, but I do not like that cloud.\"",
+  "day": {
+   "dawn": "Asleep. He says that he is listening to the wind",
+   "day": "Polishes the brass, then checks the same mooring rope twice",
+   "dusk": "Stands at the end of the pier and looks for the glow",
+   "night": "Tells stories at the Full Ladle. The storm knows his name in all of them"
+  },
+  "gives": "The ship: travel between the isles, the lantern that calls heroes, the net for the Floats, and one excuse each day.",
+  "quest": {
+   "name": "Nim Will Fly Tomorrow",
+   "text": "You bring three clear stones, Jory grinds a new lens for Nim, and now the rope is damp. Teo asks him what is really broken, and he tells you about his dark road. You can say that you will learn the sky together, or that you will tell Edda that he cannot fly. With the first answer his first flight is warm and full of wrong turns. With the second he flies out of pride, very slowly, and thanks you a week later."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 4,
+   "nerve": 1,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Shows you the true chart of the great gale, with the point where he turned back"
+   ],
+   [
+    "5",
+    "Flies the first helm team to the vault and does not look down once. He tells everybody that he did not look down"
+   ]
+  ],
+  "first_seen": "c01"
+ },
+ {
+  "id": "npc_jory",
+  "name": "Jory Slate",
+  "age": 61,
+  "work": "Smith",
+  "lives": "The loft above the forge, up a ladder that she made herself",
+  "look": "Broad shoulders, short white hair, leather apron with burn holes, a burn scar on one arm. She always carries one small hammer behind her ear like a pencil.",
+  "personality": "Few words, perfect work. She looks at a thing for a long time before she says that it is fine.",
+  "story": "Jory learned from her uncle, who made good nails and bad jokes. He died, and she found that his nails were in every house of the town and his name was nowhere. Since then she looks for one thing that is worth being left behind. She eats her noon meal alone on the wall by the last chain and taps it three times before she starts. For a year something has knocked back four times. She told nobody, because iron cannot count.",
+  "wants": "To make one thing that outlasts her.",
+  "secret": "Her uncle's bad jokes are written in a small book under the anvil. She reads one each winter and says that it is still bad.",
+  "voice": "One sentence, sometimes two. \"Good edge, that. Do not cut rope with it. Rope has done you no harm.\"",
+  "day": {
+   "dawn": "Lights the fire. Speaks to nobody until it is hot",
+   "day": "Forges and sells. Eats at noon on the wall by the chain",
+   "dusk": "Fetches water from the well and cools her hands",
+   "night": "Draws plans in the loft with a very short pencil"
+  },
+  "gives": "The forge: upgrades for weapons, armour and accessories, and scrap iron from old gear.",
+  "quest": {
+   "name": "Four Knocks",
+   "text": "Jory taps the last chain three times, and four knocks come back. She asks you to stand beside her and listen. You can knock again, and the answer becomes five, and she laughs for the first time this year. Or you can ask who else knows, and she decides to tell the town. Either way she fixes a copper listening cup to the wall for everybody."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Upgrades one item for free and scratches a tiny hammer into it, where only you can see it"
+   ],
+   [
+    "5",
+    "Pulls for the helm crew. She brings a spare bolt for every bolt of the helm"
+   ]
+  ],
+  "first_seen": "c01"
+ },
+ {
+  "id": "npc_tibb",
+  "name": "Mother Tibb",
+  "age": 78,
+  "work": "Net mender",
+  "lives": "The net loft over the fish hall",
+  "look": "Tiny and bent, two long white braids, a shawl made of old net, thick glasses. Her fingers are quick and a little crooked. A needle of bone behind each ear.",
+  "personality": "Sharp, funny, and remembers everything. She asks about your mother before you say hello.",
+  "story": "Tibb has caught half of the town in her nets, because she hangs the fall net under the cliff. In twenty years it saved eleven people, four goats and a wedding cake. Ten years ago it was one arm too short, on the night when Isaura Vantar fell. She threw the tongue of the supper bell into the field that evening and has not rung it again. She speaks about everything except this. When somebody at last says the name aloud, she sleeps a whole night and is angry that she missed the morning.",
+  "wants": "To hear Isaura's name said aloud, by somebody who is not whispering.",
+  "secret": "Every year she makes the net one arm longer. It is now ten arms too long.",
+  "voice": "Warm and rude. \"A net is mostly holes. People forget that, then blame the string.\"",
+  "day": {
+   "dawn": "Sorts twine on the quay and corrects the gulls",
+   "day": "Mends nets at the rack and hears all the news without looking up",
+   "dusk": "Rests her hands on the bench under the small quiet bell",
+   "night": "Fine work by the lamp. Talk quietly, or hold this end and do not talk"
+  },
+  "gives": "Nets and cloth goods, a shortcut down the field cliff, and the memory of every family in town.",
+  "quest": {
+   "name": "The Quiet Bell",
+   "text": "Tibb once threw the tongue of the small supper bell into Ropewalk Field, and now a hookgull keeps it in its nest. The letters I.V. are scratched on it. You can say the name aloud, or say that they are only old letters. If you say it, Tibb rings the bell every evening, and much later somebody far away hears about it. If you do not, she lets you ring it once and says that the bell knows better."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 3,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Knots your name into the fall net. Nobody asks what it means, and everybody walks closer to the edge after it"
+   ],
+   [
+    "5",
+    "Keeps the helm crew together. She knows what each of them was afraid of as a child"
+   ]
+  ],
+  "first_seen": "c01"
+ },
+ {
+  "id": "npc_bettany",
+  "name": "Bettany Sprat",
+  "age": 7,
+  "work": "Tester of floors, by her own decision",
+  "lives": "Kettle Steps 9, on the low side, later in the upper town",
+  "look": "Small, two uneven plaits, a yellow raincoat to the ankles, scraped knees. One big green glass marble in her fist and a pencil on a string.",
+  "personality": "Serious like a judge. She says \"Quiet, please\" to grown people, and they obey.",
+  "story": "Bettany got the marble from her grandfather, who said that it always tells the truth. She put it on the kitchen floor to see if he was right. That was the morning when the cracked chain began to stretch, and the marble rolled under the oven. Nobody believed a child with a marble, so she tested eleven floors and wrote a list. Edda read the list and took off her glasses. Since then nobody in Lowbell builds a shelf without asking Bettany.",
+  "wants": "A floor that is really flat. She has never seen one.",
+  "secret": "The marble has a small dent, so it always stops a little to the left. She knows, and she counts it in.",
+  "voice": "Short verdicts. \"Wrong. Wrong. This one is wrong and also sticky.\"",
+  "day": {
+   "dawn": "Tests the bakery floor and gets a warm roll for it",
+   "day": "Goes from house to house with her list",
+   "dusk": "Checks the quay stones while Tibb watches her from the bench",
+   "night": "Asleep, with the marble under her pillow, on the left side"
+  },
+  "gives": "The lean map: it shows which way things will roll in each street stage. And very honest opinions about your cabin.",
+  "quest": {
+   "name": "Eleven Floors",
+   "text": "Bettany's list proves that the low side sinks, and she wants to hang it on the town board. Her father wants to keep it quiet, so that nobody panics. You can help her hang it up, or take her to the families one by one. On the board it makes everybody pack on the same day, loud but quick. From door to door it takes longer, and later seven of these families offer help for the helm crew."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 3,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Lends you the marble for one stage. It rolls toward the hidden chest"
+   ],
+   [
+    "5",
+    "Sits at the front of the helm with the marble on a plate and calls out the lean. She is never wrong by more than a finger"
+   ]
+  ],
+  "first_seen": "c02"
+ },
+ {
+  "id": "npc_dorcas",
+  "name": "Dorcas Pennyfold",
+  "age": 91,
+  "work": "Kite maker, retired against her will",
+  "lives": "A chair by the window in the cellar lane, later the best chair in the Full Ladle",
+  "look": "Very old and very upright in a big wooden armchair with wheels. White hair like a cloud, paint on all ten fingers, a blanket with kite patterns, a cup of tea.",
+  "personality": "Gives orders from her chair like a captain. She is usually right and always pleased about it.",
+  "story": "Dorcas made kites for sixty-eight years and painted a face on each one, because a face makes people hold on. The forty kites on the post in Gullwood were hers. When she heard that somebody had cut them all, she said nothing for one day, which had never happened before. Her husband built the chair for her in their first winter, and she decided that it was a good place to be. She does not believe in moving house at ninety-one. She does believe in a better view.",
+  "wants": "One more kite in the sky, with a face that she likes.",
+  "secret": "She can walk very well. She does it at night, when nobody can ask her to carry something.",
+  "voice": "Compares everybody to her late husband. \"It is heavy, stubborn, and wants to help. My husband was the same.\"",
+  "day": {
+   "dawn": "Tea, and a look at the wind from the window",
+   "day": "Paints small faces on paper and says no to most of them",
+   "dusk": "Is pushed to the quay to judge how other people fly",
+   "night": "Walks around the harbour alone, quick and happy, and tells nobody"
+  },
+  "gives": "Kite patterns that turn into accessories, a rumour about each family, and a place by the window if you bring biscuits.",
+  "quest": {
+   "name": "One More Kite",
+   "text": "Dorcas has cloth for one last kite, but her hands are not steady today, so she asks you to paint the mouth. You can give it a smile or an open, surprised mouth. Then she hangs it on the empty post in Gullwood. With a smile, one cutstring in each later wood stage comes down by itself and wants to be held. With the surprised mouth, the gulls think that it is shouting, and they stay away from the path."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 5,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Tells you which girl built the red box kite, and that she copied the knots from Dorcas. You know the girl. She sells you soap"
+   ],
+   [
+    "5",
+    "Reads the wind for the helm crew. On the day of the turn she stands up from the chair, in front of everybody"
+   ]
+  ],
+  "first_seen": "c03"
+ },
+ {
+  "id": "npc_constance",
+  "name": "Constance Dray",
+  "age": 63,
+  "work": "Cellar keeper",
+  "lives": "The Dray house, three rooms above and four cellars below",
+  "look": "Strong and calm, silver hair in a loose braid, dark red apron, a ring of big keys. A thin gold ring hangs on the key ring between the keys.",
+  "personality": "Friendly and careful. She locks every door twice and forgets to lock the front one.",
+  "story": "Constance was twenty-three when Emmet Rowe sailed with the sixty ships. He said that he would be back before the cider was ready. Cider is ready after one winter. She waited, then she worked, and then the waiting became a room that she passed on the way to the other rooms. She never shut that room, and she never went in. After the wedding cask is opened, she takes down the paper flowers and finds that she likes the wall behind them.",
+  "wants": "To know. Good news or bad news, but news.",
+  "secret": "She still puts out a second glass on the first evening of each winter. She drinks both, so it is not wasted.",
+  "voice": "Soft and practical. \"Mind your head on the beam. Everybody does, after the first time.\"",
+  "day": {
+   "dawn": "Checks the four cellars for water with a bare foot",
+   "day": "Sells cider, oil and pickles from the cellar door",
+   "dusk": "Sits on her step and says good evening to every single person",
+   "night": "Locks all doors twice. The front door stays open"
+  },
+  "gives": "The cellar shop: cooking goods and lamp oil. And one of the best places on the quay to hear old stories.",
+  "quest": {
+   "name": "A Glass for Somebody Late",
+   "text": "One bottle of the wedding cider is left, and Constance asks you to choose, because she has waited long enough for once. You can take it on the ship, or put it on the shelf above her door. If it travels with you, somebody far away will know the taste one day, and she gets a letter. If it stays, she opens it on the evening of the last chapter and pours a glass for every person who came home."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you the paper flowers. She says that they were always the wrong colour"
+   ],
+   [
+    "5",
+    "Joins the helm crew and brings food for two days. For the first time she locks the front door and goes away"
+   ]
+  ],
+  "first_seen": "c03"
+ },
+ {
+  "id": "npc_barnaby",
+  "name": "Barnaby Tuck",
+  "age": 44,
+  "work": "Baker",
+  "lives": "Above the bakery on Kettle Steps, where the floor is always warm",
+  "look": "Round face, flour up to the elbows, light brown beard with crumbs, a white cap that leans to the left. All his shelves lean to the left too.",
+  "personality": "Cheerful in the morning and philosophical by noon. He takes all bread questions seriously.",
+  "story": "Barnaby inherited an oven that leaned to the left. For thirty years all his loaves were high on one side and low on the other. He tried bricks, wedges, prayers and a new oven, which leaned to the right. Then the isle leaned, and for one week his bread was perfectly straight. He cried a little. When the town became level again, so did his sadness, because the first crooked loaf came out of the oven and everybody clapped.",
+  "wants": "Bread that is right. He is no longer sure what that means.",
+  "secret": "He measured one loaf during the straight week and kept it. It is as hard as a brick, and he says good night to it.",
+  "voice": "Bread first, everything else later. \"The isle may fall. The dough does not wait for that.\"",
+  "day": {
+   "dawn": "Has been awake for four hours and is in the best mood of the harbour",
+   "day": "Sells bread. The slices are thick on the left",
+   "dusk": "Carries the last rolls to the guard house and the net loft",
+   "night": "Asleep at eight, like the sensible part of the world"
+  },
+  "gives": "The bakery: small food that helps for one stage, and flat bread for the ship.",
+  "quest": {
+   "name": "The Straight Week",
+   "text": "The isle is level again, so Barnaby's oven is crooked again, and he has a stone wedge that would make it straight for ever. He asks you if he should use it. With the wedge his bread is straight, sells well in other towns, and costs less. Without it the loaves stay crooked, and the high side holds twice as much soup. The town names that one after you."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 3,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Bakes a loaf in the shape of your hero. It is crooked, and it is clearly you"
+   ],
+   [
+    "5",
+    "Pulls for the helm crew. He says that a helm is only a large dough with an opinion"
+   ]
+  ],
+  "first_seen": "c03"
+ },
+ {
+  "id": "npc_cassia",
+  "name": "Cassia Thrupp",
+  "age": 26,
+  "work": "Freight pilot, and the rival of Nim",
+  "lives": "A hammock on her small ship, the Quick Excuse",
+  "look": "Wiry, short black curls, red leather jacket with a hundred patches, goggles pushed up, an apple in one pocket. She stands as if she is about to run.",
+  "personality": "Fast, loud and generous. She counts everything as a race, also breakfast.",
+  "story": "Cassia was ten when she saw Nim Addery land in a storm with one wing full of holes. She copied his chalk drawings from the pier wall and learned to fly from them. For three years now she has landed first every time, and it became boring, because he does not start any more. Since the north chain went dark, she flies by memory and tells everybody that it is easy. It is not easy. She writes the way on her arm.",
+  "wants": "To beat Nim Addery in a race that he really flies.",
+  "secret": "She carries one of his old chalk drawings inside her jacket. She once turned around in the air because she thought that she had lost it.",
+  "voice": "Quick and teasing. \"I left after you, I had lunch, and I am here before you.\"",
+  "day": {
+   "dawn": "Has already landed, twice",
+   "day": "Loads and unloads faster than anybody asked for",
+   "dusk": "Circles over the pier when Nim stands there. She says that the light is good",
+   "night": "At the Full Ladle, at the next table, listening to his stories with her back to him"
+  },
+  "gives": "A freight shop with goods from other isles, and quick trips back to stages that you have already cleared.",
+  "quest": {
+   "name": "Once Around the Tower",
+   "text": "Cassia wants one race with Nim around the bell tower, and Nim has nine reasons why today is a bad day. You can tell her the true reason, or you can tell Nim that she learned to fly from his drawings. If she knows, she flies slowly beside him and never says a word about it. If he knows, he starts the engine before you finish the sentence. She wins, and she is furious, because it was close."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 4,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Sells you one thing at the price that she paid. She shows you the bill, because nobody believes her"
+   ],
+   [
+    "5",
+    "Flies the second helm team. She arrives first and keeps Nim a place beside her"
+   ]
+  ],
+  "first_seen": "c02"
+ },
+ {
+  "id": "npc_corin",
+  "name": "Corin Hobday",
+  "age": 16,
+  "work": "Runaway of the Loosed, now helper at the forge",
+  "lives": "A blanket behind Jory's forge, later a real bed",
+  "look": "Thin, brown skin, shaved head under a wool cap, a grey green coat that is too big. A cut rope end is still tied on his arm. Fast hands that never lie still.",
+  "personality": "Polite and jumpy. He says sorry to doors.",
+  "story": "Corin comes from Little Hob, an isle with twelve houses. He was at the well when the chain pulled it apart, and he held on to the bucket rope until a glider came. The Loosed gave him a coat, bean soup and a pair of shears, and nobody asked how he slept. Then he saw people in Lowbell carry their beds uphill, and he understood what the next cut would do. He put the shears down in the grass. He is waiting to hear if that was brave or not.",
+  "wants": "To mend one thing for every thing that he cut. He keeps a count.",
+  "secret": "He cut the strings of the forty kites. It was his first order, and it took him one night, and they all looked at him.",
+  "voice": "Careful, with a sorry in it. \"Sorry. I think your strap is loose. I can fix it. I did not cut it.\"",
+  "day": {
+   "dawn": "Feeds the fire at the forge, so that Jory finds it warm",
+   "day": "Works, learns, and hides when somebody in a green coat walks by",
+   "dusk": "Stands at the railing and looks at the place where Little Hob was",
+   "night": "Repairs small things for people who do not know that he does it"
+  },
+  "gives": "Tips about every enemy of the Loosed, one small free upgrade in each chapter, and a place to hear what the Loosed really want.",
+  "quest": {
+   "name": "Forty Strings",
+   "text": "Corin tells you that he cut the kites of Dorcas Pennyfold and has not slept well since then. He can tell her himself while you stand behind him, or you can tell her for him. If he goes, she hits him on the head with a paint brush and then teaches him to paint a face. If you go, she says nothing for a week, and one morning a brush lies on his blanket. In both cases the post in Gullwood slowly fills with kites again."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Unties the rope end from his arm and gives it to you. It works as an accessory against the Loosed"
+   ],
+   [
+    "5",
+    "Joins the helm crew and does not count any more. He says that he lost the number"
+   ]
+  ],
+  "first_seen": "c04"
+ },
+ {
+  "id": "npc_gethin",
+  "name": "Gethin Strand",
+  "age": 72,
+  "work": "Ropemaker without a mill",
+  "lives": "A small house beside the mill, with its back to it",
+  "look": "Long and thin, grey ponytail, a weathered brown face, hands with deep rope lines. A coat with buttons, shoes with buttons, no lace and no knot anywhere.",
+  "personality": "Gentle, proud and slow to answer. He looks at every rope that you wear.",
+  "story": "Gethin made rope for fifty years, and people hung bridges, bells and children on it. When the harbour bought cheap rope from outside, he locked the mill and could not throw away the short ends. Each of them was too good. He put them in one room and shut the door on it. Since then he wears only buttons, because a knot makes him think of that room. After the Great Snarl lies straight, he walks along it twice, four miles each time, and at the end he bends down and ties his shoe.",
+  "wants": "That somebody hangs something important on his rope again.",
+  "secret": "He heard the mill mutter for three years and told himself that it was the wind.",
+  "voice": "Slow, about rope and never only about rope. \"It will hold. The question is if you should ask it to.\"",
+  "day": {
+   "dawn": "Walks around the mill once, on the outside",
+   "day": "Sits on his step and splices for other people, for free",
+   "dusk": "Looks at the last chain and at his own rope beside it",
+   "night": "Sleeps badly until chapter 4, and like a stone after it"
+  },
+  "gives": "The rope shop: hand ropes that open shortcuts in cleared stages, and tarred hemp in trade for other goods.",
+  "quest": {
+   "name": "The Short Ends",
+   "text": "A basket of short ends is left over from the Great Snarl, and Gethin cannot burn them. You can give them to the children for swings, or to Mother Tibb for the fall net. With the swings, five trees around the town each get one, and each swing hides a small chest. With the net, the next hero who falls off a cliff gets up with half health. Gethin does not say which one he hoped for."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Makes you a belt that holds anything. It has a button"
+   ],
+   [
+    "5",
+    "Splices the great helm rope for the crew in one night, with his eyes shut. He ties a bow at the end, for fun"
+   ]
+  ],
+  "first_seen": "c04"
+ },
+ {
+  "id": "npc_cuthbert",
+  "name": "Cuthbert Nibley",
+  "age": 38,
+  "work": "Clerk of the Registry, keeper of the town board",
+  "lives": "A room behind the board, with one chair and nine stamps",
+  "look": "Neat and pale, thin red hair combed flat, grey clerk coat with a paper collar, ink stamp on a chain. He holds a folder in front of him like a shield.",
+  "personality": "Nervous, honest and very polite. He apologises to a form before he fills it in.",
+  "story": "Cuthbert was sent from Inkstair to Lowbell for six weeks, eleven years ago. The letter that calls him back never came, and he never asked, because he likes it here. He writes the names and deeds on the town board, and he is proud of his clean letters. In the night of the cut every fighter's line went dark, and one new line appeared that said \"everyone\". He did what the rules say: he copied the name Ramos out of Pip's log and sent a report. Only later did he meet Teo, who repaired his lamp and asked if he had eaten.",
+  "wants": "To be useful without getting anybody into trouble.",
+  "secret": "His report about Teo is already in Inkstair, by the fastest post that there was. He wrote \"found\". He is afraid that somebody there will choose another word.",
+  "voice": "Forms, then feelings. \"I have form nine for joy. It is very short. Nobody has used it.\"",
+  "day": {
+   "dawn": "Cleans the board with a soft cloth and says good morning to the names",
+   "day": "Writes, stamps, and helps people to spell",
+   "dusk": "Reads the board aloud once, to check if it still sounds right",
+   "night": "Writes letters to Inkstair and tears up most of them"
+  },
+  "gives": "The town board: records, stars and rewards for good deeds. And the first true hints about Inkstair.",
+  "quest": {
+   "name": "The Second Letter",
+   "text": "Before the ship leaves, Cuthbert tells you that he reported Teo to Inkstair in the first night: one man, found in a net, with the levels of a whole town. You can let him send a second letter that asks for patience, or ask him to send nothing. With the second letter one door in Inkstair is open for you, and he loses his good record. Without it nobody there knows that you are warned, and Teo makes the first joke. No letter stops the report. The Registry has begun to count its book."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Lets you write one line on the board yourself, in your own words. It stays there"
+   ],
+   [
+    "5",
+    "Leaves his nine stamps on the table and joins the helm crew. He reads the orders aloud, and for once nobody needs a copy"
+   ]
+  ],
+  "first_seen": "c03"
+ },
+ {
+  "id": "npc_bronagh",
+  "name": "Bronagh Teal",
+  "age": 47,
+  "work": "Gull doctor",
+  "lives": "A hut on stilts at the edge of Gullwood, with no door, because of the visitors",
+  "look": "Sturdy, wild dark hair with one white feather in it, brown oilskin coat, long leather gloves full of scratches. A hookgull often sits on her shoulder and looks angry.",
+  "personality": "Kind to birds and strict with people. She sews a wing better than a sleeve.",
+  "story": "Bronagh was a ship doctor until she noticed that gulls complain less. She moved to the wood and has mended four hundred wings. She names each gull after a person who annoyed her, so she speaks to half of Lowbell every day without going there. She knew about Mother Updraft from the beginning and brought her blankets. She told nobody, because people come with ropes when they are afraid. After the lamp flies, she sits beside the sleeping bird a whole night and calls her by her real name.",
+  "wants": "That people stop calling every wild thing a problem.",
+  "secret": "There is one gull that she named after herself. It is the worst of them all.",
+  "voice": "Talks to the bird first. \"Hold still, Edda. No, Captain, not you. And not that Edda.\"",
+  "day": {
+   "dawn": "Counts who came back in the night",
+   "day": "Bandages, feeds and scolds",
+   "dusk": "Opens all the baskets and lets the healthy ones go",
+   "night": "Sits outside in the dark and listens to who is flying"
+  },
+  "gives": "The gull hut: healing goods, feathers for upgrades, and warnings about the wind in Gullwood stages.",
+  "quest": {
+   "name": "Stephen",
+   "text": "Stephen is an old hookgull with a mended wing, who can fly again and does not want to. Bronagh asks you to carry him up to the bald hill. You can throw him gently into the wind, or sit down with him and wait. If you throw him, he flies one angry circle, steals your sandwich and comes back every spring. If you wait, he walks onto the ship in the evening, sits on the mast, and warns you before red floors in gull stages."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Names a gull after you. It means that you annoyed her once and that she likes you"
+   ],
+   [
+    "5",
+    "Joins the helm crew with forty gulls on the railing. They pull too, in their own way"
+   ]
+  ],
+  "first_seen": "c02"
+ },
+ {
+  "id": "npc_dermot",
+  "name": "Dermot Halfpenny",
+  "age": 53,
+  "work": "Travelling seller of single things",
+  "lives": "A handcart with a roof, wherever it stops",
+  "look": "Lean, long nose, a green top hat with half a brim, one brown boot and one black boot. A cart full of single gloves, single earrings, lids without pots.",
+  "personality": "Charming and never in a hurry. He tells the story of a thing before he tells its price.",
+  "story": "Dermot had a brother with whom he shared a shop. They quarrelled about a pair of boots, and each of them took one. That was twenty years ago. He began to travel and noticed how many people have half of something, so he buys the half that is left and looks for the other. He has made six pairs whole again, and he remembers each one. He has never met anybody else with a brown left boot, but he looks at every foot.",
+  "wants": "To find the other boot, and who is in it.",
+  "secret": "This spring he sold a grey mask to a quiet woman. She paid with a brass button from an old Lowbell guard coat. He kept the button and did not ask.",
+  "voice": "A question first. \"Half a map, my friend? It shows you half of the way. Most people stop before that anyway.\"",
+  "day": {
+   "dawn": "Opens the roof of the cart and greets each thing",
+   "day": "Sells one lid, buys two gloves, and drinks tea with everybody",
+   "dusk": "Counts what is left and what is still alone",
+   "night": "Sleeps under the cart with both boots on, so that nobody takes the pair apart"
+  },
+  "gives": "The odd cart: single accessories with strange effects, a new choice in each chapter, and trades for things that you have twice.",
+  "quest": {
+   "name": "The Other Boot",
+   "text": "Dermot lost his brother over one pair of boots, and now you see the other boot on a man at the freight pier. The man asks you not to tell. You can bring Dermot to the pier, or bring him only the news that the boot is still in good condition. If they meet, they quarrel for an hour, and then two men in odd boots share one bench. If you bring the news, he nods for a long time, and in the next chapter his cart stands closer to the pier."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 4,
+   "nerve": 3,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you the brass button for nothing. He says that it belongs in Lowbell and that he does not like how heavy it is"
+   ],
+   [
+    "5",
+    "Joins the helm crew and brings the second half of an old map. The first half hangs in Edda's office"
+   ]
+  ],
+  "first_seen": "c02"
+ }
+]

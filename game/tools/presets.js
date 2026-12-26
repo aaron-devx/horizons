@@ -1,0 +1,7 @@
+// sample saves for the test page: HZPRESET(C, 'new' | 'early' | 'mid' | 'late' | 'rich' | 'n22' = the first 22 stages are won)
+window.HZPRESET=function(C,k){const S=C.newGame(12345),L=[].concat(...[1,2,3,4,5].map(c=>[1,2,3,4,5,6,7,8,9].map(n=>c+'-'+n))),to=/^n\d+$/.test(k)?+k.slice(1):{new:0,early:3,mid:5,late:9,rich:9,all:9}[k]||0;
+ for(let i=0;i<to;i++){const r=C.finish(S,L[i],{won:true,sec:95-i*3,stars:[1,i%3?1:0,i%2]});if(!r.ok&&r.ok!==undefined)console.log('finish',L[i],r);while(S.choose&&S.choose.length){const l=C.chooseList(S.choose[0],S);if(!l||!l.length||k==='n45')break;const q=C.chooseGift(S,l[0].id||l[0]);if(!q||!q.ok)break}}
+ if(to>=4){S.wicks+=20;S.floats+=20;C.callLantern(S,10);C.pullNet(S,10);C.pullSeen&&C.pullSeen(S);for(const h of Object.keys(S.heroes))C.wearBest(S,h)}
+ if(k==='rich'||k==='all'){S.wicks+=60;S.floats+=60;for(let i=0;i<4;i++){C.callLantern(S,10);C.pullNet(S,10)}C.pullSeen&&C.pullSeen(S);S.coins+=60000;S.glass+=90;S.scrap+=400;for(const m in S.mats)S.mats[m]+=60;for(const id of['leander'])if(!S.heroes[id])try{S.heroes[id]=JSON.parse(JSON.stringify(S.heroes.teo))}catch(e){}for(const h of Object.keys(S.heroes))C.wearBest(S,h)}
+ if(k==='all')for(const h of (window.HZDATA.heroes||[]))if(!S.heroes[h.id]&&((window.HZ_ART.pics||{}).face||[]).includes(h.id))S.heroes[h.id]=JSON.parse(JSON.stringify(S.heroes.teo));
+ for(const sc of['1-1','1-2','1-3'])S.seen=S.seen||{};return S};

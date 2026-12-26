@@ -1,0 +1,1801 @@
+[
+ {
+  "id": "c11",
+  "number": 11,
+  "name": "Town of Sails",
+  "area": "Tarpaulin, High Decks and Low Decks",
+  "map_ids": [
+   "m12"
+  ],
+  "purpose": "The party looks for sixty sunken ships and finds a town with washing on the lines. Brisa meets people who live over nothing and count each other every evening, and Ilo finds the owners of the letters that he hung in a wood.",
+  "opening": [
+   [
+    "NIM",
+    "Sixty ships sank here. I am not looking down. Somebody tell me."
+   ],
+   [
+    "ILO",
+    "There is a lamp. And another lamp. And washing."
+   ],
+   [
+    "SUVI",
+    "You are standing on our roof."
+   ],
+   [
+    "BRISA",
+    "Child! Step away from the edge!"
+   ],
+   [
+    "SUVI",
+    "Which one?"
+   ],
+   [
+    "TEO",
+    "I like her."
+   ],
+   [
+    "MOIRA",
+    "Who sent you? The book?"
+   ],
+   [
+    "BRISA",
+    "Nobody sent us."
+   ],
+   [
+    "MOIRA",
+    "The one with the kite has Registry buttons."
+   ],
+   [
+    "ILO",
+    "I can take them off."
+   ],
+   [
+    "MOIRA",
+    "Leave them on, boy. We like to see you coming."
+   ],
+   [
+    "OTTA",
+    "Is there a kitchen?"
+   ]
+  ],
+  "middle": [
+   [
+    "SUVI",
+    "My boat is broken. Her name is Not a Toy."
+   ],
+   [
+    "TEO",
+    "One mast, snapped. Hold this. Do not breathe on it."
+   ],
+   [
+    "SUVI",
+    "..."
+   ],
+   [
+    "TEO",
+    "There. Back as it was."
+   ],
+   [
+    "SUVI",
+    "Can you put everything back?"
+   ],
+   [
+    "TEO",
+    "If I have all the parts."
+   ],
+   [
+    "SELMA",
+    "Evening count! Low Decks first!"
+   ],
+   [
+    "BRISA",
+    "What are they doing?"
+   ],
+   [
+    "AGDA",
+    "Everybody shouts. Then we know who fell."
+   ],
+   [
+    "SELMA",
+    "Five hundred and ninety-nine. And the cat."
+   ],
+   [
+    "SELMA",
+    "That is twelve too few."
+   ],
+   [
+    "AGDA",
+    "It is the sail. It takes people. It means well."
+   ]
+  ],
+  "ending": [
+   [
+    "ILO",
+    "I counted the patches. Sixty different sails."
+   ],
+   [
+    "ILO",
+    "The sixty ships. You never sank."
+   ],
+   [
+    "MOIRA",
+    "Who says that we sank?"
+   ],
+   [
+    "ILO",
+    "A book."
+   ],
+   [
+    "MOIRA",
+    "We are late. Forty years late. That is another thing."
+   ],
+   [
+    "ILO",
+    "Then I have a bag here. It is post. It is all for you."
+   ],
+   [
+    "MOIRA",
+    "..."
+   ],
+   [
+    "SELMA",
+    "Six hundred and eleven. And the cat. And five guests."
+   ],
+   [
+    "SUVI",
+    "And the sail!"
+   ],
+   [
+    "SELMA",
+    "And the sail."
+   ],
+   [
+    "BRISA",
+    "We are looking for First Promise."
+   ],
+   [
+    "MOIRA",
+    "Behind the masts. Nobody ever comes back from her hungry."
+   ]
+  ],
+  "party_talk": [
+   "TEO: Everything here is tied to something else. I am not touching the something else.",
+   "OTTA: They tie down the pan and let the child run loose. I am learning a lot.",
+   "ILO: A woman gave everybody a letter to post. She looked at my buttons and kept hers."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "You Are on Our Roof",
+    "kind": "clear",
+    "place": "The canvas roof above Tarpaulin, white and soft, sixty masts like fence posts. The Lantern Kite sits in the middle like a hat on a bed.",
+    "goal": "Clear the roof before the canvas tears.",
+    "waves": [
+     {
+      "luffling": 4
+     },
+     {
+      "luffling": 6
+     }
+    ],
+    "twist": "The floor is a sail. Each skill that hits makes a wave in it, and the wave lifts everybody near it for a moment, friends too.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Lift six lufflings with one wave"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 Wick, and a bill for the roof"
+   },
+   {
+    "n": 2,
+    "name": "The Weight of a Vote",
+    "kind": "hold",
+    "place": "The Tilt, a ship's yard that hangs over the market like a pair of scales. The town votes by sitting on it. Heavy people are popular.",
+    "goal": "Keep the beam level for 60 seconds, until the town has voted about you.",
+    "waves": [
+     {
+      "keelover": 3
+     },
+     {
+      "keelover": 2,
+      "luffling": 4
+     }
+    ],
+    "twist": "The beam sinks where most fighters stand. Tap the high side to level it again. A keelover that is late on a steep beam slides off the low end.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Slide two keelovers off the beam"
+    ],
+    "reward": "3 sailcloth, 2 Floats, and permission to stay until Thursday"
+   },
+   {
+    "n": 3,
+    "name": "Shoes, Please",
+    "kind": "mini",
+    "place": "The front door of Tarpaulin: one long gangplank between two hulls, cloud on both sides, a doormat in the middle.",
+    "goal": "Get past the plank that decides who may come in.",
+    "waves": [
+     {
+      "luffling": 4
+     }
+    ],
+    "twist": "The plank is the enemy and the floor. A brass knob at its end leans to the side that tips next. Tap the other side.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never slide off the plank"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and clean shoes",
+    "enemy": "old_gangway"
+   },
+   {
+    "n": 4,
+    "name": "Lamp Lane",
+    "kind": "puzzle",
+    "place": "A narrow street between two hulls. Forty ship's lamps hang over the doors, and an old lady puts the kettle on under the last one.",
+    "goal": "Close three lamp shutters, so that the lane is dark enough to pass.",
+    "waves": [
+     {
+      "sternlamp": 1,
+      "luffling": 4
+     },
+     {
+      "sternlamp": 2,
+      "keelover": 2
+     }
+    ],
+    "twist": "Enemies in the light are stronger. Tap a shutter, and the team runs there and closes it. Leave Enid's lamp alone.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never touch the lamp in the last window"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a cup of tea from Enid"
+   },
+   {
+    "n": 5,
+    "name": "Esko's Tray",
+    "kind": "gather",
+    "place": "The Cup Deck, where the tea house stands on a slope. The low side has no wall. A boy with an empty tray stands there and looks at the sky.",
+    "goal": "Catch eight tin cups before they roll off the deck.",
+    "waves": [
+     {
+      "dampling": 4
+     },
+     {
+      "dampling": 3,
+      "luffling": 3
+     }
+    ],
+    "twist": "Cups roll down the slope, faster where it is wet, and damplings rain when you hit them. Tap ahead of a cup, and the team catches it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Catch all eight cups"
+    ],
+    "reward": "3 sailcloth, 2 Floats, and a free tea that is mostly saucer"
+   },
+   {
+    "n": 6,
+    "name": "The Sixty-First Ship",
+    "kind": "mini",
+    "place": "A gap between two hulls where small boats sleep. One of them is awake. She has a red stripe, and nobody ever painted a name on her.",
+    "goal": "Stop the lifeboat that rescues people who are not in danger.",
+    "waves": [],
+    "twist": "She scoops up one hero and carries the hero to safety, which is the far corner of the map. Walk there to fetch the hero. She is very proud.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Get rescued no more than once"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and a friend who floats",
+    "enemy": "spare"
+   },
+   {
+    "n": 7,
+    "name": "Agda Goes to Work",
+    "kind": "escort",
+    "place": "The great boom, a beam as wide as a bench, forty steps long, over white cloud. The corner of the Mainsail is sewn to its end.",
+    "goal": "Walk with Agda, who is 81, to the corner of the sail.",
+    "waves": [
+     {
+      "luffling": 3,
+      "keelover": 2
+     },
+     {
+      "dampling": 3,
+      "sternlamp": 1
+     },
+     {
+      "luffling": 4,
+      "dampling": 2
+     }
+    ],
+    "twist": "Agda does not wait. Clear the beam ahead of her, or she stops right behind you, looks at your heels and says \"Well?\"",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Agda never has to say \"Well?\""
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a needle as long as a hand"
+   },
+   {
+    "n": 8,
+    "name": "Twelve Too Few",
+    "kind": "break",
+    "place": "Inside the lower folds of the Mainsail. White walls that breathe, warm air, and somewhere a card game.",
+    "goal": "Open six folds of the sail and let twelve people out.",
+    "waves": [
+     {
+      "luffling": 5,
+      "sternlamp": 1
+     },
+     {
+      "keelover": 2,
+      "dampling": 2,
+      "luffling": 2
+     }
+    ],
+    "twist": "A fold opens only while the sail breathes out. Tap it then. Some people inside ask you to come back after this round of cards.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Open all six folds in one breath each"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and twelve people who are not in a hurry"
+   },
+   {
+    "n": 9,
+    "name": "The Mainsail",
+    "kind": "boss",
+    "place": "The heart of Tarpaulin, a round deck under one sail as big as a field. Sixty colours of old canvas, and all of them move.",
+    "goal": "Calm the sail that wants to catch everybody.",
+    "waves": [],
+    "twist": "A white star shows the corner where the next gust begins. Turn the front into it, or the gust carries the whole team into a fold.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Stand firm in four gusts"
+    ],
+    "reward": "Double coins, 3 storm glass, 10 Wicks, and five new names in the evening count",
+    "enemy": "mainsail"
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "number": 12,
+  "name": "The Mast Forest",
+  "area": "Mast Forest, above and behind Tarpaulin",
+  "map_ids": [
+   "m13"
+  ],
+  "purpose": "The way to the flagship goes up, from mast to mast, past two captains who share one ship and agree about nothing. Brisa sends a forgotten lookout to bed, and then somebody finally does the same for her.",
+  "opening": [
+   [
+    "MAUD",
+    "Left."
+   ],
+   [
+    "EZRA",
+    "Left is my side."
+   ],
+   [
+    "BRISA",
+    "Which of you is the captain?"
+   ],
+   [
+    "MAUD",
+    "I am."
+   ],
+   [
+    "EZRA",
+    "I am."
+   ],
+   [
+    "TEO",
+    "Two wheels. One rudder. I think I found the fault."
+   ],
+   [
+    "MAUD",
+    "Our mother left us one ship."
+   ],
+   [
+    "EZRA",
+    "She laughed a lot, near the end."
+   ],
+   [
+    "ILO",
+    "Is there a way through on foot?"
+   ],
+   [
+    "MAUD",
+    "Up is slow."
+   ],
+   [
+    "EZRA",
+    "Down is quick."
+   ],
+   [
+    "BRISA",
+    "Up."
+   ]
+  ],
+  "middle": [
+   [
+    "SILAS",
+    "Good evening. I believe that I am the deceased."
+   ],
+   [
+    "BRISA",
+    "It has mourned you for forty years."
+   ],
+   [
+    "SILAS",
+    "Forty years. And I never sent a word."
+   ],
+   [
+    "OTTA",
+    "Why did you tell nobody, love?"
+   ],
+   [
+    "SILAS",
+    "I was the mess boy on First Promise. I left some dishes."
+   ],
+   [
+    "TEO",
+    "How many is some?"
+   ],
+   [
+    "SILAS",
+    "..."
+   ],
+   [
+    "SILAS",
+    "Sixty."
+   ],
+   [
+    "SILAS",
+    "If you go aboard, do not sit down."
+   ],
+   [
+    "BRISA",
+    "Why not?"
+   ],
+   [
+    "SILAS",
+    "They are very good chairs."
+   ]
+  ],
+  "ending": [
+   [
+    "OTTA",
+    "You told him to go to bed. And he went."
+   ],
+   [
+    "BRISA",
+    "He was tired. He only did not know it."
+   ],
+   [
+    "OTTA",
+    "When did you last sleep, love?"
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "OTTA",
+    "I will look at the fog for you. I can do that. It is only fog."
+   ],
+   [
+    "BRISA",
+    "You are a cook."
+   ],
+   [
+    "OTTA",
+    "And you are asleep. You said that with your eyes closed."
+   ],
+   [
+    "TEO",
+    "She snores. Captain Vantar snores."
+   ],
+   [
+    "ILO",
+    "That is not her. Listen."
+   ],
+   [
+    "ILO",
+    "It comes from the reef. One note. It does not stop."
+   ],
+   [
+    "OTTA",
+    "Then it can wait until she wakes up."
+   ]
+  ],
+  "party_talk": [
+   "TEO: Do not look down. I looked down. There is no down.",
+   "BRISA: Good knots. Whoever tied these wanted to see somebody again.",
+   "OTTA: My knees have filed a complaint. Ilo, you know about complaints."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "The Easy Masts",
+    "kind": "clear",
+    "place": "The edge of the forest. Broken masts lean together, with planks between them and a sign: EASY WAY. Somebody has added a question mark.",
+    "goal": "Climb the first four platforms and clear them.",
+    "waves": [
+     {
+      "long_topman": 1,
+      "luffling": 3
+     },
+     {
+      "long_topman": 2,
+      "luffling": 4
+     }
+    ],
+    "twist": "The masts sway. A topman is too tall to hit, but when yours leans close to him, he must bend down to throw. Tap him then.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Tap every topman while he bends"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 Wick, and splinters"
+   },
+   {
+    "n": 2,
+    "name": "One Wheel Too Many",
+    "kind": "hold",
+    "place": "The deck of the Fair Share, a ship with a wheel at each end. She hangs between six masts and turns slowly, like a sleepy dog.",
+    "goal": "Keep both wheels straight for 70 seconds, until the twins finish their argument.",
+    "waves": [
+     {
+      "mind_your_head": 1,
+      "luffling": 3
+     },
+     {
+      "mind_your_head": 1,
+      "long_topman": 2
+     },
+     {
+      "mind_your_head": 2,
+      "luffling": 3
+     }
+    ],
+    "twist": "One wheel slips, then the other, never both. Tap it, and the team runs there and turns it back. A loose wheel makes every boom swing early.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No wheel slips for longer than three seconds"
+    ],
+    "reward": "3 sailcloth, 2 Floats, and an apology from one of the twins, for the other"
+   },
+   {
+    "n": 3,
+    "name": "Nobody at the Helm",
+    "kind": "mini",
+    "place": "A long sloping gallery of old yards, worn smooth in one line, as if something heavy has rolled here every day for years.",
+    "goal": "Stop the big wheel that nobody steers.",
+    "waves": [
+     {
+      "luffling": 5
+     }
+    ],
+    "twist": "It rolls along the worn line and turns only at the ends. Wait in front of the end wall, walk away late, and it hits the wall.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Make it hit the end wall three times"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and one spoke to remember it by",
+    "enemy": "good_wheel"
+   },
+   {
+    "n": 4,
+    "name": "Always in Front",
+    "kind": "run",
+    "place": "A fallen mast, two hundred steps long, that lies across the forest and has begun to roll.",
+    "goal": "Run along the mast to the far end before it rolls off its props.",
+    "waves": [
+     {
+      "headlong": 3
+     },
+     {
+      "headlong": 2,
+      "dampling": 3
+     }
+    ],
+    "twist": "The mast turns under your feet and carries the team to one side. Tap the high side to stay on top. Headlongs overtake you. They cannot bear to be second.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Reach the end before every headlong"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a wooden nose"
+   },
+   {
+    "n": 5,
+    "name": "The Cabin Up There",
+    "kind": "puzzle",
+    "place": "A captain's cabin, forty steps above everything, on one thin mast. It has curtains. The rope bridge to it swings with the wind.",
+    "goal": "Set three small sails, so that the wind holds the bridge straight.",
+    "waves": [
+     {
+      "sternlamp": 1,
+      "long_topman": 2
+     },
+     {
+      "mind_your_head": 1,
+      "dampling": 3
+     }
+    ],
+    "twist": "Tap a small sail to turn it. Each one has two positions, and white dust shows the wind. When all three point one way, the bridge lies still.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Set the sails with four moves or fewer"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and a captain's bed with one good night in it"
+   },
+   {
+    "n": 6,
+    "name": "A Minute of Silence",
+    "kind": "mini",
+    "place": "A small round deck with a black mast. Its pennant hangs halfway down. Below it lie forty years of dry flowers, all from the same person: nobody.",
+    "goal": "End the longest funeral in the Fleet.",
+    "waves": [],
+    "twist": "It bows its head for a minute of silence. Turn the front to it, then do not tap until its lamps come back. A tap in the silence is rude.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never tap in a silence"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and a dead man who says hello",
+    "enemy": "half_mast"
+   },
+   {
+    "n": 7,
+    "name": "Three Strangers",
+    "kind": "duel",
+    "place": "A bare yard above the great chain that the town calls the Luck. Three people in grey hoods kneel there with a measuring stick.",
+    "goal": "Find out who measures the chain, and stop them.",
+    "waves": [
+     {
+      "loosed_cutter": 3
+     },
+     {
+      "loosed_cutter": 4
+     }
+    ],
+    "twist": "They fight in pairs, and they never cut near a hero who has fallen. When one is beaten, he steps off the edge. A net waits below.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Beat a pair within five seconds of each other"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a piece of chalk with a number on it"
+   },
+   {
+    "n": 8,
+    "name": "Above the Weather",
+    "kind": "sneak",
+    "place": "The top of the forest, over the cloud. Real stars. A white beam of light walks slowly from mast to mast, and a voice reads out numbers.",
+    "goal": "Reach the highest mast before the light finds you.",
+    "waves": [
+     {
+      "headlong": 2,
+      "sternlamp": 1
+     },
+     {
+      "long_topman": 2,
+      "headlong": 2,
+      "luffling": 2
+     }
+    ],
+    "twist": "Tap from mast to mast while the beam is away. If it finds you, the voice shouts \"SHIP AHOY\" and everybody comes to help you land.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The beam never touches you"
+    ],
+    "reward": "3 sailcloth, 3 Wicks, and a look at the stars"
+   },
+   {
+    "n": 9,
+    "name": "The Last Lookout",
+    "kind": "boss",
+    "place": "The highest platform in the Fleet, four swaying masts around a ladder that leads to nothing. Coats hang everywhere. They are watching.",
+    "goal": "Get close enough to the Lookout to tell it the news.",
+    "waves": [],
+    "twist": "It takes your team for a ship. When a lamp with a white star lights up on a mast, turn the front to it, and the Lookout bends down to wave you in.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Follow five lamps in time"
+    ],
+    "reward": "Double coins, 3 storm glass, 10 Wicks, and the longest spyglass in the sky",
+    "enemy": "last_lookout"
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "number": 13,
+  "name": "The Listeners",
+  "area": "Listeners' Reef",
+  "map_ids": [
+   "m14"
+  ],
+  "purpose": "On a reef of singing stones the party meets Anselm Thole, who has listened for twenty years and never said a word about it. He joins, acts for once in time, and hears what the storm has been saying under the noise.",
+  "opening": [
+   [
+    "MARLO",
+    "Welcome to the Listeners' Reef. Nobody speaks here. I am Marlo."
+   ],
+   [
+    "TEO",
+    "You are speaking."
+   ],
+   [
+    "MARLO",
+    "I am eleven. They are waiting for it to pass."
+   ],
+   [
+    "BRISA",
+    "What is that sound?"
+   ],
+   [
+    "MARLO",
+    "Which sound?"
+   ],
+   [
+    "TEO",
+    "The one in my teeth."
+   ],
+   [
+    "MARLO",
+    "Oh. That is the choir. They started forty years ago."
+   ],
+   [
+    "OTTA",
+    "And when do they stop for supper?"
+   ],
+   [
+    "MARLO",
+    "Nobody told them when."
+   ],
+   [
+    "BRISA",
+    "There is a seal on the chapel door."
+   ],
+   [
+    "ILO",
+    "..."
+   ],
+   [
+    "MARLO",
+    "He went red. Why did he go red?"
+   ]
+  ],
+  "middle": [
+   [
+    "ANSELM",
+    "You told it that it was right."
+   ],
+   [
+    "TEO",
+    "It works with my sister."
+   ],
+   [
+    "ANSELM",
+    "I listened to that quarrel for nine years. I never thought of it."
+   ],
+   [
+    "BRISA",
+    "You live out here? Who closed the chapel?"
+   ],
+   [
+    "ANSELM",
+    "A letter. A young man brought it, in the rain."
+   ],
+   [
+    "ILO",
+    "..."
+   ],
+   [
+    "ANSELM",
+    "I gave him tea. He looked cold."
+   ],
+   [
+    "BRISA",
+    "The choir. Can anybody stop it?"
+   ],
+   [
+    "ANSELM",
+    "I have been getting ready to ask them for twenty years."
+   ],
+   [
+    "OTTA",
+    "And what is still missing, love?"
+   ],
+   [
+    "ANSELM",
+    "Company, I think."
+   ]
+  ],
+  "ending": [
+   [
+    "MARLO",
+    "It stopped! Did you hear that? It stopped!"
+   ],
+   [
+    "ANSELM",
+    "Marlo. Please."
+   ],
+   [
+    "MARLO",
+    "..."
+   ],
+   [
+    "ANSELM",
+    "Forty years of singing. Nobody ever heard what was under it."
+   ],
+   [
+    "BRISA",
+    "The storm. It sounds angry."
+   ],
+   [
+    "ANSELM",
+    "No. Listen again. It groans when the chains groan."
+   ],
+   [
+    "ANSELM",
+    "It is not angry. It is being pulled."
+   ],
+   [
+    "TEO",
+    "Does it say anything?"
+   ],
+   [
+    "ANSELM",
+    "What anybody would say."
+   ],
+   [
+    "ANSELM",
+    "Let go."
+   ],
+   [
+    "BRISA",
+    "..."
+   ]
+  ],
+  "party_talk": [
+   "ANSELM: Before thunder there is a small breath. Most people talk over it.",
+   "TEO: I hummed along by accident. A rock gave me a look.",
+   "ILO: He never asked my name. He only gave me more tea."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Soft Feet",
+    "kind": "clear",
+    "place": "Flat grey stones that float in a ring, with moss on top and cloud below. A sign says QUIET. It has been shouted at. You can see the dents.",
+    "goal": "Clear the outer ring of the reef.",
+    "waves": [
+     {
+      "sayagain": 3
+     },
+     {
+      "sayagain": 3,
+      "dampling": 2
+     }
+    ],
+    "twist": "Every skill sounds twice here. Two seconds later its echo lands on the opposite side of the ring, and it hits things there.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Beat three enemies with an echo"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 Wick, and a ringing ear"
+   },
+   {
+    "n": 2,
+    "name": "A Shelf of Weather",
+    "kind": "gather",
+    "place": "A row of low stone shelves where the Listeners keep a hundred weather glasses. Each one is sure of a different tomorrow.",
+    "goal": "Collect ten warm pieces of storm glass before they go cold.",
+    "waves": [
+     {
+      "sureglass": 2,
+      "dampling": 2
+     },
+     {
+      "sureglass": 2,
+      "sayagain": 2
+     }
+    ],
+    "twist": "Lightning leaves glass where it lands. A sureglass shows the place two seconds early, so follow the bad weather.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Pick up ten pieces while they still glow"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and one piece of glass that hums"
+   },
+   {
+    "n": 3,
+    "name": "The End of Every Argument",
+    "kind": "mini",
+    "place": "A round hollow with perfect echo. Two stone chairs face each other. Nobody has sat there since the quarrel, and the quarrel is still there.",
+    "goal": "Win an argument that is forty years old.",
+    "waves": [
+     {
+      "sayagain": 4
+     }
+    ],
+    "twist": "It must answer every skill. Its answer has a white star, so use a skill, turn the front to it, and let it be wrong.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Block five answers in time"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and the last word",
+    "enemy": "lastword"
+   },
+   {
+    "n": 4,
+    "name": "The Closed Chapel",
+    "kind": "hold",
+    "place": "A small chapel cut from one stone. Red wax seals the door. There is a mat in front of it, and in the mat the shape of a man who sat there for years.",
+    "goal": "Protect Anselm for 60 seconds while he listens at the door.",
+    "waves": [
+     {
+      "sayagain": 2,
+      "keelover": 2
+     },
+     {
+      "headlong": 2,
+      "dampling": 3
+     },
+     {
+      "sureglass": 2,
+      "sayagain": 3
+     }
+    ],
+    "twist": "Anselm cannot be hurried. His rain cloud stays where he sits. It heals everybody inside and slows every enemy that walks in.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Anselm is never interrupted"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a key that was under the mat all the time"
+   },
+   {
+    "n": 5,
+    "name": "Stones You Can Only See Once",
+    "kind": "puzzle",
+    "place": "A wide gap in the reef, black and full of cloud. Lightning flashes in it. In each flash there is a path.",
+    "goal": "Cross the gap on stones that show only in lightning.",
+    "waves": [
+     {
+      "sureglass": 2,
+      "headlong": 2
+     },
+     {
+      "dampling": 4,
+      "sureglass": 1
+     }
+    ],
+    "twist": "Each flash shows the path for one second. Then you tap from stone to stone from memory. Marlo knows it, but he is not allowed to say.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Cross without one wrong step"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and a verse that you can see only when it thunders"
+   },
+   {
+    "n": 6,
+    "name": "Old Tuesday",
+    "kind": "mini",
+    "place": "The Listeners' workroom. Bottles, corks, a sleeping cat's basket for a cat who never came. On the top shelf something small is raining.",
+    "goal": "Calm the little storm that broke out of its bottle.",
+    "waves": [],
+    "twist": "When its own thunder is loud, it hides behind the team. Leave the front where it is. If you turn around, it takes fright and runs.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let it hide behind you twice"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and an empty bottle",
+    "enemy": "old_tuesday"
+   },
+   {
+    "n": 7,
+    "name": "Marlo Says Nothing",
+    "kind": "escort",
+    "place": "The Quiet Stairs, forty steps between two walls of sleeping echoes. They have small round faces, and they are all still asleep.",
+    "goal": "Bring Marlo up the Quiet Stairs. He has promised not to talk.",
+    "waves": [
+     {
+      "sayagain": 3,
+      "sternlamp": 1
+     },
+     {
+      "keelover": 2,
+      "sayagain": 4
+     }
+    ],
+    "twist": "Every ten seconds Marlo thinks of something interesting. Walk the team to him before he opens his mouth, and he forgets it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Marlo talks no more than twice"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and eleven interesting facts"
+   },
+   {
+    "n": 8,
+    "name": "Third Row, Second from the Left",
+    "kind": "clear",
+    "place": "The steps in front of the choir. Twenty-four stone singers stand above you with closed eyes. The air shakes. Dust dances on the ground.",
+    "goal": "Clear the steps, so that Anselm can walk up to the choir.",
+    "waves": [
+     {
+      "sureglass": 2,
+      "mind_your_head": 1,
+      "sayagain": 2
+     },
+     {
+      "sternlamp": 1,
+      "sayagain": 4,
+      "dampling": 2
+     }
+    ],
+    "twist": "Every twelve seconds the note swells. Turn the front up the steps, or it pushes the whole team down to the first one.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never get pushed down the steps"
+    ],
+    "reward": "3 sailcloth, 3 Wicks, and flowers for one of the singers"
+   },
+   {
+    "n": 9,
+    "name": "The Held Note",
+    "kind": "boss",
+    "place": "A stone theatre, open to the storm. Three rows of singers, one white light in each mouth, and an empty place where the choirmaster stood.",
+    "goal": "Help Anselm to reach the empty place, so that he can end the song.",
+    "waves": [],
+    "twist": "The row that sings next has a white star. Turn the front to it in time, and its note breaks. Break every row, and the stone opens.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Break every row twice"
+    ],
+    "reward": "Double coins, 3 storm glass, 10 Wicks, and forty years of silence, all at once",
+    "enemy": "held_note"
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "number": 14,
+  "name": "First Promise",
+  "area": "The flagship First Promise",
+  "map_ids": [
+   "m15"
+  ],
+  "purpose": "A clean ship, warm soup and nobody aboard. The party finds the helm page: every isle was built to sail, and Brisa's sword is a piece of Hawser's rudder. That night the whole town sits down at one table, and it is the best evening of its life.",
+  "opening": [
+   [
+    "NIM",
+    "She looks as if somebody cleaned her this morning."
+   ],
+   [
+    "ILO",
+    "The lamps are lit. All of them."
+   ],
+   [
+    "BRISA",
+    "This ship has had no crew for forty years."
+   ],
+   [
+    "OTTA",
+    "Then who is making leek soup?"
+   ],
+   [
+    "TEO",
+    "I vote that we never find out."
+   ],
+   [
+    "ANSELM",
+    "I hear knives. Somebody is putting them in the right order."
+   ],
+   [
+    "SILAS",
+    "Small ones outside. Large ones inside."
+   ],
+   [
+    "BRISA",
+    "You came."
+   ],
+   [
+    "SILAS",
+    "I am only here for the view."
+   ],
+   [
+    "OTTA",
+    "There is fog on both sides, love."
+   ],
+   [
+    "SILAS",
+    "..."
+   ]
+  ],
+  "middle": [
+   [
+    "OTTA",
+    "If one chair were free. Who would you put there?"
+   ],
+   [
+    "TEO",
+    "Ina. My sister. She would say that the chairs are wrong."
+   ],
+   [
+    "ILO",
+    "Are they wrong?"
+   ],
+   [
+    "TEO",
+    "She would be right. She is always right. I miss that."
+   ],
+   [
+    "ILO",
+    "I do not know who. May I say that?"
+   ],
+   [
+    "OTTA",
+    "You may. Brisa?"
+   ],
+   [
+    "BRISA",
+    "I am not hungry."
+   ],
+   [
+    "OTTA",
+    "That is not what I asked."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "OTTA",
+    "I will put a plate there anyway."
+   ]
+  ],
+  "ending": [
+   [
+    "SILAS",
+    "I said that I would be right back. I was fourteen."
+   ],
+   [
+    "OTTA",
+    "You are back. You wash. I dry."
+   ],
+   [
+    "ILO",
+    "Page twelve. It was under the captain's plate. It has gravy on it."
+   ],
+   [
+    "TEO",
+    "Wheels. Rudders. Every isle has one. They were built to sail."
+   ],
+   [
+    "TEO",
+    "Hawser's rudder has a bite out of it. Brisa, lend me your sword."
+   ],
+   [
+    "BRISA",
+    "It fits."
+   ],
+   [
+    "SELMA",
+    "Sixty families at one table! And one cup too many."
+   ],
+   [
+    "OTTA",
+    "It is washed. And put away upside down."
+   ],
+   [
+    "BRISA",
+    "..."
+   ],
+   [
+    "SUVI",
+    "There is a letter under it. \"Leave by noon. Children first.\""
+   ],
+   [
+    "MOIRA",
+    "Leave? We have not had pudding."
+   ]
+  ],
+  "party_talk": [
+   "TEO: The bed was turned down. There was a mint. It is an old mint. It was a good mint.",
+   "ANSELM: This ship is not empty. It is only polite.",
+   "OTTA: Whoever polished this spoon was sorry about something."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Wipe Your Feet",
+    "kind": "duel",
+    "place": "The entrance hall of First Promise. A red carpet, a coat stand, a mirror without one speck of dust. Three place settings wait in a row.",
+    "goal": "Pass the welcome committee without bad manners.",
+    "waves": [
+     {
+      "cover_for_one": 3
+     },
+     {
+      "cover_for_one": 4
+     }
+    ],
+    "twist": "They bow before they attack. Turn the front to the one that bows. That counts as a bow back, and it lowers its guard.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Answer three bows"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 Wick, and a folded napkin"
+   },
+   {
+    "n": 2,
+    "name": "The Soup Is Cold",
+    "kind": "puzzle",
+    "place": "The galley. Copper pots, sixty spoons on hooks, three black stoves. A fat silver tureen walks up and down and looks at the clock.",
+    "goal": "Light the three stoves, so that the soup gets warm again.",
+    "waves": [
+     {
+      "old_tureen": 1,
+      "cover_for_one": 2
+     },
+     {
+      "old_tureen": 2,
+      "cover_for_one": 3
+     }
+    ],
+    "twist": "A tureen follows the weakest hero with its ladle. Lead it past a burning stove, and its soup gets warm. Warm soup heals the team, cold soup slows it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Warm two tureens before you beat them"
+    ],
+    "reward": "3 sailcloth, 2 Floats, and one bowl of very old, very good soup"
+   },
+   {
+    "n": 3,
+    "name": "No Thank You",
+    "kind": "mini",
+    "place": "The serving corridor. It is long and shiny, with a swinging door at each end, and there is no way around the trolley.",
+    "goal": "Survive dinner. It has eleven courses.",
+    "waves": [
+     {
+      "cover_for_one": 4
+     }
+    ],
+    "twist": "Every dish that hits makes a hero full, and a full hero is slow. Walk up and down the corridor for a while, and dinner settles.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody gets full more than twice"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and pepper from before the storm",
+    "enemy": "eleven_courses"
+   },
+   {
+    "n": 4,
+    "name": "Sixty Doors",
+    "kind": "sneak",
+    "place": "A corridor with sixty cabin doors. Behind each one somebody snores. No one is in there. The snores are echoes, and they need their sleep.",
+    "goal": "Walk to the end of the corridor and wake nobody.",
+    "waves": [
+     {
+      "sayagain": 4
+     },
+     {
+      "sternlamp": 2,
+      "sayagain": 2
+     }
+    ],
+    "twist": "The carpet is silent, the bare boards are not. Skills are loud, so turn Auto skills off. A door that opens lets out one echo in a very bad mood.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Open no door"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and a feeling that somebody tucked you in"
+   },
+   {
+    "n": 5,
+    "name": "A Spoon for Every Ship",
+    "kind": "gather",
+    "place": "The silver room. Walls of small drawers, a ladder on wheels, and moonlight that comes from no moon.",
+    "goal": "Collect twelve silver spoons. Each one has the name of a ship on it.",
+    "waves": [
+     {
+      "cover_for_one": 3,
+      "sureglass": 1
+     },
+     {
+      "old_tureen": 1,
+      "cover_for_one": 3,
+      "keelover": 1
+     }
+    ],
+    "twist": "Spoons slide to the side when the ship rolls. She rolls every eight seconds, very gently, as if she turns over in bed.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Find the spoon of the Fair Share. It has two handles"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and one spoon to keep"
+   },
+   {
+    "n": 6,
+    "name": "Her Face to the Wind",
+    "kind": "mini",
+    "place": "The bow of First Promise. Fog in front, lamps behind. The place under the bowsprit is empty, and there are wet footprints on the deck.",
+    "goal": "Meet the lady who has left her post at the front of the ship.",
+    "waves": [
+     {
+      "headlong": 4
+     }
+    ],
+    "twist": "She always turns to face the wind, and the pennant shows where it comes from. Walk to the side where it goes. Her back is open there.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Be behind her at five changes of the wind"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and an honest answer",
+    "enemy": "dame_promise"
+   },
+   {
+    "n": 7,
+    "name": "The Log Has a Voice",
+    "kind": "hold",
+    "place": "The captain's cabin. On the desk stands a dome of green storm glass. A small warm voice lives in it, and it has been waiting to finish a sentence.",
+    "goal": "Keep the lamp on the desk burning for 60 seconds while the log speaks.",
+    "waves": [
+     {
+      "sayagain": 3,
+      "old_tureen": 1
+     },
+     {
+      "mind_your_head": 1,
+      "dampling": 3
+     },
+     {
+      "headlong": 2,
+      "sureglass": 2
+     }
+    ],
+    "twist": "Rain and wind make the flame smaller. Stand the team beside the lamp, and it grows again. The voice says: \"Our anchor caught something. Call it luck.\"",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "The voice never has to start again"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and the last words of a captain who was not afraid"
+   },
+   {
+    "n": 8,
+    "name": "Silas Is Nearly There",
+    "kind": "escort",
+    "place": "The grand stairs to the dining hall. Forty steps, a brass rail, and warm light under a double door.",
+    "goal": "Bring Silas Pannikin to the door of the dining hall.",
+    "waves": [
+     {
+      "cover_for_one": 3,
+      "old_tureen": 1
+     },
+     {
+      "cover_for_one": 4,
+      "sternlamp": 1
+     }
+    ],
+    "twist": "He walks slower with each step. He goes on only while somebody walks beside him. Nobody has to say anything.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Silas never walks alone"
+    ],
+    "reward": "3 sailcloth, 3 Wicks, and one deep breath in front of a door"
+   },
+   {
+    "n": 9,
+    "name": "The Table of Sixty",
+    "kind": "boss",
+    "place": "The dining hall. Sixty candles, sixty warm plates, one white cloth without a crease. The door closes behind you. It does so very politely.",
+    "goal": "Seat all sixty chairs, and then get up from the table.",
+    "waves": [],
+    "twist": "A white star shines on one chair after the other, always clockwise. Turn the front to it in time, and ten chairs sit down.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Seat all sixty chairs without a miss"
+    ],
+    "reward": "Double coins, 3 storm glass, 10 Wicks, the helm page, and supper for a whole town",
+    "enemy": "table_of_sixty"
+   }
+  ]
+ },
+ {
+  "id": "c15",
+  "number": 15,
+  "name": "One Hour",
+  "area": "Tarpaulin and the Cloud Hold",
+  "map_ids": [
+   "m12",
+   "m16"
+  ],
+  "purpose": "The Chainwright cuts the chain of the Fleet. Teo holds the town with both hands for one hour while everybody walks out, so he cannot be in the team from stage 4 to stage 9. The Chainwright is Isaura. After the last line there is no music and no fanfare, only wind.",
+  "opening": [
+   [
+    "MOIRA",
+    "\"Leave by noon.\" No name, no please. So we took a vote."
+   ],
+   [
+    "BRISA",
+    "And?"
+   ],
+   [
+    "MOIRA",
+    "Three hundred and ninety for staying. The others were asleep."
+   ],
+   [
+    "BRISA",
+    "Show me the letter."
+   ],
+   [
+    "OTTA",
+    "You know that hand."
+   ],
+   [
+    "BRISA",
+    "It cannot be hers. She fell. I signed for it."
+   ],
+   [
+    "OTTA",
+    "..."
+   ],
+   [
+    "ILO",
+    "There are strangers on the Low Decks. They are carrying children."
+   ],
+   [
+    "BRISA",
+    "Taking them?"
+   ],
+   [
+    "ILO",
+    "No. Up. To the high side. They are being very careful."
+   ],
+   [
+    "SELMA",
+    "Ten to noon."
+   ]
+  ],
+  "middle": [
+   [
+    "MOIRA",
+    "The floor leans the wrong way."
+   ],
+   [
+    "ANSELM",
+    "The Luck is cut."
+   ],
+   [
+    "BRISA",
+    "Teo. No."
+   ],
+   [
+    "TEO",
+    "Both hands on it. Okay. I have it. I have all of it."
+   ],
+   [
+    "OTTA",
+    "How long, love?"
+   ],
+   [
+    "TEO",
+    "The phone says one hour."
+   ],
+   [
+    "BRISA",
+    "Everybody out! Through the Cloud Hold! Walk, do not run!"
+   ],
+   [
+    "MOIRA",
+    "You heard the captain. Shoes, children, cat."
+   ],
+   [
+    "SUVI",
+    "Your arms are shining."
+   ],
+   [
+    "TEO",
+    "That is so that people can find the door."
+   ],
+   [
+    "AGDA",
+    "I will go and tell the sail."
+   ],
+   [
+    "TEO",
+    "Go on. I always stand like this."
+   ]
+  ],
+  "ending": [
+   [
+    "ISAURA",
+    "Hello, Bri."
+   ],
+   [
+    "BRISA",
+    "You fell."
+   ],
+   [
+    "ISAURA",
+    "And you signed for it."
+   ],
+   [
+    "BRISA",
+    "They said it was a letter to you."
+   ],
+   [
+    "ISAURA",
+    "..."
+   ],
+   [
+    "ISAURA",
+    "That was the last of them. I counted too. He can let go now."
+   ],
+   [
+    "TEO",
+    "Everyone?"
+   ],
+   [
+    "OTTA",
+    "Everyone, love."
+   ],
+   [
+    "ENID",
+    "I left the lamp on."
+   ],
+   [
+    "SELMA",
+    "Six hundred and eleven. And the cat. And..."
+   ],
+   [
+    "SUVI",
+    "Mister Teo? When will you put it back?"
+   ],
+   [
+    "TEO",
+    "..."
+   ]
+  ],
+  "party_talk": [
+   "ILO: Somebody gave me a baby to carry. She did not ask me to sign for him.",
+   "ANSELM: They tell each other jokes on the bridge. I can hear their hearts. They tell them very well.",
+   "OTTA: Take the spoon, love. Leave the pot. No. Give me the pot."
+  ],
+  "stages": [
+   {
+    "n": 1,
+    "name": "Ten to Noon",
+    "kind": "clear",
+    "place": "The market under the Tilt, one morning after a feast. Chairs still stand in the street. Grey hoods move between them, each with a child on one arm.",
+    "goal": "Stop the strangers who have come aboard.",
+    "waves": [
+     {
+      "loosed_cutter": 4
+     },
+     {
+      "loosed_cutter": 4,
+      "luffling": 2
+     }
+    ],
+    "twist": "They stop in the middle of the fight, carry a child to the high side, come back and lift their shears again. Heroes never hit anybody who carries a child.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Let every child be carried up"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 Wick, and a question that nobody answers"
+   },
+   {
+    "n": 2,
+    "name": "Noon",
+    "kind": "run",
+    "place": "The Long Ladder down the outside of the hulls. White cloud below, and far down the black chain that the town calls the Luck.",
+    "goal": "Reach the chain before the strangers start to cut.",
+    "waves": [
+     {
+      "loosed_cutter": 3,
+      "headlong": 1
+     },
+     {
+      "loosed_cutter": 4
+     }
+    ],
+    "twist": "Shears ring below you. With each ring one rung of the ladder falls away behind you, so there is no way back up.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Never stand on a rung that falls"
+    ],
+    "reward": "3 sailcloth, 2 Wicks, and the sound of iron on iron"
+   },
+   {
+    "n": 3,
+    "name": "Four Minutes",
+    "kind": "mini",
+    "place": "A round platform on the chain itself. Each link is as big as a house. One link shines, clean and thin in the middle.",
+    "goal": "Beat the woman who guards the cut.",
+    "waves": [
+     {
+      "loosed_cutter": 4
+     }
+    ],
+    "twist": "She steps back more than she attacks, and she looks at her watch. She does not need to win. She needs four minutes.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Catch her three times while she looks at her watch"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and four minutes that you will not get back",
+    "enemy": "first_cut"
+   },
+   {
+    "n": 4,
+    "name": "Fifty-Eight Minutes",
+    "kind": "escort",
+    "place": "The steep street from the Low Decks. The town leans. People come out of their doors with a pan, a cat, a grandmother. They walk in pairs.",
+    "goal": "Bring the first two hundred people to the Cloud Hold.",
+    "waves": [
+     {
+      "headlong": 2,
+      "luffling": 3
+     },
+     {
+      "mind_your_head": 1,
+      "luffling": 4
+     }
+    ],
+    "twist": "Teo has to stay, so another hero walks in his place. The lufflings are afraid and cling to your coats. They make you slow, and that is all right.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Reach the hold with three lufflings on your coat"
+    ],
+    "reward": "3 sailcloth, 2 Floats, and a number on the wall: 214 of 611"
+   },
+   {
+    "n": 5,
+    "name": "Forty-Four Minutes",
+    "kind": "gather",
+    "place": "The lanes of the Low Decks, empty now. Doors stand open. A kettle boils in one of the houses, and nobody takes it off.",
+    "goal": "Find six people who went back for something.",
+    "waves": [
+     {
+      "dampling": 4
+     },
+     {
+      "keelover": 2,
+      "dampling": 3
+     }
+    ],
+    "twist": "Each of them holds one thing: a wedding hat, a wall clock, a jar of buttons. You cannot make them drop it. Help to carry it.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Carry all six things too"
+    ],
+    "reward": "3 sailcloth, 3 Floats, and a jar with two hundred and six buttons"
+   },
+   {
+    "n": 6,
+    "name": "Thirty Minutes",
+    "kind": "mini",
+    "place": "The Cloud Hold, a huge dark belly of a ship, full of standing cloud. Six hundred people on one narrow plank. Something in the dark begins to shout.",
+    "goal": "Keep the people calm while an old shout tells them to run.",
+    "waves": [
+     {
+      "sayagain": 4
+     }
+    ],
+    "twist": "The shout makes people run, and people who run fall. Stand in front of the line and turn the front to the shout. Behind you, everybody walks slowly.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Nobody in the line begins to run"
+    ],
+    "reward": "Triple coins, 3 sailcloth, 1 storm glass, and a very quiet question",
+    "enemy": "save_yourselves"
+   },
+   {
+    "n": 7,
+    "name": "Nineteen Minutes",
+    "kind": "hold",
+    "place": "The last bridge, from the Cloud Hold to the high side. One end has torn out of the wood. A young man in a grey hood holds it with his hands.",
+    "goal": "Guard Mikkel and the bridge until everybody in the line has crossed.",
+    "waves": [
+     {
+      "sureglass": 2,
+      "luffling": 3
+     },
+     {
+      "headlong": 3,
+      "sayagain": 2
+     },
+     {
+      "luffling": 8
+     }
+    ],
+    "twist": "The number on the wall climbs with each person who crosses. It stops at 610. Emeric is number 610. He crosses with his eyes open.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "No enemy reaches Mikkel"
+    ],
+    "reward": "3 sailcloth, 3 Wicks, and one pair of small shoes too few"
+   },
+   {
+    "n": 8,
+    "name": "Nine Minutes",
+    "kind": "run",
+    "place": "The lowest deck, half in the cloud. A small girl lies on her stomach and looks through a gap in the boards. Her boat has slipped through it.",
+    "goal": "Carry Suvi from the lowest deck to the bridge.",
+    "waves": [
+     {
+      "luffling": 4,
+      "long_topman": 1
+     },
+     {
+      "mind_your_head": 1,
+      "headlong": 2
+     }
+    ],
+    "twist": "Suvi rides on the leader's back and points at good planks. Tap there. When a plank breaks, the Mainsail catches you. The third time it lifts you up, and lets go.",
+    "stars": [
+     "Clear the stage",
+     "Nobody falls",
+     "Step only where Suvi points"
+    ],
+    "reward": "3 sailcloth, 3 Wicks, and the right number of small shoes"
+   },
+   {
+    "n": 9,
+    "name": "One Hour",
+    "kind": "boss",
+    "place": "The stump of the Luck, a bare deck above the cloud. Teo stands at the back with the chain in both hands. Behind him people climb into boats.",
+    "goal": "Keep the Chainwright away from Teo until the last boat is full.",
+    "waves": [],
+    "twist": "A number climbs with each person in the boats. At 609 a tap on her still makes the team run to her. Brisa does not strike.",
+    "stars": [
+     "Stand until the count is full",
+     "Nobody falls",
+     "No chalk line reaches the boats"
+    ],
+    "reward": "The board shows one line: 611 of 611, and the cat. Double coins, 3 storm glass and 10 Wicks wait on the ship",
+    "enemy": "chainwright"
+   }
+  ],
+  "team_rule": "Before stage 4 the team screen opens once. Teo's place is empty, and one line asks: \"Who walks for Teo?\" The game suggests Anselm, or the strongest free hero if Anselm is already in the team. The player can take anybody else. Brisa, Otta, Ilo and Anselm are all aboard by now, so nobody has to walk with three, and a stage does not start with an empty place. The hero in Teo's place fights at Teo's level until the chapter ends, so no fight gets harder. If Teo had the gold star, Brisa gets it. Teo's picture stays on the rope, grey, with both hands on the chain and the minutes that are left. A tap on it gives one word: \"Busy.\" In stage 9 Brisa is always in the team. At 30% health all warnings stop, and the heroes stop hitting. Only a tap on the Chainwright goes on with the scene. If nobody taps for ten seconds, Brisa goes by herself. From stage 1 of chapter 16 Teo can be chosen again."
+ }
+]

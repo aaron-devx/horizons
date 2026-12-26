@@ -1,0 +1,6522 @@
+[
+ {
+  "id": "brisa",
+  "name": "Brisa Vantar",
+  "tier": "SSR",
+  "force": "Wind",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "Wind",
+   "text": "Every fourth hit gives her one Wind, three at most. Her next skill uses all of it and gets bigger and stronger."
+  },
+  "skills": [
+   {
+    "name": "Keel Cut",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One hard cut in front of her. It grows with every Wind that she holds.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rudder blade in one teal crescent cut"
+   },
+   {
+    "name": "Crosswind",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "A flat wind leaves the blade and runs down a long lane. It pushes enemies along.",
+    "shape": "line",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "flat gust that pushes pebbles down a lane"
+   },
+   {
+    "name": "Squall Step",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "She runs through a short line with the blade in front and gains one Wind. She can be hit on the way.",
+    "shape": "dash",
+    "factor": 1.1,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "boot print of wind behind a blade tip"
+   },
+   {
+    "name": "Sail Guard",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "She turns the blade flat and spreads a wall of wind. It stops shots, and each one gives her Wind.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round sail of wind that stops three bolts"
+   },
+   {
+    "name": "Undertow",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "The wind turns round her feet and pulls near enemies into one group.",
+    "shape": "circle",
+    "factor": 0.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "whirlpool that pulls stones and leaves together"
+   },
+   {
+    "name": "Broadside",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "Three heavy cuts in front, one after the other. They break an enemy's stance.",
+    "shape": "arc",
+    "factor": 2.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "three heavy slashes side by side"
+   },
+   {
+    "name": "Anchor Drop",
+    "kind": "hit",
+    "points": 3,
+    "wait": 13,
+    "text": "An anchor of wind falls slowly on a small spot. It hits very hard and stuns.",
+    "shape": "circle",
+    "factor": 3.4,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "anchor of wind that hits the ground"
+   },
+   {
+    "name": "High Tide",
+    "kind": "boost",
+    "points": 2,
+    "wait": 22,
+    "text": "Her coat fills like a sail. For a while she cuts faster, and each full combo gives extra Wind.",
+    "shape": "self",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "coat tail filled like a sail on a wave"
+   }
+  ],
+  "default": [
+   "Keel Cut",
+   "Undertow"
+  ],
+  "ultimate": {
+   "name": "Landfall",
+   "text": "The shadow of an island falls on a wide circle and hits three times. The third hit is the hardest.",
+   "factor": 10,
+   "icon": "floating island that falls through three rings"
+  }
+ },
+ {
+  "id": "teo",
+  "name": "Teo Ramos",
+  "tier": "SSR",
+  "force": "Storm",
+  "role": "Caller",
+  "arc": 1,
+  "trait": {
+   "name": "Charge",
+   "text": "His hits fill the phone. When it is full, his next skill costs one point less."
+  },
+  "skills": [
+   {
+    "name": "Screen Crack",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "A blue crack runs over the ground in a line. The first enemy is marked and takes more damage from everybody.",
+    "shape": "line",
+    "factor": 2.8,
+    "status": "cracked",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "blue crack that runs over dark ground"
+   },
+   {
+    "name": "Patch",
+    "kind": "heal",
+    "points": 2,
+    "wait": 10,
+    "text": "He throws a small blue square at the weakest friend. It covers the wound and heals.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 22,
+    "shield": 0,
+    "icon": "stitched square of light over a crack"
+   },
+   {
+    "name": "Dead Battery",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He pulls the power out of one enemy. Its blows get weak.",
+    "shape": "shot",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "battery with one last spark"
+   },
+   {
+    "name": "Airplane Mode",
+    "kind": "stop",
+    "points": 1,
+    "wait": 13,
+    "text": "Small enemies in a circle float up and can do nothing. Big ones become slow.",
+    "shape": "circle",
+    "factor": 0.6,
+    "status": "slow",
+    "dur": 2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "stones that float over a paper plane of light"
+   },
+   {
+    "name": "Safe Mode",
+    "kind": "shield",
+    "points": 3,
+    "wait": 22,
+    "text": "A dome of blue squares closes round him. Each friend inside gets a shield.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 15,
+    "icon": "dome of blue squares"
+   },
+   {
+    "name": "Signal Boost",
+    "kind": "boost",
+    "points": 2,
+    "wait": 18,
+    "text": "He sets down a small mast of light. Friends near it hit harder, and their skills come back sooner.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small mast of light with three waves"
+   },
+   {
+    "name": "Overclock",
+    "kind": "boost",
+    "points": 2,
+    "wait": 20,
+    "text": "He speeds up the friend who hits hardest. That friend attacks faster, and skills come back sooner.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "clock with hands of lightning"
+   },
+   {
+    "name": "Copy Paste",
+    "kind": "hit",
+    "points": 1,
+    "wait": 14,
+    "text": "He copies the last skill that a friend used, and a blue picture of it lands again. Thinner, but it works.",
+    "shape": "shot",
+    "factor": 0.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two equal tiles of light, the second one thin"
+   }
+  ],
+  "default": [
+   "Screen Crack",
+   "Patch"
+  ],
+  "ultimate": {
+   "name": "Factory Reset",
+   "text": "A blue ring runs out and hits everything once. Enemies lose what made them strong. All skills of the party are ready again.",
+   "factor": 8,
+   "icon": "phone that sends out a wide blue ring"
+  }
+ },
+ {
+  "id": "otta",
+  "name": "Otta Barrowe",
+  "tier": "SSR",
+  "force": "Ember",
+  "role": "Guard",
+  "arc": 1,
+  "trait": {
+   "name": "Heat",
+   "text": "The lid gets hot when she blocks for the team. A hot lid makes her next skill much stronger."
+  },
+  "skills": [
+   {
+    "name": "Lid Slam",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "She slams the lid into the enemies in front of her. It breaks their stance and turns shells over.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "copper pot lid that hits with sparks"
+   },
+   {
+    "name": "Dinner Bell",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "She beats the lid with the ladle. Enemies near her come for her, and their blows hurt her less.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ladle that strikes a hanging lid"
+   },
+   {
+    "name": "Hot Broth",
+    "kind": "heal",
+    "points": 3,
+    "wait": 14,
+    "text": "She pours a pool of broth on the ground. Friends who stand in it heal bit by bit.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 25,
+    "shield": 0,
+    "icon": "ladle that pours golden broth"
+   },
+   {
+    "name": "Big Pot",
+    "kind": "shield",
+    "points": 2,
+    "wait": 20,
+    "text": "A great pot of light turns over above her. It stops shots, and friends under it take less damage.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "upside-down pot of light like a roof"
+   },
+   {
+    "name": "Careful, Hot",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "She throws a full ladle at one enemy, far away. It burns, and the enemy turns to her.",
+    "shape": "shot",
+    "factor": 1.9,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one boiling splash from a ladle"
+   },
+   {
+    "name": "Clear the Table",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "One wide sweep with the lid. Everything in front of her slides away, and small enemies fall over.",
+    "shape": "arc",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wide copper sweep with flying plates"
+   },
+   {
+    "name": "Second Helping",
+    "kind": "heal",
+    "points": 3,
+    "wait": 16,
+    "text": "She hands the weakest friend a full bowl. If there is broth on the ground, everybody in it gets one too.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 18,
+    "shield": 0,
+    "icon": "two bowls, the second one full of light"
+   },
+   {
+    "name": "Nobody Eats Alone",
+    "kind": "shield",
+    "points": 3,
+    "wait": 24,
+    "text": "She plants the lid like a table. Each friend gets a shield, and she takes part of every blow for them.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 16,
+    "icon": "long table with a lid standing in the middle"
+   }
+  ],
+  "default": [
+   "Lid Slam",
+   "Hot Broth"
+  ],
+  "ultimate": {
+   "name": "Forty Bowls",
+   "text": "A long table of firelight runs across the field. It throws enemies aside and burns them. Each friend heals and gets a shield.",
+   "factor": 5,
+   "icon": "endless row of steaming bowls"
+  }
+ },
+ {
+  "id": "ilo",
+  "name": "Ilo Fenn",
+  "tier": "SSR",
+  "force": "Wind",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Kite",
+   "text": "His kite hangs over the enemy that the team attacks. His arrows hit harder in its shadow."
+  },
+  "skills": [
+   {
+    "name": "Let Out Line",
+    "kind": "boost",
+    "points": 1,
+    "wait": 8,
+    "text": "The kite flies to the thickest crowd of enemies. Its shadow stays there, and his arrows look for it.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "red kite above its round shadow"
+   },
+   {
+    "name": "Express",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One fast arrow at the first enemy. In the shadow it flies on and hits the next one too.",
+    "shape": "shot",
+    "factor": 2.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two fast white arrows with thread"
+   },
+   {
+    "name": "Return to Sender",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "An enemy is too close. The kite pulls him back, and his arrow pushes the enemy off. He can be hit on the way.",
+    "shape": "dash",
+    "factor": 1.3,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "arrow that turns back in a loop"
+   },
+   {
+    "name": "Bulk Mail",
+    "kind": "hit",
+    "points": 3,
+    "wait": 11,
+    "text": "A bundle of arrows opens in the air and rains on a circle.",
+    "shape": "circle",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bundle of arrows that opens into rain"
+   },
+   {
+    "name": "Nose Dive",
+    "kind": "stop",
+    "points": 1,
+    "wait": 13,
+    "text": "The kite dives and pulls small enemies with it, all into its own shadow.",
+    "shape": "circle",
+    "factor": 1.1,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "kite that dives with a tail of wind"
+   },
+   {
+    "name": "To the Door",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "An arrow flies round everybody else and finds the enemy with the least health.",
+    "shape": "shot",
+    "factor": 2.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "arrow that curves round three stones"
+   },
+   {
+    "name": "High Post",
+    "kind": "boost",
+    "points": 2,
+    "wait": 20,
+    "text": "The kite lifts him up. For a while he shoots faster, and his arrows fly over walls and shields. He can still be hit.",
+    "shape": "self",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "kite that lifts a bow above the clouds"
+   },
+   {
+    "name": "Open Letter",
+    "kind": "hit",
+    "points": 3,
+    "wait": 16,
+    "text": "He draws as far as the bow goes. One bright arrow goes through every enemy in a long line and cracks armour.",
+    "shape": "line",
+    "factor": 3.3,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one bright arrow through a row of shields"
+   }
+  ],
+  "default": [
+   "Express",
+   "Bulk Mail"
+  ],
+  "ultimate": {
+   "name": "Every Last Letter",
+   "text": "The kite's shadow covers the whole field. Each enemy gets its own arrow on a white thread. Then he pulls all the threads at once.",
+   "factor": 10,
+   "icon": "kite with a fan of white threads"
+  }
+ },
+ {
+  "id": "anselm",
+  "name": "Anselm Thole",
+  "tier": "SSR",
+  "force": "Storm",
+  "role": "Healer",
+  "arc": 3,
+  "trait": {
+   "name": "Clouds",
+   "text": "A small cloud comes by itself and hangs over the weakest friend. It heals a little, and his skills make it rain more."
+  },
+  "skills": [
+   {
+    "name": "Small Rain",
+    "kind": "heal",
+    "points": 2,
+    "wait": 9,
+    "text": "He hangs a cloud over the friend who needs it most. Friends in the rain heal bit by bit. Enemies in it are slow.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "slow",
+    "dur": 3,
+    "heal": 16,
+    "shield": 0,
+    "icon": "small round cloud with silver rain"
+   },
+   {
+    "name": "Struck Note",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He strikes the fork on the ground. A ring of sound hits enemies, and every cloud drops more rain.",
+    "shape": "ring",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tuning fork with a ring of sound"
+   },
+   {
+    "name": "From Above",
+    "kind": "stop",
+    "points": 2,
+    "wait": 10,
+    "text": "Lightning falls from each cloud on the nearest enemy and stuns it. With no cloud it falls from the fork.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "stun",
+    "dur": 0.8,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one lightning bolt from a small cloud"
+   },
+   {
+    "name": "Come Along",
+    "kind": "heal",
+    "points": 2,
+    "wait": 14,
+    "text": "All clouds move to the weakest friends and heal them when they arrive.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 8,
+    "shield": 0,
+    "icon": "three small clouds in a row"
+   },
+   {
+    "name": "Low Cloud",
+    "kind": "shield",
+    "points": 3,
+    "wait": 17,
+    "text": "One cloud sinks to the ground. Shots get lost in the mist, and friends inside get a shield.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 14,
+    "icon": "cloud on the ground with arrows stuck in it"
+   },
+   {
+    "name": "Where Water Goes",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "The rain runs together on the ground. It pulls enemies into the middle and slows them.",
+    "shape": "circle",
+    "factor": 1.2,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "water that runs together into a funnel"
+   },
+   {
+    "name": "Thunder Comes Later",
+    "kind": "stop",
+    "points": 3,
+    "wait": 18,
+    "text": "A flash, and nothing happens. He counts. Then the thunder lands on a wide circle, very hard, and stuns.",
+    "shape": "circle",
+    "factor": 2.6,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "white flash behind a dark cloud"
+   },
+   {
+    "name": "Wash It Off",
+    "kind": "heal",
+    "points": 3,
+    "wait": 24,
+    "text": "One hard shower falls on the whole party. It heals them and takes slow, weak and burn away.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 18,
+    "shield": 0,
+    "icon": "heavy shower that washes a stone clean"
+   }
+  ],
+  "default": [
+   "Small Rain",
+   "Struck Note"
+  ],
+  "ultimate": {
+   "name": "Breathe Out",
+   "text": "The whole sky takes a breath and lets it go. Soft rain heals the party and keeps falling. Quiet lightning stuns every enemy.",
+   "factor": 4,
+   "icon": "sky with one round clearing"
+  }
+ },
+ {
+  "id": "marit",
+  "name": "Marit Ringrose",
+  "tier": "SSR",
+  "force": "Echo",
+  "role": "Caller",
+  "arc": 1,
+  "trait": {
+   "name": "Backstroke",
+   "text": "A bell always swings back. Each of her skills acts once more, a moment later, at half strength."
+  },
+  "skills": [
+   {
+    "name": "Big Pull",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "She hangs her whole weight on the rope. A ring of sound rolls out from her and hits every enemy it passes.",
+    "shape": "ring",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "thick bell rope with a rose wool grip"
+   },
+   {
+    "name": "Boots First",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "She swings across the field in a long line, both boots in front, and knocks down everyone she meets.",
+    "shape": "dash",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two boots at the end of a rope"
+   },
+   {
+    "name": "Count Them In",
+    "kind": "heal",
+    "points": 3,
+    "wait": 17,
+    "text": "One stroke for each friend, by name. The whole party heals and hits harder for a while.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 14,
+    "shield": 0,
+    "icon": "four small golden bells"
+   },
+   {
+    "name": "Who Is Missing",
+    "kind": "shield",
+    "points": 2,
+    "wait": 18,
+    "text": "The rope drops beside the weakest friend. One pull wraps them in a shield, and their skills come back sooner.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 12,
+    "icon": "rope wound round a warm light"
+   }
+  ],
+  "default": [
+   "Big Pull",
+   "Count Them In"
+  ],
+  "ultimate": {
+   "name": "Everybody Home",
+   "text": "The great bell of Lowbell swings over the whole field, there and back. Both strokes hit every enemy, heal the party and make it stronger.",
+   "factor": 6,
+   "icon": "giant bell over rooftops"
+  }
+ },
+ {
+  "id": "lemuel",
+  "name": "Lemuel Hasp",
+  "tier": "SR",
+  "force": "Echo",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "Good Manners",
+   "text": "He always knocks three times. Every third hit on the same enemy is far stronger."
+  },
+  "skills": [
+   {
+    "name": "Anybody In",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "Two light taps and one huge blow on the enemy in front of him. The huge one cracks armour.",
+    "shape": "arc",
+    "factor": 2.6,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round head of a battering ram"
+   },
+   {
+    "name": "Foot in the Door",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He steps in behind the ram, very politely, and pushes a whole line of enemies back.",
+    "shape": "dash",
+    "factor": 1.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "boot in the gap of a door"
+   },
+   {
+    "name": "Knock Downstairs",
+    "kind": "stop",
+    "points": 3,
+    "wait": 13,
+    "text": "He knocks on the floor. The sound runs ahead of him and bangs up under everyone in the line.",
+    "shape": "line",
+    "factor": 1.8,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "door knocker with cracks in the floor"
+   }
+  ],
+  "default": [
+   "Anybody In",
+   "Foot in the Door"
+  ],
+  "ultimate": {
+   "name": "Down Comes the Door",
+   "text": "Two giant knocks shake the field, quite gently. The third drops a front door as big as a house on the enemies before him.",
+   "factor": 8,
+   "icon": "huge front door that falls"
+  }
+ },
+ {
+  "id": "ondra",
+  "name": "Ondra Carvel",
+  "tier": "SR",
+  "force": "Echo",
+  "role": "Shooter",
+  "arc": 3,
+  "trait": {
+   "name": "Full Horn",
+   "text": "Each enemy attack nearby fills the listening horn. The fuller it is, the harder the next skill hits."
+  },
+  "skills": [
+   {
+    "name": "Bad Plank",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "A thin beam of creaking goes through every enemy in a long line and cracks their armour.",
+    "shape": "line",
+    "factor": 2.3,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "creaking plank split by a beam"
+   },
+   {
+    "name": "Drink the Noise",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "One horn swallows all the noise nearby. Enemies in the circle lose their breath and grow weak.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "brass horn that swallows sound waves"
+   },
+   {
+    "name": "Old Ship Turning",
+    "kind": "hit",
+    "points": 3,
+    "wait": 15,
+    "text": "A slow ball of sound rolls forward. It grows with each enemy it touches and bursts at the end.",
+    "shape": "shot",
+    "factor": 2.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ball of sound with ship ribs inside"
+   }
+  ],
+  "default": [
+   "Bad Plank",
+   "Drink the Noise"
+  ],
+  "ultimate": {
+   "name": "Sixty Hulls",
+   "text": "Every wreck of the Drowned Fleet groans at once. One horn drinks it in, the other sends it across the whole field in a wide beam.",
+   "factor": 8,
+   "icon": "row of wrecks before one wide beam"
+  }
+ },
+ {
+  "id": "magda",
+  "name": "Magda Stope",
+  "tier": "SR",
+  "force": "Echo",
+  "role": "Healer",
+  "arc": 4,
+  "trait": {
+   "name": "Through Rock",
+   "text": "The farther away a friend is, the more her knocks heal. Close up she gets shy."
+  },
+  "skills": [
+   {
+    "name": "We Hear You",
+    "kind": "heal",
+    "points": 2,
+    "wait": 8,
+    "text": "She knocks on the ground. The friend who is farthest away feels it and heals in three beats.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 15,
+    "shield": 0,
+    "icon": "small lamp above three rings in the ground"
+   },
+   {
+    "name": "Keep Knocking",
+    "kind": "heal",
+    "points": 2,
+    "wait": 17,
+    "text": "She stands the stretcher up. While it knocks by itself, friends inside the circle heal bit by bit.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 14,
+    "shield": 0,
+    "icon": "stretcher that stands upright"
+   },
+   {
+    "name": "Make Way",
+    "kind": "stop",
+    "points": 2,
+    "wait": 10,
+    "text": "The stretcher swings round flat and wide. It pushes back everyone in front of her and leaves them weak.",
+    "shape": "arc",
+    "factor": 1.7,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "stretcher in a wide flat swing"
+   }
+  ],
+  "default": [
+   "We Hear You",
+   "Make Way"
+  ],
+  "ultimate": {
+   "name": "The Cage Comes Up",
+   "text": "The ground knocks back. A lift cage of lamplight rises round each friend, heals them deeply and shakes every enemy off its feet.",
+   "factor": 3,
+   "icon": "lift cage made of lamplight"
+  }
+ },
+ {
+  "id": "minnow",
+  "name": "Minnow Cobb",
+  "tier": "SR",
+  "force": "Echo",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Good Neighbours",
+   "text": "Stacks that hear each other whistle louder. With two or three standing, each one helps more."
+  },
+  "skills": [
+   {
+    "name": "Skipping Stone",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "A flat stone skips from enemy to enemy and whistles louder with every bounce.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "flat stone that skips over light rings"
+   },
+   {
+    "name": "New Neighbour",
+    "kind": "boost",
+    "points": 1,
+    "wait": 11,
+    "text": "She sets down a stack of holed stones. While it whistles, friends close to it hit harder.",
+    "shape": "summon",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small stack of holed stones"
+   },
+   {
+    "name": "Tidy Up",
+    "kind": "shield",
+    "points": 3,
+    "wait": 18,
+    "text": "All her stacks fall over at once, on purpose. The stones slow the enemies near them and shield the friends.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 9,
+    "icon": "stone stack that falls over"
+   }
+  ],
+  "default": [
+   "New Neighbour",
+   "Tidy Up"
+  ],
+  "ultimate": {
+   "name": "Night of Whistles",
+   "text": "Tall stone stacks rise in a ring round the field. Their whistle hits enemies again and again, and friends inside grow much stronger.",
+   "factor": 5,
+   "icon": "ring of tall stone stacks at night"
+  }
+ },
+ {
+  "id": "lucinda",
+  "name": "Lucinda Lott",
+  "tier": "SR",
+  "force": "Echo",
+  "role": "Caller",
+  "arc": 2,
+  "trait": {
+   "name": "Commission",
+   "text": "When an enemy with a tag falls, the whole party hits harder for a while."
+  },
+  "skills": [
+   {
+    "name": "What Am I Offered",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "A price tag flies out and sticks to one enemy. Each hit by the party raises the price and the damage.",
+    "shape": "shot",
+    "factor": 1.6,
+    "status": "cracked",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "price tag on a red string"
+   },
+   {
+    "name": "Sold",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "The gavel comes down on the enemy with the tag. The higher the price, the harder it falls.",
+    "shape": "shot",
+    "factor": 2.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wooden gavel that comes down"
+   },
+   {
+    "name": "Everybody Is Bidding",
+    "kind": "boost",
+    "points": 2,
+    "wait": 17,
+    "text": "Her patter rolls out in a circle. Enemies lose their nerve and grow weak, and friends attack faster.",
+    "shape": "circle",
+    "factor": 0.9,
+    "status": "weak",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "circle of raised paddles"
+   }
+  ],
+  "default": [
+   "What Am I Offered",
+   "Everybody Is Bidding"
+  ],
+  "ultimate": {
+   "name": "Everything Must Go",
+   "text": "Price tags flutter down on every enemy. All hits by the party count as bids, and then one giant gavel closes the sale.",
+   "factor": 7,
+   "icon": "giant gavel in a rain of tags"
+  }
+ },
+ {
+  "id": "lennart",
+  "name": "Lennart Klang",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "Here They Come",
+   "text": "Each skill makes him run and hit faster for a while, as if all the miners were behind him."
+  },
+  "skills": [
+   {
+    "name": "Loud Triangle",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "He swings the whole triangle into everyone in front of him. It rings, and so do they.",
+    "shape": "arc",
+    "factor": 2.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ringing iron triangle"
+   },
+   {
+    "name": "Front of the Queue",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "He runs for his life in a straight line and bowls over every enemy in the way.",
+    "shape": "dash",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "triangle that races through dust"
+   },
+   {
+    "name": "Three Corners",
+    "kind": "hit",
+    "points": 2,
+    "wait": 13,
+    "text": "He spins with the triangle. Each corner hits everyone near him in turn, and their knees go weak.",
+    "shape": "circle",
+    "factor": 1.5,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "spinning triangle with three bright corners"
+   }
+  ],
+  "default": [
+   "Loud Triangle",
+   "Front of the Queue"
+  ]
+ },
+ {
+  "id": "oatie",
+  "name": "Oatie Nudge",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Striker",
+  "arc": 5,
+  "trait": {
+   "name": "Hollow Boom",
+   "text": "An enemy pushed into another enemy or a wall takes extra damage."
+  },
+  "skills": [
+   {
+    "name": "Little Bump",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "The rope ball shoves the enemies in front of her into the ones behind. Everybody takes the hit.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "big rope ball that hits a stone"
+   },
+   {
+    "name": "Make Some Room",
+    "kind": "stop",
+    "points": 1,
+    "wait": 10,
+    "text": "She runs behind the ball and pushes everyone in her way to the end of the line.",
+    "shape": "dash",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rope ball that rolls and pushes stones"
+   },
+   {
+    "name": "Isle Stopper",
+    "kind": "stop",
+    "points": 3,
+    "wait": 15,
+    "text": "She drops the ball, and the ground booms like a hollow isle. Enemies near her are stunned.",
+    "shape": "circle",
+    "factor": 1.5,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rope ball in a crater with a boom ring"
+   }
+  ],
+  "default": [
+   "Little Bump",
+   "Isle Stopper"
+  ]
+ },
+ {
+  "id": "matti",
+  "name": "Matti Skerry",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Shooter",
+  "arc": 3,
+  "trait": {
+   "name": "More Cord",
+   "text": "The longer he attacks without a break, the farther the board reaches."
+  },
+  "skills": [
+   {
+    "name": "Shoo",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "The board flies out on its cord, hits one far enemy hard and snaps back into his hand.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "carved board on its cord"
+   },
+   {
+    "name": "Low Roar",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "He whirls the board until it roars. Enemies around him duck and grow weak.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "board that whirls in a circle"
+   },
+   {
+    "name": "One Fish",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "He throws one fish at the enemies. Every gull in the sky wants that fish.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "silver fish with gull shadows"
+   }
+  ],
+  "default": [
+   "Shoo",
+   "Low Roar"
+  ]
+ },
+ {
+  "id": "ogden",
+  "name": "Ogden Birkett",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Guard",
+  "arc": 2,
+  "trait": {
+   "name": "Hollow Wood",
+   "text": "Each blow on the trunk makes it hum louder. The hum makes his next shout reach farther."
+  },
+  "skills": [
+   {
+    "name": "Get Behind Me",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "He shouts and stands the trunk up. It stops shots, and friends behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 12,
+    "icon": "hollow tree trunk like a wall"
+   },
+   {
+    "name": "Oi",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "One shout through the hollow trunk. Enemies near him forget the others, turn on him and grow weak.",
+    "shape": "circle",
+    "factor": 0.8,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "sound blast out of a hollow log"
+   },
+   {
+    "name": "Tree Coming Down",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "A tall white tree falls where he points. Everyone in the line is hit and stunned.",
+    "shape": "line",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tall white tree that falls"
+   }
+  ],
+  "default": [
+   "Get Behind Me",
+   "Oi"
+  ]
+ },
+ {
+  "id": "lindy",
+  "name": "Lindy Peck",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Healer",
+  "arc": 1,
+  "trait": {
+   "name": "Early Round",
+   "text": "All her skills are ready when a fight begins, and her first kick heals more."
+  },
+  "skills": [
+   {
+    "name": "Wake Up, Love",
+    "kind": "heal",
+    "points": 1,
+    "wait": 7,
+    "text": "The boot flies out on its line and kicks the most tired friend. It stings. Then it heals.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "boot on a fishing line"
+   },
+   {
+    "name": "Both Sides of the Street",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "The boot swings round in a wide curve. Enemies stumble and slow down, friends in the way heal a little.",
+    "shape": "arc",
+    "factor": 1.2,
+    "status": "slow",
+    "dur": 3,
+    "heal": 8,
+    "shield": 0,
+    "icon": "boot in a wide swing past two windows"
+   },
+   {
+    "name": "Four in the Morning",
+    "kind": "heal",
+    "points": 3,
+    "wait": 20,
+    "text": "The boot knocks on the ground. The whole party wakes up, heals and moves faster for a while.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 10,
+    "shield": 0,
+    "icon": "boot that knocks under a thin moon"
+   }
+  ],
+  "default": [
+   "Wake Up, Love",
+   "Both Sides of the Street"
+  ]
+ },
+ {
+  "id": "loden",
+  "name": "Loden Skirl",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Binder",
+  "arc": 4,
+  "trait": {
+   "name": "A Little Early",
+   "text": "Enemies with little health left stay slow and stunned for longer. They do look tired."
+  },
+  "skills": [
+   {
+    "name": "Out Pops the Pea",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He blows too hard. The iron pea shoots out, hits one enemy, bounces to the next and rolls back home.",
+    "shape": "shot",
+    "factor": 2.1,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron pea that shoots out of a whistle"
+   },
+   {
+    "name": "Tools Down",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "One long blast. Enemies all round him stop what they are doing, out of pure habit.",
+    "shape": "circle",
+    "factor": 0.9,
+    "status": "stun",
+    "dur": 1.4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "whistle over a dropped hammer"
+   },
+   {
+    "name": "Deep Breath",
+    "kind": "stop",
+    "points": 1,
+    "wait": 12,
+    "text": "First he has to breathe in. Enemies in front of him slide close and stand in one tired heap, too weak to argue.",
+    "shape": "arc",
+    "factor": 1.0,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "whistle that pulls in leaves"
+   }
+  ],
+  "default": [
+   "Out Pops the Pea",
+   "Tools Down"
+  ]
+ },
+ {
+  "id": "orso",
+  "name": "Orso Capstan",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Caller",
+  "arc": 3,
+  "trait": {
+   "name": "Many Hands",
+   "text": "Each friend who stands close to him makes the whole party hit a little harder."
+  },
+  "skills": [
+   {
+    "name": "Take the Strain",
+    "kind": "boost",
+    "points": 2,
+    "wait": 12,
+    "text": "He takes up the slack in an unseen rope. The next hit of every friend lands much harder.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tight glowing rope between two posts"
+   },
+   {
+    "name": "Haul",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "He says the word. An unseen rope drags a line of enemies to his feet, and friends beside him add their weight.",
+    "shape": "line",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rope that drags a row of stones"
+   },
+   {
+    "name": "Cut the Line",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "One long swing with the axe, straight down. It goes through armour and leaves it cracked.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "cracked",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "axe that cuts a thick rope"
+   }
+  ],
+  "default": [
+   "Take the Strain",
+   "Haul"
+  ]
+ },
+ {
+  "id": "oddly",
+  "name": "Oddly Thistle",
+  "tier": "S",
+  "force": "Echo",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Follow the Goat",
+   "text": "Friends do more damage to an enemy that a goat has just hit."
+  },
+  "skills": [
+   {
+    "name": "Good Goat",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "One goat jumps down, stays and butts enemies for a while. It likes knees.",
+    "shape": "summon",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "curled goat horns"
+   },
+   {
+    "name": "All Thirteen",
+    "kind": "hit",
+    "points": 2,
+    "wait": 15,
+    "text": "One whistle. The whole flock runs across the field in a line and over every enemy in the way.",
+    "shape": "line",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "row of hoof prints in dust"
+   },
+   {
+    "name": "Salt Tin",
+    "kind": "boost",
+    "points": 2,
+    "wait": 18,
+    "text": "Oddly shakes the salt tin. The party runs and attacks faster and heals a little. So do the goats.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 8,
+    "shield": 0,
+    "icon": "open salt tin with bright grains"
+   }
+  ],
+  "default": [
+   "Good Goat",
+   "Salt Tin"
+  ]
+ },
+ {
+  "id": "eldrid",
+  "name": "Eldrid Skarn",
+  "tier": "SSR",
+  "force": "Ember",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "Colour of Heat",
+   "text": "A new blade starts white. Each hit cools it: less fire in the cuts, more force when it breaks."
+  },
+  "skills": [
+   {
+    "name": "First Pour",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "She opens the mould and draws a new white-hot blade in a rising cut. All enemies in front burn.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "white-hot blade above an open mould"
+   },
+   {
+    "name": "Let It Break",
+    "kind": "hit",
+    "points": 3,
+    "wait": 14,
+    "text": "She breaks the blade on one enemy and cracks its armour. The darker the blade, the harder the hit.",
+    "shape": "arc",
+    "factor": 3.4,
+    "status": "cracked",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "dark blade that breaks into glowing pieces"
+   },
+   {
+    "name": "Floor Casting",
+    "kind": "hit",
+    "points": 3,
+    "wait": 11,
+    "text": "She drops the mould flat. Hot iron runs out of the hole and burns a long line in front of her.",
+    "shape": "line",
+    "factor": 2.6,
+    "status": "burn",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "straight river of hot iron"
+   },
+   {
+    "name": "Quench Cloud",
+    "kind": "stop",
+    "points": 2,
+    "wait": 16,
+    "text": "She drives the blade into wet sand. Steam bursts out around her and slows enemies.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "glowing blade in wet sand with steam"
+   }
+  ],
+  "default": [
+   "First Pour",
+   "Quench Cloud"
+  ],
+  "ultimate": {
+   "name": "Nothing Kept",
+   "text": "The mould opens like two doors. She draws a blade as long as a ship, cuts once across the field and lets it burst into burning rain.",
+   "factor": 11,
+   "icon": "huge blade that bursts into burning rain"
+  }
+ },
+ {
+  "id": "clement",
+  "name": "Clement Fairlead",
+  "tier": "SR",
+  "force": "Ember",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "Warm Track",
+   "text": "On his own hot track he walks faster and hits harder. The track cools after a short time."
+  },
+  "skills": [
+   {
+    "name": "Flat Calm",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "He jumps on the iron and rides it forward. It leaves a smooth hot track, and enemies on it burn.",
+    "shape": "dash",
+    "factor": 1.8,
+    "status": "burn",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "flat iron on a smooth hot track"
+   },
+   {
+    "name": "Press the Fold",
+    "kind": "hit",
+    "points": 3,
+    "wait": 11,
+    "text": "He tips the iron up on its heel and lets it fall on one enemy. Its armour cracks.",
+    "shape": "arc",
+    "factor": 2.8,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron tipped on its heel"
+   },
+   {
+    "name": "Loft Steam",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "He stamps on the iron. A ring of steam pushes small enemies back and slows all of them.",
+    "shape": "ring",
+    "factor": 1.4,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ring of steam round an iron"
+   }
+  ],
+  "default": [
+   "Flat Calm",
+   "Loft Steam"
+  ],
+  "ultimate": {
+   "name": "Not One Crease",
+   "text": "A storm sail drops over the field and covers every enemy. He irons it from end to end, with all of them still under it.",
+   "factor": 8,
+   "icon": "storm sail pressed by a giant iron"
+  }
+ },
+ {
+  "id": "elba",
+  "name": "Elba Dunnage",
+  "tier": "SR",
+  "force": "Ember",
+  "role": "Shooter",
+  "arc": 3,
+  "trait": {
+   "name": "Short, Short, Long",
+   "text": "After two short flashes, her next long one is wider and hotter."
+  },
+  "skills": [
+   {
+    "name": "Long Flash",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "She holds the shutters open. A hot beam crosses the field and burns all enemies in its line.",
+    "shape": "line",
+    "factor": 2.0,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "signal lamp with one long beam"
+   },
+   {
+    "name": "Short Words",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "She clacks the shutters. Three quick sparks of light fly out, each at the nearest enemy.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "three short flashes"
+   },
+   {
+    "name": "Your Move",
+    "kind": "hit",
+    "points": 3,
+    "wait": 13,
+    "text": "She marks one enemy with a spot of light and waits. When it moves, the light bursts.",
+    "shape": "shot",
+    "factor": 2.8,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burning spot of light in a ring"
+   }
+  ],
+  "default": [
+   "Long Flash",
+   "Short Words"
+  ],
+  "ultimate": {
+   "name": "The Fleet Answers",
+   "text": "She sends one long flash into the dark. Every lamp of the Fleet answers, and all the beams meet on one circle until it glows.",
+   "factor": 7.5,
+   "icon": "many beams that meet in one point"
+  }
+ },
+ {
+  "id": "henning",
+  "name": "Henning Grate",
+  "tier": "SR",
+  "force": "Ember",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "Small Hammer, Big Hammer",
+   "text": "Each hit by a friend makes his next blow stronger, up to four times."
+  },
+  "skills": [
+   {
+    "name": "Tap and Answer",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "He hits the enemy that a friend hit last. If the two blows come close together, his is much harder.",
+    "shape": "arc",
+    "factor": 2.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small hammer and big anvil, two sparks"
+   },
+   {
+    "name": "Horn First",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "He runs with the point of the anvil in front. It pushes enemies back and cracks their armour.",
+    "shape": "dash",
+    "factor": 2.0,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "point of an anvil that breaks a plate"
+   },
+   {
+    "name": "Red Scale",
+    "kind": "hit",
+    "points": 2,
+    "wait": 15,
+    "text": "The anvil lands flat. Red flakes of iron fly out in a circle and set enemies on fire.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "burn",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "anvil with a circle of red flakes"
+   }
+  ],
+  "default": [
+   "Tap and Answer",
+   "Horn First"
+  ],
+  "ultimate": {
+   "name": "My Own Idea",
+   "text": "Nobody taps. He thinks for one long breath, picks the place himself and brings the anvil down. A wave of red iron rolls out.",
+   "factor": 8,
+   "icon": "anvil on a wave of red iron"
+  }
+ },
+ {
+  "id": "hollis",
+  "name": "Hollis Pottle",
+  "tier": "SR",
+  "force": "Ember",
+  "role": "Healer",
+  "arc": 5,
+  "trait": {
+   "name": "Steady Head",
+   "text": "Hits do not push him back. While he stands still, his heals are stronger."
+  },
+  "skills": [
+   {
+    "name": "One Spoonful",
+    "kind": "heal",
+    "points": 1,
+    "wait": 8,
+    "text": "He holds out a spoon of warm honey. The weakest friend heals at once.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 14,
+    "shield": 0,
+    "icon": "spoon with a thread of honey"
+   },
+   {
+    "name": "Warm Smoke",
+    "kind": "heal",
+    "points": 3,
+    "wait": 18,
+    "text": "He puffs out a low cloud. Friends in it heal bit by bit. Enemies in it grow drowsy and hit softer.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 16,
+    "shield": 0,
+    "icon": "bee smoker with a soft cloud"
+   },
+   {
+    "name": "Do Not Wave Your Arms",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "He points. The bees fly out with sparks on their feet, sting one enemy and come home.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "swarm of bees with sparks"
+   }
+  ],
+  "default": [
+   "One Spoonful",
+   "Do Not Wave Your Arms"
+  ],
+  "ultimate": {
+   "name": "Forty Thousand Lamps",
+   "text": "He lifts the hive like a hat. Every bee flies out with a small light. Friends heal and get a shield. Enemies are stung by sparks.",
+   "factor": 3,
+   "icon": "open hive with a cloud of small lights"
+  }
+ },
+ {
+  "id": "ellery",
+  "name": "Ellery Dimmock",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "Not the Hat",
+   "text": "Each fire that he puts out makes his next hit stronger. The candle on his hat stays lit."
+  },
+  "skills": [
+   {
+    "name": "Put It Out",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "He claps the cone on one enemy. If it burns, the fire goes out and does all its damage at once.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "brass cone over a flame"
+   },
+   {
+    "name": "Closing Time",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "He sweeps the pole all the way round. Enemies near him are pushed back and lose their nerve.",
+    "shape": "circle",
+    "factor": 1.4,
+    "status": "weak",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "long candle pole in a round sweep"
+   },
+   {
+    "name": "Last Candle",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He throws a lit candle end at one enemy. It burns, and he feels better.",
+    "shape": "shot",
+    "factor": 1.4,
+    "status": "burn",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burning candle end in the air"
+   }
+  ],
+  "default": [
+   "Put It Out",
+   "Closing Time"
+  ]
+ },
+ {
+  "id": "comfrey",
+  "name": "Comfrey Mossop",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Striker",
+  "arc": 5,
+  "trait": {
+   "name": "Never Out",
+   "text": "An enemy that she set on fire keeps burning as long as she stands near it."
+  },
+  "skills": [
+   {
+    "name": "Eleven Years",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "She drives the spade in and turns it slowly. The enemy starts to smoulder from inside.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "burn",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "spade in smouldering peat"
+   },
+   {
+    "name": "Cut a Trench",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "She cuts a long smoking trench in the ground. Enemies who step in it are slow.",
+    "shape": "line",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "long smoking trench"
+   },
+   {
+    "name": "And Another Thing",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "She throws a burning peat brick at one enemy. It hits harder if that enemy hurt her before.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burning peat brick"
+   }
+  ],
+  "default": [
+   "Eleven Years",
+   "Cut a Trench"
+  ]
+ },
+ {
+  "id": "hepsie",
+  "name": "Hepsie Marram",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Shooter",
+  "arc": 1,
+  "trait": {
+   "name": "Wait for It",
+   "text": "The longer a chestnut lies on the ground, the harder it bursts."
+  },
+  "skills": [
+   {
+    "name": "Not Ready Yet",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "She slings a handful of chestnuts on the ground. They pop when an enemy steps close.",
+    "shape": "zone",
+    "factor": 1.4,
+    "status": "burn",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "chestnuts that pop"
+   },
+   {
+    "name": "Paper Bag",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "She throws a hot bag at one enemy. The bag shakes, swells and bursts in its face.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hot paper bag, almost bursting"
+   },
+   {
+    "name": "Shut the Stall",
+    "kind": "shield",
+    "points": 2,
+    "wait": 17,
+    "text": "She opens the umbrella towards the enemy. It stops shots, and a hot gust pushes enemies off.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "big open umbrella with hot wind"
+   }
+  ],
+  "default": [
+   "Paper Bag",
+   "Shut the Stall"
+  ]
+ },
+ {
+  "id": "corrie",
+  "name": "Corrie Passmore",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Shooter",
+  "arc": 4,
+  "trait": {
+   "name": "Good Arm",
+   "text": "The farther away an enemy stands, the harder her throws land."
+  },
+  "skills": [
+   {
+    "name": "Over the Wall",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "She throws slag over the first enemies. It drops on one that stands far behind them and burns it.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "burn",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "slag that flies over a wall"
+   },
+   {
+    "name": "Hot Gravel",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "She scatters hot gravel in a long line. Enemies who walk on it hop and slow down.",
+    "shape": "line",
+    "factor": 1.4,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "path of glowing gravel"
+   },
+   {
+    "name": "End of Shift",
+    "kind": "hit",
+    "points": 2,
+    "wait": 16,
+    "text": "She scrapes the scoop empty and throws one huge lump. It bursts in a circle and cracks armour.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "cracked",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one huge lump of slag that bursts"
+   }
+  ],
+  "default": [
+   "Over the Wall",
+   "Hot Gravel"
+  ]
+ },
+ {
+  "id": "conrad",
+  "name": "Conrad Plumb",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Guard",
+  "arc": 3,
+  "trait": {
+   "name": "Well Baked",
+   "text": "Each hit bakes the clay a little harder. He takes less damage as the fight goes on."
+  },
+  "skills": [
+   {
+    "name": "Behind the Oven",
+    "kind": "shield",
+    "points": 3,
+    "wait": 16,
+    "text": "He sits down with a bump. Friends who huddle behind the round oven all get a shield.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 12,
+    "icon": "round clay oven"
+   },
+   {
+    "name": "It Is the Floor",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He stamps, and the ground tilts. Enemies in front slide, turn to him and hit softer.",
+    "shape": "arc",
+    "factor": 1.4,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tilting stone floor"
+   },
+   {
+    "name": "Hot Bricks",
+    "kind": "shield",
+    "points": 1,
+    "wait": 14,
+    "text": "He lays a curved wall of hot bricks. It stops shots, and enemies who touch it burn.",
+    "shape": "wall",
+    "factor": 0.8,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "curved wall of hot bricks"
+   }
+  ],
+  "default": [
+   "Behind the Oven",
+   "It Is the Floor"
+  ]
+ },
+ {
+  "id": "clancy",
+  "name": "Clancy Stepney",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Healer",
+  "arc": 2,
+  "trait": {
+   "name": "Four Feet",
+   "text": "Every fourth hit of his hammer also heals the weakest friend. A goat has four feet."
+  },
+  "skills": [
+   {
+    "name": "Easy Now",
+    "kind": "heal",
+    "points": 2,
+    "wait": 9,
+    "text": "He holds a warm goat shoe on the weakest friend's sore spot and clicks his tongue. It heals at once.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 14,
+    "shield": 0,
+    "icon": "warm horseshoe with a soft light"
+   },
+   {
+    "name": "Hold Still",
+    "kind": "stop",
+    "points": 2,
+    "wait": 10,
+    "text": "He hooks one enemy with the stool and knocks a hot shoe on its foot. It limps.",
+    "shape": "arc",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hot horseshoe and hammer"
+   },
+   {
+    "name": "Nose to Hoof",
+    "kind": "heal",
+    "points": 2,
+    "wait": 18,
+    "text": "He walks round his friends and checks each one from nose to hoof. All of them heal a little.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 8,
+    "shield": 0,
+    "icon": "four horseshoes in a row"
+   }
+  ],
+  "default": [
+   "Easy Now",
+   "Hold Still"
+  ]
+ },
+ {
+  "id": "emlyn",
+  "name": "Emlyn Marver",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Binder",
+  "arc": 3,
+  "trait": {
+   "name": "Hiccup",
+   "text": "Now and then a hiccup makes one extra bubble, which bursts on another enemy."
+  },
+  "skills": [
+   {
+    "name": "Glass Float",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "A red bubble closes round one small enemy and lifts it. Then the glass breaks and it falls hard.",
+    "shape": "shot",
+    "factor": 1.8,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "red glass ball that lifts a stone"
+   },
+   {
+    "name": "Glass Thread",
+    "kind": "stop",
+    "points": 1,
+    "wait": 13,
+    "text": "They spin hot glass thread over the ground. Enemies who cross it stick and slow down.",
+    "shape": "zone",
+    "factor": 0.8,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "net of hot glass threads"
+   },
+   {
+    "name": "Broken Float",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "They let one float drop. Splinters fly in a circle and crack the armour of near enemies.",
+    "shape": "circle",
+    "factor": 1.4,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "glass ball that bursts into splinters"
+   }
+  ],
+  "default": [
+   "Glass Thread",
+   "Broken Float"
+  ]
+ },
+ {
+  "id": "eppie",
+  "name": "Eppie Trickett",
+  "tier": "S",
+  "force": "Ember",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Nothing Sticks",
+   "text": "Friends near her wait less time before they can use a skill again."
+  },
+  "skills": [
+   {
+    "name": "One Drop Each",
+    "kind": "boost",
+    "points": 3,
+    "wait": 18,
+    "text": "She gives every friend one drop of lift oil. For a while they run light and swing faster.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "feather with one golden drop"
+   },
+   {
+    "name": "Where It Squeaks",
+    "kind": "boost",
+    "points": 2,
+    "wait": 12,
+    "text": "She oils the weapon of one friend. Its next hits set enemies on fire.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "oiled blade with a thin flame"
+   },
+   {
+    "name": "Oil and a Match",
+    "kind": "hit",
+    "points": 2,
+    "wait": 13,
+    "text": "She draws a line of oil with the feather and lights it. Enemies slide along it, then burn.",
+    "shape": "line",
+    "factor": 1.4,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burning line of oil"
+   }
+  ],
+  "default": [
+   "Where It Squeaks",
+   "Oil and a Match"
+  ]
+ },
+ {
+  "id": "ursel",
+  "name": "Ursel Hark",
+  "tier": "SSR",
+  "force": "Frost",
+  "role": "Binder",
+  "arc": 4,
+  "trait": {
+   "name": "Loaded Slope",
+   "text": "Each skill leaves snow on the ground. The third load slides and sweeps near enemies into one heap."
+  },
+  "skills": [
+   {
+    "name": "Soft Load",
+    "kind": "stop",
+    "points": 2,
+    "wait": 8,
+    "text": "Heavy snow drops on a circle. Enemies sink in to the waist and wade slowly.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "heavy snow that falls off a ledge"
+   },
+   {
+    "name": "Finger to the Lips",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "She hushes the field. A ring of silence spreads, and enemies inside it hit weaker.",
+    "shape": "ring",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "still ring in falling snow"
+   },
+   {
+    "name": "Wool and Bronze",
+    "kind": "stop",
+    "points": 3,
+    "wait": 10,
+    "text": "She swings the wrapped bell in front of her. One dull thud, and whoever it meets stands still.",
+    "shape": "arc",
+    "factor": 2.8,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bronze bell wrapped in wool"
+   },
+   {
+    "name": "Slide Line",
+    "kind": "hit",
+    "points": 3,
+    "wait": 13,
+    "text": "She stamps once. A narrow slide of snow runs forward and carries small enemies to its end.",
+    "shape": "line",
+    "factor": 2.3,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "narrow snow slide"
+   }
+  ],
+  "default": [
+   "Soft Load",
+   "Slide Line"
+  ],
+  "ultimate": {
+   "name": "Laughed Out Loud",
+   "text": "She laughs, once, with her whole body. The mountain answers. Snow buries a wide circle and holds every enemy in it.",
+   "factor": 9,
+   "icon": "mountain with a whole avalanche"
+  }
+ },
+ {
+  "id": "nevin",
+  "name": "Nevin Dapple",
+  "tier": "SSR",
+  "force": "Frost",
+  "role": "Shooter",
+  "arc": 5,
+  "trait": {
+   "name": "Gone by Supper",
+   "text": "Each beam melts the lens. Thinner ice shoots harder. When it is gone, he cuts a new one."
+  },
+  "skills": [
+   {
+    "name": "White Spot",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "A thin, hot beam crosses the field through the lens and sets one far enemy smoking.",
+    "shape": "shot",
+    "factor": 3.1,
+    "status": "burn",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round lens with a thin hot beam"
+   },
+   {
+    "name": "Cold Pane",
+    "kind": "boost",
+    "points": 2,
+    "wait": 15,
+    "text": "He stands a pane of ice between himself and the enemies. Each beam that goes through it splits into three.",
+    "shape": "summon",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ice pane that splits a beam in three"
+   },
+   {
+    "name": "Runaway Hoop",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "The hoop rolls out in a line and comes home. Frost in its track slows the enemies that it crossed.",
+    "shape": "line",
+    "factor": 2.2,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rolling hoop with a frost track"
+   },
+   {
+    "name": "Shake It Dry",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "He shakes the wet lens. The drops freeze in the air, fall on a circle as sleet and crack armour.",
+    "shape": "circle",
+    "factor": 2.0,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "frozen drops round a wet lens"
+   }
+  ],
+  "default": [
+   "White Spot",
+   "Cold Pane"
+  ],
+  "ultimate": {
+   "name": "All the Daylight",
+   "text": "The clouds open. He catches the whole sun in the hoop and draws one white line over the field. Then the lens breaks.",
+   "factor": 11,
+   "icon": "sun caught in a hoop"
+  }
+ },
+ {
+  "id": "una",
+  "name": "Una Kerf",
+  "tier": "SR",
+  "force": "Frost",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "Empty Handle",
+   "text": "When an ally stands at the far end of the saw, each pull cuts harder. She pretends not to notice."
+  },
+  "skills": [
+   {
+    "name": "There and Back",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "The saw runs out in a line and comes home. It cuts the enemies in its way on both trips.",
+    "shape": "line",
+    "factor": 2.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "long saw that races out"
+   },
+   {
+    "name": "Block Cut",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "She saws a round hole in the floor. Ice rises under the enemies in it, and they slip and slow down.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round hole sawn in ice"
+   },
+   {
+    "name": "Your Turn",
+    "kind": "hit",
+    "points": 2,
+    "wait": 13,
+    "text": "She throws the far handle over one enemy and pulls. It stumbles to her and hits weaker.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "saw handle on a line"
+   }
+  ],
+  "default": [
+   "There and Back",
+   "Block Cut"
+  ],
+  "ultimate": {
+   "name": "The Whole Pond",
+   "text": "She saws once round a wide circle. The floor breaks free like a block of ice, tips over and drops on the enemies.",
+   "factor": 8,
+   "icon": "round block of ice that tips over"
+  }
+ },
+ {
+  "id": "norbert",
+  "name": "Norbert Tarry",
+  "tier": "SR",
+  "force": "Frost",
+  "role": "Guard",
+  "arc": 3,
+  "trait": {
+   "name": "Eleven Layers",
+   "text": "Each hard blow takes a coat, not his health. With fewer coats he moves and strikes faster."
+  },
+  "skills": [
+   {
+    "name": "One for You",
+    "kind": "shield",
+    "points": 2,
+    "wait": 10,
+    "text": "He throws a coat over the weakest ally. It takes the next blows in their place.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 15,
+    "icon": "thick coat in the air"
+   },
+   {
+    "name": "Full Cloakroom",
+    "kind": "shield",
+    "points": 2,
+    "wait": 17,
+    "text": "He opens all his coats and takes near friends inside. Shots get lost in the cloth, and each friend gets a shield.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 9,
+    "icon": "open coat with arrows caught in it"
+   },
+   {
+    "name": "By the Collar",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "He hooks the enemies round him by the collar. They hit weaker and attack only him.",
+    "shape": "circle",
+    "factor": 1.3,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "coat hook with a collar"
+   }
+  ],
+  "default": [
+   "One for You",
+   "By the Collar"
+  ],
+  "ultimate": {
+   "name": "The Unclaimed",
+   "text": "The lost coats rise and stand round the party like a crowd. They take every blow, then fall on the enemies as snow.",
+   "factor": 4,
+   "icon": "ring of empty coats in the snow"
+  }
+ },
+ {
+  "id": "valda",
+  "name": "Valda Grist",
+  "tier": "SR",
+  "force": "Frost",
+  "role": "Binder",
+  "arc": 4,
+  "trait": {
+   "name": "It Was the Pipes",
+   "text": "Enemies that have slipped on her ice take more damage. She looks away and whistles."
+  },
+  "skills": [
+   {
+    "name": "Somebody Spilled",
+    "kind": "stop",
+    "points": 1,
+    "wait": 10,
+    "text": "She opens the tap. Water spreads and freezes. Enemies slide past their target. Friends skate over it.",
+    "shape": "zone",
+    "factor": 1.0,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "dripping tap over a frozen floor"
+   },
+   {
+    "name": "No Running",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "She rattles forty keys. Enemies in front of her stop at once, like children in a corridor.",
+    "shape": "arc",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 1.3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ring with many keys"
+   },
+   {
+    "name": "Burst Pipe",
+    "kind": "hit",
+    "points": 2,
+    "wait": 15,
+    "text": "Water bursts out of the ground in a row and freezes. The ice hurts, and then it blocks the way.",
+    "shape": "wall",
+    "factor": 1.9,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burst pipe with ice spikes"
+   }
+  ],
+  "default": [
+   "Somebody Spilled",
+   "Burst Pipe"
+  ],
+  "ultimate": {
+   "name": "No School Today",
+   "text": "Water covers the whole yard and freezes as smooth as glass. All the enemies slide to the middle and crash.",
+   "factor": 7,
+   "icon": "ice with tracks that meet in the middle"
+  }
+ },
+ {
+  "id": "nestor",
+  "name": "Nestor Lull",
+  "tier": "SR",
+  "force": "Frost",
+  "role": "Healer",
+  "arc": 3,
+  "trait": {
+   "name": "No More Cold Feet",
+   "text": "Friends whom he has just healed cannot be slowed, and they strike harder for a while."
+  },
+  "skills": [
+   {
+    "name": "Warm Side",
+    "kind": "heal",
+    "points": 2,
+    "wait": 9,
+    "text": "He slides the pan along a line. Steam rises round each friend there and closes their wounds.",
+    "shape": "line",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 14,
+    "shield": 0,
+    "icon": "long warming pan with steam"
+   },
+   {
+    "name": "Cold Side",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "He flips the pan. The packed snow on its back flattens the enemies in front and slows them.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "pan packed with snow"
+   },
+   {
+    "name": "A Stone for Your Pocket",
+    "kind": "heal",
+    "points": 3,
+    "wait": 16,
+    "text": "He drops a hot stone into the weakest friend's pocket. It heals them and softens the next blows.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 12,
+    "shield": 10,
+    "icon": "hot stone in a cloth pocket"
+   }
+  ],
+  "default": [
+   "Warm Side",
+   "Cold Side"
+  ],
+  "ultimate": {
+   "name": "Three Hundred Beds",
+   "text": "Hammocks of white steam catch the whole party, rock them once and heal them. The draught below slows all enemies.",
+   "factor": 2,
+   "icon": "hammocks of white steam"
+  }
+ },
+ {
+  "id": "noemi",
+  "name": "Noemi Brine",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "No Time to Chat",
+   "text": "The sooner she uses her next skill after the last one, the harder it hits. Ice does not wait."
+  },
+  "skills": [
+   {
+    "name": "Good Grip",
+    "kind": "stop",
+    "points": 2,
+    "wait": 9,
+    "text": "The tongs close on the enemy in front of her and hold it still for a moment.",
+    "shape": "arc",
+    "factor": 2.3,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ice tongs closed on a block"
+   },
+   {
+    "name": "Coming Through",
+    "kind": "stop",
+    "points": 1,
+    "wait": 8,
+    "text": "She charges up the lane behind a block of ice and knocks enemies to both sides.",
+    "shape": "dash",
+    "factor": 1.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "block of ice that slides fast"
+   },
+   {
+    "name": "Delivered",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "She drops the block. It breaks, and splinters fly in a circle and slow the enemies.",
+    "shape": "circle",
+    "factor": 1.5,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ice block that breaks on the ground"
+   }
+  ],
+  "default": [
+   "Coming Through",
+   "Delivered"
+  ]
+ },
+ {
+  "id": "udo",
+  "name": "Udo Tugg",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "One Good Set of Knees",
+   "text": "When Udo is badly hurt, Admiral growls, and both of them strike faster."
+  },
+  "skills": [
+   {
+    "name": "Last Long Hill",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "He slides down the lane on one runner and cuts with the other. Admiral's ears fly.",
+    "shape": "dash",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "sled runner on a snow slope"
+   },
+   {
+    "name": "Admiral Disagrees",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "The dog leans over Udo's shoulder and bites one enemy. It hits weaker after that.",
+    "shape": "arc",
+    "factor": 2.3,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bite mark in a frozen shield"
+   },
+   {
+    "name": "Dig Out",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "Man and dog dig like mad. A fan of snow flies up and slows the enemies in front.",
+    "shape": "arc",
+    "factor": 1.4,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "fan of snow behind paw prints"
+   }
+  ],
+  "default": [
+   "Last Long Hill",
+   "Dig Out"
+  ]
+ },
+ {
+  "id": "verity",
+  "name": "Verity Fathom",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Good Advice",
+   "text": "After her stone touches an enemy, an ally's next hit on it is harder. She tells them where to aim."
+  },
+  "skills": [
+   {
+    "name": "Long Slide",
+    "kind": "stop",
+    "points": 2,
+    "wait": 8,
+    "text": "A stone slides over the ground in a line. It pushes the enemies that it meets and slows them.",
+    "shape": "line",
+    "factor": 1.9,
+    "status": "slow",
+    "dur": 2.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "curling stone in a long slide"
+   },
+   {
+    "name": "Knock-On",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "A stone hits one far enemy, jumps to the next, and then to one more. She claps for each.",
+    "shape": "shot",
+    "factor": 2.1,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two curling stones that clash"
+   },
+   {
+    "name": "Thin Spot",
+    "kind": "hit",
+    "points": 2,
+    "wait": 14,
+    "text": "She drops a stone from high up. The ice breaks in a circle and cracks the armour of all who stand on it.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "stone that falls through cracked ice"
+   }
+  ],
+  "default": [
+   "Long Slide",
+   "Knock-On"
+  ]
+ },
+ {
+  "id": "nolly",
+  "name": "Nolly Stoop",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Guard",
+  "arc": 5,
+  "trait": {
+   "name": "Up Straight",
+   "text": "When a friend near him is badly hurt, he stands up to his full height. He blocks more and hits harder."
+  },
+  "skills": [
+   {
+    "name": "Snow Tunnel",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "He digs a low tunnel in one long line. Friends in it get a shield, and enemy shots stick in its roof.",
+    "shape": "line",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 11,
+    "icon": "snow tunnel with arrows in its roof"
+   },
+   {
+    "name": "Roof Load",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He tips his back. The whole roof of snow slides off on the enemies in front and slows them.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "roof with a load of sliding snow"
+   },
+   {
+    "name": "Low Ceiling",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "The edge of the board comes down on the enemy in front of him. Its armour cracks.",
+    "shape": "arc",
+    "factor": 2.1,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "edge of a snow board that comes down"
+   }
+  ],
+  "default": [
+   "Snow Tunnel",
+   "Roof Load"
+  ]
+ },
+ {
+  "id": "uli",
+  "name": "Uli Summerby",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Healer",
+  "arc": 1,
+  "trait": {
+   "name": "Smoked Fish Flavour",
+   "text": "Now and then a bowl is the bad flavour. It still heals, and the smell makes near enemies weak."
+  },
+  "skills": [
+   {
+    "name": "Two Scoops",
+    "kind": "heal",
+    "points": 1,
+    "wait": 8,
+    "text": "They toss a bowl of sweet ice to the weakest ally. It heals at once.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "bowl with two scoops of ice"
+   },
+   {
+    "name": "Eaten Too Fast",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "One huge spoon goes into an enemy's mouth. Its head hurts so much that it stands still.",
+    "shape": "shot",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 1.4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "giant spoon with a frost star"
+   },
+   {
+    "name": "Free Tasting",
+    "kind": "heal",
+    "points": 3,
+    "wait": 19,
+    "text": "They crank like mad. Small cups fly out in all directions and heal the whole party a little.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 9,
+    "shield": 0,
+    "icon": "many small cups in the air"
+   }
+  ],
+  "default": [
+   "Two Scoops",
+   "Eaten Too Fast"
+  ]
+ },
+ {
+  "id": "vernon",
+  "name": "Vernon Pickett",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Binder",
+  "arc": 2,
+  "trait": {
+   "name": "Never Lost Twice",
+   "text": "His small signs stay on the field for a while. Allies near a sign get their skills back sooner."
+  },
+  "skills": [
+   {
+    "name": "Straight Ahead",
+    "kind": "stop",
+    "points": 2,
+    "wait": 9,
+    "text": "The wooden hand points. Enemies in a line obey and trudge where it says, slowly, through deep snow.",
+    "shape": "line",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wooden hand that points, prints in snow"
+   },
+   {
+    "name": "You Are Here",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "He throws a small sign. It lands on one enemy's toes and pins it to the spot for a moment.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small sign stuck in the ground"
+   },
+   {
+    "name": "Wrong Turn",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "He swings the hand round. Enemies in front follow the finger, walk into each other, and their blows get weak.",
+    "shape": "arc",
+    "factor": 1.4,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "signpost with arms in all directions"
+   }
+  ],
+  "default": [
+   "Straight Ahead",
+   "You Are Here"
+  ]
+ },
+ {
+  "id": "vonny",
+  "name": "Vonny Stillwell",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Binder",
+  "arc": 5,
+  "trait": {
+   "name": "Deeper Still",
+   "text": "The longer she stays in one place, the deeper she drills, and the harder her next skill hits."
+  },
+  "skills": [
+   {
+    "name": "Cold Well",
+    "kind": "stop",
+    "points": 2,
+    "wait": 10,
+    "text": "She drills here, and a round hole opens under one far enemy. It drops in to the belt and climbs out slowly.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round hole in the ice with a drill"
+   },
+   {
+    "name": "Bucket Up",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "The bucket flies out on its rope, catches the farthest enemy in a line and drags it to her boots.",
+    "shape": "line",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bucket that flies on a rope"
+   },
+   {
+    "name": "First Water",
+    "kind": "shield",
+    "points": 3,
+    "wait": 16,
+    "text": "Water shoots up round her and freezes. The ring of ice shields her and slows the enemies that touch it.",
+    "shape": "ring",
+    "factor": 0.9,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 10,
+    "icon": "jet of water that freezes into a ring"
+   }
+  ],
+  "default": [
+   "Cold Well",
+   "Bucket Up"
+  ]
+ },
+ {
+  "id": "vikka",
+  "name": "Vikka Dunt",
+  "tier": "S",
+  "force": "Frost",
+  "role": "Caller",
+  "arc": 3,
+  "trait": {
+   "name": "On the Beat",
+   "text": "Each fourth hit of an ally falls on her beat and fills their ultimate gauge a little more."
+  },
+  "skills": [
+   {
+    "name": "Two, Three, Four",
+    "kind": "boost",
+    "points": 3,
+    "wait": 17,
+    "text": "She beats the ground with rammer and oak leg. The whole party strikes faster for a while.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rammer that beats three rings"
+   },
+   {
+    "name": "Flat Road",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "The rammer comes down. Enemies in a circle are pressed into the snow and walk slowly.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "rammer on flat snow"
+   },
+   {
+    "name": "Knock It Off Your Boots",
+    "kind": "shield",
+    "points": 2,
+    "wait": 20,
+    "text": "Everybody stamps once. The snow that flies up freezes into a thin shield for each of them.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 8,
+    "icon": "boot that stamps up a plate of ice"
+   }
+  ],
+  "default": [
+   "Two, Three, Four",
+   "Knock It Off Your Boots"
+  ]
+ },
+ {
+  "id": "tirza",
+  "name": "Tirza Wherry",
+  "tier": "SSR",
+  "force": "Ink",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "Wet Names",
+   "text": "Each combo end leaves a wet print on a foe, up to three. A skill soaks them up and hits harder."
+  },
+  "skills": [
+   {
+    "name": "Press Down",
+    "kind": "hit",
+    "points": 2,
+    "wait": 5,
+    "text": "She slams the blotter flat in front of her. It drinks the colour out of foes, and they hit weaker.",
+    "shape": "arc",
+    "factor": 2.4,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "half-moon blotter pressed flat"
+   },
+   {
+    "name": "Heel and Toe",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "She rocks the half moon along a short line. It hits once on the way out and once on the way back.",
+    "shape": "line",
+    "factor": 2.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "blotter with a double trail"
+   },
+   {
+    "name": "Show-Through",
+    "kind": "hit",
+    "points": 3,
+    "wait": 12,
+    "text": "She presses one foe. The blow comes out of its back, cracks its armour and runs on through all behind it.",
+    "shape": "line",
+    "factor": 3.0,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ink mark that goes through ten pages"
+   },
+   {
+    "name": "Thirsty Felt",
+    "kind": "shield",
+    "points": 2,
+    "wait": 16,
+    "text": "She stands behind the felt. It soaks up the next blows, and her next skill gives them back.",
+    "shape": "self",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 16,
+    "icon": "thick felt that drinks ink drops"
+   }
+  ],
+  "default": [
+   "Press Down",
+   "Thirsty Felt"
+  ],
+  "ultimate": {
+   "name": "The Right Way Round",
+   "text": "The long paper strip unrolls round a wide field. The struck names turn the right way round, and each one lands a blow of its own.",
+   "factor": 10.5,
+   "icon": "long paper strip in a circle"
+  }
+ },
+ {
+  "id": "jovita",
+  "name": "Jovita Stowe",
+  "tier": "SR",
+  "force": "Ink",
+  "role": "Striker",
+  "arc": 3,
+  "trait": {
+   "name": "Four Sides",
+   "text": "Each side of the crate prints another mark. A foe with two marks takes more damage from the whole party."
+  },
+  "skills": [
+   {
+    "name": "This Way Up",
+    "kind": "stop",
+    "points": 2,
+    "wait": 7,
+    "text": "The crate swings up under a foe, prints an arrow on it and turns it head over heels. It lies there for a moment.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "crate that stands on its head"
+   },
+   {
+    "name": "Fragile",
+    "kind": "hit",
+    "points": 3,
+    "wait": 11,
+    "text": "She sets the crate down hard on one foe. The foe is now marked as fragile, and its armour cracks.",
+    "shape": "arc",
+    "factor": 2.7,
+    "status": "cracked",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "crate that lands on one corner"
+   },
+   {
+    "name": "Bad Stacking",
+    "kind": "hit",
+    "points": 2,
+    "wait": 14,
+    "text": "She stamps the deck. Crates drawn in ink fall in a circle round her and leave foes weak.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "leaning tower of ink crates"
+   }
+  ],
+  "default": [
+   "This Way Up",
+   "Bad Stacking"
+  ],
+  "ultimate": {
+   "name": "Full Cargo",
+   "text": "She throws the crate up out of sight. A whole ship's load comes down in its place and lands on the foes, row after row.",
+   "factor": 8,
+   "icon": "ship's load that falls from the sky"
+  }
+ },
+ {
+  "id": "jessamy",
+  "name": "Jessamy Fallow",
+  "tier": "SR",
+  "force": "Ink",
+  "role": "Shooter",
+  "arc": 5,
+  "trait": {
+   "name": "True Distance",
+   "text": "A thin ink ring shows his best distance, and he likes to keep it. Foes on the ring take more damage."
+  },
+  "skills": [
+   {
+    "name": "Fix a Point",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "One long pin flies far. The foe it hits is marked on the map and hits weaker.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "long pin in a map"
+   },
+   {
+    "name": "Draw the Circle",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "He pins the ground far away. An ink line runs round the pin and cuts every foe that it crosses.",
+    "shape": "ring",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ink circle round a pin"
+   },
+   {
+    "name": "Shortest Way",
+    "kind": "hit",
+    "points": 3,
+    "wait": 14,
+    "text": "He folds the map in two and shoots. The pin goes straight through every foe between here and there.",
+    "shape": "line",
+    "factor": 2.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "folded map with a pin through it"
+   }
+  ],
+  "default": [
+   "Fix a Point",
+   "Draw the Circle"
+  ],
+  "ultimate": {
+   "name": "True Until Supper",
+   "text": "He draws the whole field in one breath. For one moment the map is right, and every foe on it gets a pin.",
+   "factor": 7.5,
+   "icon": "map full of pins"
+  }
+ },
+ {
+  "id": "prosper",
+  "name": "Prosper Pell",
+  "tier": "SR",
+  "force": "Ink",
+  "role": "Guard",
+  "arc": 2,
+  "trait": {
+   "name": "Not Your Turn Yet",
+   "text": "A foe that hits his counter must wait longer before its next attack."
+  },
+  "skills": [
+   {
+    "name": "Wrong Form",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "He stamps a foe on the forehead. Its next attacks are refused and land weaker.",
+    "shape": "arc",
+    "factor": 1.9,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "big stamp that comes down"
+   },
+   {
+    "name": "Form a Line",
+    "kind": "shield",
+    "points": 2,
+    "wait": 15,
+    "text": "All foes near him get a number and must wait for their turn. They attack only him, and he gets a shield.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 12,
+    "icon": "rope between two brass posts"
+   },
+   {
+    "name": "Window Closed",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "The shutter drops. A wide wall of brass bars stops shots, and friends behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 10,
+    "icon": "brass bars over a window"
+   }
+  ],
+  "default": [
+   "Wrong Form",
+   "Form a Line"
+  ],
+  "ultimate": {
+   "name": "Closed for Lunch",
+   "text": "The counter grows as wide as the street. The shutter falls on every foe, and all friends stand behind it with a strong shield.",
+   "factor": 5,
+   "icon": "shutter as wide as a street"
+  }
+ },
+ {
+  "id": "tekla",
+  "name": "Tekla Strake",
+  "tier": "SR",
+  "force": "Ink",
+  "role": "Binder",
+  "arc": 4,
+  "trait": {
+   "name": "One More Turn",
+   "text": "Each hit turns her screw. After a full combo her next skill pulls wider and holds longer."
+  },
+  "skills": [
+   {
+    "name": "Clap Shut",
+    "kind": "stop",
+    "points": 2,
+    "wait": 9,
+    "text": "The boards fly out to both sides and close. All foes between them are pushed into one tight row.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two book boards that close"
+   },
+   {
+    "name": "Sewn Together",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "She throws waxed thread through a few foes. When one of them is hit, the others feel it too.",
+    "shape": "shot",
+    "factor": 1.4,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "needle with waxed thread through paper"
+   },
+   {
+    "name": "Under Weight",
+    "kind": "stop",
+    "points": 3,
+    "wait": 18,
+    "text": "An iron plate drops on a small circle and presses foes flat. For a moment they cannot move.",
+    "shape": "circle",
+    "factor": 1.4,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron plate on a book"
+   }
+  ],
+  "default": [
+   "Clap Shut",
+   "Sewn Together"
+  ],
+  "ultimate": {
+   "name": "Shut the Book",
+   "text": "Two pages as tall as houses rise at the sides of the field and close. Foes are pressed into one line in the middle and slow down.",
+   "factor": 6.5,
+   "icon": "two pages as tall as houses"
+  }
+ },
+ {
+  "id": "torben",
+  "name": "Torben Hask",
+  "tier": "SR",
+  "force": "Ink",
+  "role": "Caller",
+  "arc": 4,
+  "trait": {
+   "name": "Hot Off the Press",
+   "text": "When a friend uses a skill, his boards show it at once, and his next notice works better."
+  },
+  "skills": [
+   {
+    "name": "Strong Hands Wanted",
+    "kind": "boost",
+    "points": 2,
+    "wait": 13,
+    "text": "He slaps a poster on a friend's back. That friend hits harder until the poster falls off.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "poster with a hammer on it"
+   },
+   {
+    "name": "Free Soup Today",
+    "kind": "heal",
+    "points": 2,
+    "wait": 18,
+    "text": "He puts up a notice. Friends who stand in front of it heal and attack faster.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 12,
+    "shield": 0,
+    "icon": "notice board above a steaming bowl"
+   },
+   {
+    "name": "Wet Paste",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "A low swing of the brush covers the ground in front with paste. Foes stick to it and slow down.",
+    "shape": "arc",
+    "factor": 1.7,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wide brush with sticky paste"
+   }
+  ],
+  "default": [
+   "Strong Hands Wanted",
+   "Free Soup Today"
+  ],
+  "ultimate": {
+   "name": "Front Page",
+   "text": "Posters rain on the field with the names of all friends in huge letters. Friends hit harder and faster, and foes get paper in the face.",
+   "factor": 3,
+   "icon": "rain of posters"
+  }
+ },
+ {
+  "id": "piran",
+  "name": "Piran Lugg",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "Second Coat",
+   "text": "When he hits a foe with a second skill, the paint is thicker and hits harder."
+  },
+  "skills": [
+   {
+    "name": "Mind the Ladder",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "He turns round with the ladder on his shoulder and hits everyone near him. He does not notice.",
+    "shape": "circle",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ladder in a round swing"
+   },
+   {
+    "name": "Fresh Paint",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He kicks a pot over. Violet paint runs out in a line, and foes in it slip and slow down.",
+    "shape": "line",
+    "factor": 1.3,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "pot of violet paint that tips over"
+   },
+   {
+    "name": "Top Rung",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "He runs up the ladder, jumps off the top and lands on one foe with both feet.",
+    "shape": "dash",
+    "factor": 2.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two boots under a ladder"
+   }
+  ],
+  "default": [
+   "Fresh Paint",
+   "Top Rung"
+  ]
+ },
+ {
+  "id": "jarrah",
+  "name": "Jarrah Peel",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Striker",
+  "arc": 5,
+  "trait": {
+   "name": "With the Grain",
+   "text": "A foe that walks toward them takes more damage from their next cut."
+  },
+  "skills": [
+   {
+    "name": "Long Strip",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "They pull the knife back along a line. Foes on it are cut and dragged one step closer.",
+    "shape": "line",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "curved knife with a long bark strip"
+   },
+   {
+    "name": "Outer Layer",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "One clean pull takes the top layer off. The foe's armour cracks.",
+    "shape": "arc",
+    "factor": 2.2,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one bark layer that comes off"
+   },
+   {
+    "name": "Stand Like a Tree",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "They stand very still inside the bark coat, under a shield. The next cut is much stronger.",
+    "shape": "self",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 11,
+    "icon": "white trunk with plates like armour"
+   }
+  ],
+  "default": [
+   "Long Strip",
+   "Stand Like a Tree"
+  ]
+ },
+ {
+  "id": "quinta",
+  "name": "Quinta Pinnock",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Return Post",
+   "text": "Each capsule that hits comes back down the pipe. After a few, her next skill hits harder."
+  },
+  "skills": [
+   {
+    "name": "Urgent",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One capsule with a red ring flies at the nearest foe, faster than all the others.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "post capsule with a red ring"
+   },
+   {
+    "name": "Copies to All",
+    "kind": "hit",
+    "points": 1,
+    "wait": 10,
+    "text": "She loads a whole fistful. Small capsules fan out and hit every foe in front of her.",
+    "shape": "arc",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "five capsules in a fan"
+   },
+   {
+    "name": "Wrong Floor",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "A capsule drops from above and bursts into wet paper. Foes under it see badly and hit weaker.",
+    "shape": "circle",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "capsule that bursts into wet paper"
+   }
+  ],
+  "default": [
+   "Urgent",
+   "Wrong Floor"
+  ]
+ },
+ {
+  "id": "tova",
+  "name": "Tova Frake",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Guard",
+  "arc": 4,
+  "trait": {
+   "name": "Keep It Dry",
+   "text": "While she holds a shield, friends close to her take less damage too."
+  },
+  "skills": [
+   {
+    "name": "Parcel for You",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "She hits a foe with a parcel until it looks at her. It attacks her now, and it hits weaker.",
+    "shape": "arc",
+    "factor": 1.6,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tied parcel that hits"
+   },
+   {
+    "name": "Downhill",
+    "kind": "hit",
+    "points": 1,
+    "wait": 10,
+    "text": "She lies down on the toboggan and slides through a line of foes. They tumble to both sides.",
+    "shape": "dash",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "toboggan that races downhill"
+   },
+   {
+    "name": "Roof Up",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "She stands the toboggan on end. It stops shots, and friends behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 11,
+    "icon": "toboggan that stands like a wall"
+   }
+  ],
+  "default": [
+   "Parcel for You",
+   "Roof Up"
+  ]
+ },
+ {
+  "id": "jubal",
+  "name": "Jubal Inch",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Healer",
+  "arc": 3,
+  "trait": {
+   "name": "It Stays On",
+   "text": "A friend whom he has healed keeps the mark for a while and takes less damage."
+  },
+  "skills": [
+   {
+    "name": "Small Anchor",
+    "kind": "heal",
+    "points": 1,
+    "wait": 9,
+    "text": "He opens the screen round the weakest friend. A small blue anchor is drawn, and the wound closes under it.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "small blue anchor under a needle"
+   },
+   {
+    "name": "Samples",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He snaps the screen open. Birds, knots and fish jump off the paper at foes in front, who then hit weaker.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "birds and knots that jump off a page"
+   },
+   {
+    "name": "Matching Marks",
+    "kind": "heal",
+    "points": 3,
+    "wait": 20,
+    "text": "All friends get the same small mark. It heals them at once, and a little more with their next skill.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 9,
+    "shield": 0,
+    "icon": "four equal marks that glow"
+   }
+  ],
+  "default": [
+   "Samples",
+   "Matching Marks"
+  ]
+ },
+ {
+  "id": "jennet",
+  "name": "Jennet Sprigg",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Binder",
+  "arc": 1,
+  "trait": {
+   "name": "Broken Seal",
+   "text": "When a foe gets free of her wax, the pieces fly off and hurt all foes near it."
+  },
+  "skills": [
+   {
+    "name": "Hot Drip",
+    "kind": "stop",
+    "points": 1,
+    "wait": 8,
+    "text": "She pours a line of wax across the ground. Foes that cross it stick and slow down.",
+    "shape": "line",
+    "factor": 1.3,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "line of hot red wax"
+   },
+   {
+    "name": "Not for You",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "Wax runs round a group of foes and turns hard. Foes inside it are sealed up and hit weaker.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "weak",
+    "dur": 6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wax ring that closes"
+   },
+   {
+    "name": "Thumb Print",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "She presses her thumb in the air. A big seal lands on one foe and holds it still for a moment.",
+    "shape": "shot",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "thumb print in a big seal"
+   }
+  ],
+  "default": [
+   "Hot Drip",
+   "Not for You"
+  ]
+ },
+ {
+  "id": "thimble",
+  "name": "Thimble Underhay",
+  "tier": "S",
+  "force": "Ink",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Late Fee",
+   "text": "When a friend uses an ultimate, the gauges of all the other friends fill a little."
+  },
+  "skills": [
+   {
+    "name": "On Loan",
+    "kind": "shield",
+    "points": 1,
+    "wait": 12,
+    "text": "He lends a friend a good book. The friend hits harder, and gets a small shield when the book comes back.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 9,
+    "icon": "book with a ribbon"
+   },
+   {
+    "name": "Reading Hour",
+    "kind": "boost",
+    "points": 2,
+    "wait": 18,
+    "text": "He sets the chair down and rings for quiet. Friends in the circle attack faster, and foes in it move on tiptoe.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "armchair under a lamp"
+   },
+   {
+    "name": "Heavy Volume",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "The thickest book slides off the chair and lands on the nearest foe. He looks worried about the book.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "very thick book that falls"
+   }
+  ],
+  "default": [
+   "On Loan",
+   "Reading Hour"
+  ]
+ },
+ {
+  "id": "isaura",
+  "name": "Isaura Vantar",
+  "tier": "SSR",
+  "force": "Iron",
+  "role": "Striker",
+  "arc": 5,
+  "trait": {
+   "name": "Less to Carry",
+   "text": "Three links hang on her belt. Each skill drops one. The less she holds, the faster and harder she cuts."
+  },
+  "skills": [
+   {
+    "name": "First Blow",
+    "kind": "hit",
+    "points": 3,
+    "wait": 8,
+    "text": "She sets the edge on one foe and punches the top with her steel glove. The foe's armour splits.",
+    "shape": "line",
+    "factor": 3.0,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "chisel that splits a steel plate"
+   },
+   {
+    "name": "Dropped Link",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "A heavy link falls from her belt. The ground jumps, and foes in the circle are hurt and slowed.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "heavy chain link in broken ground"
+   },
+   {
+    "name": "Tight, Then Gone",
+    "kind": "hit",
+    "points": 3,
+    "wait": 13,
+    "text": "She hooks a chain through a line of foes and leans back. It goes tight. She cuts it, and it whips through them all.",
+    "shape": "line",
+    "factor": 2.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "chain that snaps"
+   },
+   {
+    "name": "Nothing Holds You",
+    "kind": "shield",
+    "points": 2,
+    "wait": 18,
+    "text": "She cuts what holds the party. Slow, weak and burn fall off, and each friend gets a shield.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 10,
+    "icon": "open shackle in the light"
+   }
+  ],
+  "default": [
+   "Dropped Link",
+   "Nothing Holds You"
+  ],
+  "ultimate": {
+   "name": "Unmoor",
+   "text": "Great chains rise and pull tight around all foes in a wide circle. She cuts one link. Every chain parts at once and whips through them.",
+   "factor": 10,
+   "icon": "great chains that break in a circle"
+  }
+ },
+ {
+  "id": "rafferty",
+  "name": "Rafferty Prowse",
+  "tier": "SSR",
+  "force": "Iron",
+  "role": "Guard",
+  "arc": 3,
+  "trait": {
+   "name": "No Back Half",
+   "text": "Blows from the front hurt him less, blows from behind hurt more. A friend at his back closes the gap."
+  },
+  "skills": [
+   {
+    "name": "Bow First",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He leans in behind the bow and walks straight on. It hits foes in his way and rolls them off to both sides.",
+    "shape": "dash",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ship's bow that cuts through stones"
+   },
+   {
+    "name": "In the Lee",
+    "kind": "shield",
+    "points": 3,
+    "wait": 15,
+    "text": "He plants the bow. It stops shots, and friends in the calm strip behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 15,
+    "icon": "ship's bow like a wall, calm behind it"
+   },
+   {
+    "name": "Eyes Front",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "He knocks on the bow and its painted eye opens. Foes around him turn to attack him, and their blows lose force.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "painted eye that opens on a bow"
+   },
+   {
+    "name": "Hawse Chain",
+    "kind": "stop",
+    "points": 3,
+    "wait": 16,
+    "text": "The anchor runs out of the bow and lands on one foe. The chain pins it for a moment.",
+    "shape": "shot",
+    "factor": 2.8,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "anchor on its running chain"
+   }
+  ],
+  "default": [
+   "Bow First",
+   "In the Lee"
+  ],
+  "ultimate": {
+   "name": "All of Her",
+   "text": "The lost half of the ship comes back in pale light. The party rides on deck while she sails through every foe in a wide lane.",
+   "factor": 9,
+   "icon": "whole ship of pale light"
+  }
+ },
+ {
+  "id": "rhoda",
+  "name": "Rhoda Tare",
+  "tier": "SR",
+  "force": "Iron",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "To the Gram",
+   "text": "She pays back every blow. After a foe hits her, her next hit on it is heavier by the same amount."
+  },
+  "skills": [
+   {
+    "name": "Near Notch",
+    "kind": "stop",
+    "points": 1,
+    "wait": 5,
+    "text": "The weight slides close to her hand. She gives one foe a row of quick knocks.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small weight near the hand, quick marks"
+   },
+   {
+    "name": "On the Hook",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "She hangs one foe on the hook and reads its weight aloud. It can only dangle.",
+    "shape": "shot",
+    "factor": 1.6,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "steel hook under a scale"
+   },
+   {
+    "name": "Far Notch",
+    "kind": "hit",
+    "points": 3,
+    "wait": 11,
+    "text": "The weight runs to the end of the beam. One slow blow lands on one foe and breaks its armour.",
+    "shape": "arc",
+    "factor": 2.8,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "big weight at the far end of a beam"
+   }
+  ],
+  "default": [
+   "Near Notch",
+   "Far Notch"
+  ],
+  "ultimate": {
+   "name": "Gross Weight",
+   "text": "One giant beam lifts all foes in a wide circle on its hook. She slides the weight to the end and lets the beam drop.",
+   "factor": 8,
+   "icon": "giant beam that lifts rocks"
+  }
+ },
+ {
+  "id": "gritta",
+  "name": "Gritta Holt",
+  "tier": "SR",
+  "force": "Iron",
+  "role": "Guard",
+  "arc": 4,
+  "trait": {
+   "name": "Rubbing Brake",
+   "text": "Everything that comes near her slows a little: foes, shots, falling stones. Friends do not."
+  },
+  "skills": [
+   {
+    "name": "Hard Stop",
+    "kind": "stop",
+    "points": 2,
+    "wait": 8,
+    "text": "She slams the wheel down in front of her. Foes that run at her hit the rim and stop dead.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "brake wheel slammed down"
+   },
+   {
+    "name": "Squeal",
+    "kind": "stop",
+    "points": 1,
+    "wait": 12,
+    "text": "She grinds the wheel against the floor. The noise hurts all foes around her and slows them.",
+    "shape": "ring",
+    "factor": 0.9,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "brake wheel that grinds, jagged rings"
+   },
+   {
+    "name": "Hold the Load",
+    "kind": "shield",
+    "points": 3,
+    "wait": 18,
+    "text": "She locks the wheel above the party and takes the strain. Each friend gets a shield.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 13,
+    "icon": "locked wheel with a hanging load"
+   }
+  ],
+  "default": [
+   "Squeal",
+   "Hold the Load"
+  ],
+  "ultimate": {
+   "name": "Pull It",
+   "text": "She pulls the brake at last. All foes and shots in a huge circle stop. Then the force of the stop runs back through the foes.",
+   "factor": 6,
+   "icon": "red brake lever"
+  }
+ },
+ {
+  "id": "dessa",
+  "name": "Dessa Kell",
+  "tier": "SR",
+  "force": "Iron",
+  "role": "Shooter",
+  "arc": 1,
+  "trait": {
+   "name": "Return Trip",
+   "text": "When the cart rolls home to her hands, her next skill is ready sooner. If she stands still, it never misses."
+  },
+  "skills": [
+   {
+    "name": "Send Errand",
+    "kind": "hit",
+    "points": 2,
+    "wait": 7,
+    "text": "The cart runs down a straight track and hits every foe in its way. It hits them again as it rolls home.",
+    "shape": "line",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ore cart on a straight track"
+   },
+   {
+    "name": "Loose Load",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "The cart tips over at the end of its track. Ore falls on a circle, and foes slow down in the rubble.",
+    "shape": "circle",
+    "factor": 1.7,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "cart that tips out ore"
+   },
+   {
+    "name": "Clear the Line",
+    "kind": "hit",
+    "points": 3,
+    "wait": 15,
+    "text": "She blows her whistle. A row of empty carts pushes every foe off the track, all the way to the end.",
+    "shape": "line",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "steam whistle over a row of carts"
+   }
+  ],
+  "default": [
+   "Send Errand",
+   "Loose Load"
+  ],
+  "ultimate": {
+   "name": "Full Load",
+   "text": "Track unrolls across the whole field. A long ore train runs over every foe on it, and each wagon tips its load.",
+   "factor": 8,
+   "icon": "long ore train"
+  }
+ },
+ {
+  "id": "derrick",
+  "name": "Derrick Pellow",
+  "tier": "SR",
+  "force": "Iron",
+  "role": "Binder",
+  "arc": 5,
+  "trait": {
+   "name": "Handle With Care",
+   "text": "Foes in the air take more harm from his friends. If one falls on another, both are hurt."
+  },
+  "skills": [
+   {
+    "name": "Up You Go",
+    "kind": "stop",
+    "points": 2,
+    "wait": 9,
+    "text": "The hook catches one foe and holds it in the air, where it can hit nobody.",
+    "shape": "shot",
+    "factor": 1.6,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "crane hook with a lifted stone"
+   },
+   {
+    "name": "Over Here",
+    "kind": "stop",
+    "points": 1,
+    "wait": 12,
+    "text": "The crane arm swings round and sweeps all foes in front into one neat pile.",
+    "shape": "arc",
+    "factor": 1.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "crane arm above a neat pile"
+   },
+   {
+    "name": "Set It Down",
+    "kind": "hit",
+    "points": 2,
+    "wait": 15,
+    "text": "A net of roof tiles comes down on a circle. Foes who crawl out of the pile are slow.",
+    "shape": "circle",
+    "factor": 1.9,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "net of falling roof tiles"
+   }
+  ],
+  "default": [
+   "Over Here",
+   "Set It Down"
+  ],
+  "ultimate": {
+   "name": "Moving Day",
+   "text": "The crane grows taller than a mast. It lifts all foes in a wide circle, stacks them neatly and sets a house on top.",
+   "factor": 7,
+   "icon": "house that hangs from a crane"
+  }
+ },
+ {
+  "id": "dilys",
+  "name": "Dilys Swale",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "One Link a Day",
+   "text": "Each hit on the same foe is harder than the last. When she turns to another foe, she starts again."
+  },
+  "skills": [
+   {
+    "name": "Good Scrub",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "She scrubs one foe hard, back and forth. The armour comes off with the dirt.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "brush that scrapes rust off a plate"
+   },
+   {
+    "name": "Roll Along",
+    "kind": "stop",
+    "points": 1,
+    "wait": 8,
+    "text": "She rolls the brush over the ground like a wheel. It scrapes a row of foes and pushes them back.",
+    "shape": "line",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round brush that rolls"
+   },
+   {
+    "name": "Soap and Soda",
+    "kind": "stop",
+    "points": 1,
+    "wait": 14,
+    "text": "She kicks her bucket over. Foes who step in the suds slip and slow down.",
+    "shape": "zone",
+    "factor": 0.8,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bucket that tips over, white suds"
+   }
+  ],
+  "default": [
+   "Good Scrub",
+   "Roll Along"
+  ]
+ },
+ {
+  "id": "ruska",
+  "name": "Ruska Maddern",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Striker",
+  "arc": 3,
+  "trait": {
+   "name": "Wound Up",
+   "text": "Every hit winds her up a little. When she is fully wound, her next skill goes round twice."
+  },
+  "skills": [
+   {
+    "name": "Quarter Turn",
+    "kind": "stop",
+    "points": 1,
+    "wait": 5,
+    "text": "A short, hard push with the crank shoves one foe back.",
+    "shape": "arc",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron crank with a short arc"
+   },
+   {
+    "name": "Full Turn",
+    "kind": "hit",
+    "points": 1,
+    "wait": 9,
+    "text": "She spins round with the crank and hits every foe around her.",
+    "shape": "circle",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron crank with a full circle"
+   },
+   {
+    "name": "Haul Across",
+    "kind": "hit",
+    "points": 2,
+    "wait": 12,
+    "text": "She throws the ferry chain round one foe and pulls herself to it, crank first.",
+    "shape": "dash",
+    "factor": 2.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "ferry chain pulled tight over water"
+   }
+  ],
+  "default": [
+   "Quarter Turn",
+   "Haul Across"
+  ]
+ },
+ {
+  "id": "desmond",
+  "name": "Desmond Pinfold",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Every One Counted",
+   "text": "His animals stay where they land. He picks up the near ones as he goes, and they fly harder next time."
+  },
+  "skills": [
+   {
+    "name": "The Frog",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "The iron frog hits one foe, hops on to the next, and hops again if there is another.",
+    "shape": "shot",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron frog that jumps"
+   },
+   {
+    "name": "The Hedgehog",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "The hedgehog lands on one foe's foot. It is heavier than it looks, and the foe can only limp.",
+    "shape": "shot",
+    "factor": 1.8,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron hedgehog"
+   },
+   {
+    "name": "The Whale",
+    "kind": "hit",
+    "points": 2,
+    "wait": 14,
+    "text": "He throws the big one with both arms. It lands flat, and a wave of dust hits all foes in a circle.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron whale that lands flat"
+   }
+  ],
+  "default": [
+   "The Frog",
+   "The Hedgehog"
+  ]
+ },
+ {
+  "id": "radek",
+  "name": "Radek Coyle",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Shooter",
+  "arc": 4,
+  "trait": {
+   "name": "Jumpy",
+   "text": "When a foe comes close, he gets a fright, and his next shot leaves at once with full force."
+  },
+  "skills": [
+   {
+    "name": "Twang",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One iron nut flies at one foe. The spring throws him back a step.",
+    "shape": "shot",
+    "factor": 1.7,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "iron nut shot from a spring"
+   },
+   {
+    "name": "Overwound",
+    "kind": "hit",
+    "points": 1,
+    "wait": 10,
+    "text": "He pulls the spring as far as it goes. A handful of nuts sprays over all foes in front.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tight spring that bursts with nuts"
+   },
+   {
+    "name": "Loose Coil",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "He drops a small spring on the ground. Foes who step on it fly up and cannot act.",
+    "shape": "zone",
+    "factor": 1.0,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small spring that waits on the ground"
+   }
+  ],
+  "default": [
+   "Twang",
+   "Loose Coil"
+  ]
+ },
+ {
+  "id": "rennie",
+  "name": "Rennie Catchpole",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Guard",
+  "arc": 2,
+  "trait": {
+   "name": "Full Lift",
+   "text": "The more friends stand behind the gate, the better it holds. All of them take less harm."
+  },
+  "skills": [
+   {
+    "name": "Gate Closing",
+    "kind": "shield",
+    "points": 2,
+    "wait": 13,
+    "text": "The gate shoots out wide and stops shots from the front. Friends behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 9,
+    "icon": "folding iron gate that shuts"
+   },
+   {
+    "name": "Folded Flat",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "They fold the gate into one thick bar and bring it down on one foe.",
+    "shape": "arc",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "gate folded to one thick bar"
+   },
+   {
+    "name": "Going Down",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "The gate opens round one foe and shuts. The floor drops, comes back up, and the foe cannot act.",
+    "shape": "shot",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "lift floor that drops"
+   }
+  ],
+  "default": [
+   "Gate Closing",
+   "Going Down"
+  ]
+ },
+ {
+  "id": "duffin",
+  "name": "Duffin Oakum",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Guard",
+  "arc": 5,
+  "trait": {
+   "name": "Not Moved",
+   "text": "While he stands still, he and all friends close to him take less harm."
+  },
+  "skills": [
+   {
+    "name": "Post Drop",
+    "kind": "stop",
+    "points": 2,
+    "wait": 9,
+    "text": "The post falls on the toes of all foes in front. They hop and cannot act.",
+    "shape": "arc",
+    "factor": 1.6,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "mooring post that lands"
+   },
+   {
+    "name": "Tie Up Here",
+    "kind": "shield",
+    "points": 2,
+    "wait": 14,
+    "text": "He throws a rope to one friend. The friend gets a shield, and he takes part of each blow for them.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 11,
+    "icon": "rope tied round a post"
+   },
+   {
+    "name": "Sit a While",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "He sits down on the post. Foes around him come and push at him instead of his friends. They get tired.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "old post with many ropes"
+   }
+  ],
+  "default": [
+   "Post Drop",
+   "Tie Up Here"
+  ]
+ },
+ {
+  "id": "gosta",
+  "name": "Gosta Brim",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Healer",
+  "arc": 4,
+  "trait": {
+   "name": "Second Cup",
+   "text": "Each cup that the same friend drinks in a fight heals a little more than the last one."
+  },
+  "skills": [
+   {
+    "name": "One Full Cup",
+    "kind": "heal",
+    "points": 1,
+    "wait": 9,
+    "text": "He fills the cup for one friend, who pulls a face. It heals, and slow, weak and burn wash out.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 12,
+    "shield": 0,
+    "icon": "iron cup of red water"
+   },
+   {
+    "name": "Red Puddle",
+    "kind": "heal",
+    "points": 3,
+    "wait": 16,
+    "text": "He tips the big mug. Friends who stand in the water heal little by little. Foes in it start to rust.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "cracked",
+    "dur": 4,
+    "heal": 14,
+    "shield": 0,
+    "icon": "big mug that pours red water"
+   },
+   {
+    "name": "Last Orders",
+    "kind": "hit",
+    "points": 1,
+    "wait": 11,
+    "text": "He swings the empty mug round by its handle. It rings, and it hits all foes around him.",
+    "shape": "circle",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "empty mug in a round swing"
+   }
+  ],
+  "default": [
+   "Red Puddle",
+   "Last Orders"
+  ]
+ },
+ {
+  "id": "rima",
+  "name": "Rima Sayle",
+  "tier": "S",
+  "force": "Iron",
+  "role": "Binder",
+  "arc": 3,
+  "trait": {
+   "name": "She Remembers",
+   "text": "Locks stay shut until she opens them. The longer one hangs on a foe, the harder it hits at the end."
+  },
+  "skills": [
+   {
+    "name": "Click",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "She throws a lock at one foe. It shuts round a leg, and the foe must drag it along.",
+    "shape": "shot",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "padlock that snaps shut"
+   },
+   {
+    "name": "Same Boat",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "One chain runs round all foes in the circle and snaps shut. They stumble into each other.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "stun",
+    "dur": 1,
+    "heal": 0,
+    "shield": 0,
+    "icon": "one chain round three stones"
+   },
+   {
+    "name": "Promise Kept",
+    "kind": "hit",
+    "points": 2,
+    "wait": 11,
+    "text": "She opens every lock on the field. Each one springs off and hits its foe on the way.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "three locks that spring open"
+   }
+  ],
+  "default": [
+   "Click",
+   "Promise Kept"
+  ]
+ },
+ {
+  "id": "kerris",
+  "name": "Kerris Shoal",
+  "tier": "SR",
+  "force": "Storm",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "Cork Soles",
+   "text": "Her hits leave charge in her, because cork lets nothing out. More charge makes Heel Down wider."
+  },
+  "skills": [
+   {
+    "name": "Hook the Hull",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "The hook catches the first enemy in a line and pulls it to her feet.",
+    "shape": "line",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "long hook on a steel hull"
+   },
+   {
+    "name": "Drain the Ship",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "Three quick strokes in front. Lightning runs down the hook and into the stone.",
+    "shape": "arc",
+    "factor": 2.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "lightning that runs down a hook"
+   },
+   {
+    "name": "Heel Down",
+    "kind": "stop",
+    "points": 3,
+    "wait": 14,
+    "text": "She steps off her cork soles and stamps. All her charge bursts out in a circle and stuns.",
+    "shape": "circle",
+    "factor": 1.9,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "heel that stamps out a charge"
+   }
+  ],
+  "default": [
+   "Hook the Hull",
+   "Drain the Ship"
+  ],
+  "ultimate": {
+   "name": "Safe to Land",
+   "text": "The shadow of a charged ship hangs above. She hooks its hull, and all its lightning runs down into her target and the enemies beside it.",
+   "factor": 7.8,
+   "icon": "ship shadow with lightning into one hook"
+  }
+ },
+ {
+  "id": "sefton",
+  "name": "Sefton Dace",
+  "tier": "SR",
+  "force": "Storm",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Measured Twice",
+   "text": "A shot at an enemy that stands still leaves two rods."
+  },
+  "skills": [
+   {
+    "name": "Set a Rod",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "A copper rod flies far and stays in the first enemy. One enemy can carry three rods.",
+    "shape": "shot",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "copper rod in the ground with a spark"
+   },
+   {
+    "name": "Row of Roofs",
+    "kind": "hit",
+    "points": 2,
+    "wait": 10,
+    "text": "Rods fall in a straight line, one after another. Each enemy that they hit keeps a rod.",
+    "shape": "line",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "row of copper rods"
+   },
+   {
+    "name": "Called Down",
+    "kind": "hit",
+    "points": 3,
+    "wait": 15,
+    "text": "Lightning strikes every rod on the field and stuns. More rods in one enemy make the strike harder.",
+    "shape": "circle",
+    "factor": 1.8,
+    "status": "stun",
+    "dur": 0.8,
+    "heal": 0,
+    "shield": 0,
+    "icon": "lightning that splits to three rods"
+   }
+  ],
+  "default": [
+   "Set a Rod",
+   "Called Down"
+  ],
+  "ultimate": {
+   "name": "Every Roof in Town",
+   "text": "He aims straight up. Rods rain round the enemies until they stand in a small copper town. Then one white strike hits all of it.",
+   "factor": 7.5,
+   "icon": "wood of rods under one white strike"
+  }
+ },
+ {
+  "id": "signe",
+  "name": "Signe Haft",
+  "tier": "SR",
+  "force": "Storm",
+  "role": "Binder",
+  "arc": 4,
+  "trait": {
+   "name": "Walk the Line",
+   "text": "She can keep three posts in the ground. Friends who stand near a post take less damage."
+  },
+  "skills": [
+   {
+    "name": "First Post",
+    "kind": "stop",
+    "points": 2,
+    "wait": 6,
+    "text": "She hammers a post into the ground. The blow shocks and stuns all enemies near it.",
+    "shape": "circle",
+    "factor": 1.5,
+    "status": "stun",
+    "dur": 0.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "fence post hammered into the ground"
+   },
+   {
+    "name": "Live Wire",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "A wire jumps between her last two posts. Enemies that touch it are shocked and slow.",
+    "shape": "wall",
+    "factor": 1.4,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "live wire between two posts"
+   },
+   {
+    "name": "Shut the Gate",
+    "kind": "stop",
+    "points": 3,
+    "wait": 18,
+    "text": "Wire closes round every enemy near her posts. They cannot move for a moment.",
+    "shape": "zone",
+    "factor": 1.6,
+    "status": "stun",
+    "dur": 1.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "closed square of wire"
+   }
+  ],
+  "default": [
+   "First Post",
+   "Live Wire"
+  ],
+  "ultimate": {
+   "name": "No Way Through",
+   "text": "Posts shoot up in a ring round the enemies. The wire draws in step by step, and each step is a shock. Those inside stay slow.",
+   "factor": 6.5,
+   "icon": "ring of posts with many wires"
+  }
+ },
+ {
+  "id": "sunnifer",
+  "name": "Sunnifer Moss",
+  "tier": "SR",
+  "force": "Storm",
+  "role": "Guard",
+  "arc": 5,
+  "trait": {
+   "name": "Lightning Likes Her",
+   "text": "Part of each hit on a friend near her jumps to her. It hurts her less than it would hurt them."
+  },
+  "skills": [
+   {
+    "name": "Pick Me",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "She lifts her chin and the rod sparks. Enemies near her turn to her, and small bolts make them weak.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hat with a small lightning rod"
+   },
+   {
+    "name": "Under the Table",
+    "kind": "shield",
+    "points": 3,
+    "wait": 19,
+    "text": "She tips the table on its side in front of the team. Each friend gets a shield.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 14,
+    "icon": "table tipped on its side"
+   },
+   {
+    "name": "Turn the Table",
+    "kind": "hit",
+    "points": 2,
+    "wait": 8,
+    "text": "She flips the table and sends stored lightning out in a line. Each blow that she took makes it stronger.",
+    "shape": "line",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "table that flips over lightning"
+   }
+  ],
+  "default": [
+   "Pick Me",
+   "Under the Table"
+  ],
+  "ultimate": {
+   "name": "One for the List",
+   "text": "The biggest bolt of the storm hits her hat. It leaves as a wide ring of light, and each friend stands behind a strong shield.",
+   "factor": 4.5,
+   "icon": "giant bolt on a straw hat"
+  }
+ },
+ {
+  "id": "kester",
+  "name": "Kester Wade",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Striker",
+  "arc": 2,
+  "trait": {
+   "name": "Forty Years of Steps",
+   "text": "Each enemy that he pushes away makes his next stroke stronger."
+  },
+  "skills": [
+   {
+    "name": "Top Step",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "He runs low behind the blade and pushes a sheet of water. Small enemies slide away with it.",
+    "shape": "dash",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "floor blade with a sheet of water"
+   },
+   {
+    "name": "Corner Stroke",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One wide turn of the floor blade. It gets into every corner and hits all enemies in front.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "floor blade in a round turn"
+   },
+   {
+    "name": "Mind the Wet",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "He leaves a puddle. Enemies in it slip and fall, and one spark runs through all of them.",
+    "shape": "zone",
+    "factor": 1.3,
+    "status": "stun",
+    "dur": 0.8,
+    "heal": 0,
+    "shield": 0,
+    "icon": "puddle with one spark"
+   }
+  ],
+  "default": [
+   "Corner Stroke",
+   "Mind the Wet"
+  ]
+ },
+ {
+  "id": "kelda",
+  "name": "Kelda Tuft",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "Hair Report",
+   "text": "The more she moves, the higher her hair stands. At full height her next blow hits twice."
+  },
+  "skills": [
+   {
+    "name": "Sock Slide",
+    "kind": "stop",
+    "points": 2,
+    "wait": 8,
+    "text": "She slides over the ground on her wool socks and bumps an enemy. All her static jumps across and stuns.",
+    "shape": "dash",
+    "factor": 1.6,
+    "status": "stun",
+    "dur": 0.6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wool sock with sparks"
+   },
+   {
+    "name": "Both Sides",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "She beats the target from the left and the right, very fast. The last blow throws a spark at one near enemy.",
+    "shape": "arc",
+    "factor": 2.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "carpet beater with two trails"
+   },
+   {
+    "name": "Ten Years of Dust",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "One flat blow on the ground. A grey cloud crackles round her and makes enemies weak.",
+    "shape": "circle",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "dust cloud with small lightning"
+   }
+  ],
+  "default": [
+   "Sock Slide",
+   "Both Sides"
+  ]
+ },
+ {
+  "id": "zelah",
+  "name": "Zelah Tubbs",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Shooter",
+  "arc": 1,
+  "trait": {
+   "name": "Shelf Order",
+   "text": "An onion, an egg, a cabbage. After every third jar, the next onion is ready at once."
+  },
+  "skills": [
+   {
+    "name": "Small Onion",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "A little jar flies at the farthest enemy and breaks with a snap of lightning.",
+    "shape": "shot",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tiny jar with a blue spark"
+   },
+   {
+    "name": "Rolling Egg",
+    "kind": "hit",
+    "points": 1,
+    "wait": 9,
+    "text": "She rolls a round jar along the ground. It bumps through every enemy in its way and shocks each one.",
+    "shape": "line",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round jar that rolls"
+   },
+   {
+    "name": "Whole Cabbage",
+    "kind": "hit",
+    "points": 2,
+    "wait": 16,
+    "text": "The big jar goes up high and comes down slowly. Sour brine splashes in a circle and cracks armour.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "big jar that falls slowly"
+   }
+  ],
+  "default": [
+   "Small Onion",
+   "Whole Cabbage"
+  ]
+ },
+ {
+  "id": "zoran",
+  "name": "Zoran Sprake",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Shooter",
+  "arc": 3,
+  "trait": {
+   "name": "Water Fight",
+   "text": "Friends near his water get splashed as well. It wakes them up, and they attack a little faster."
+  },
+  "skills": [
+   {
+    "name": "Full Bore",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "A hard jet of rain water goes through every enemy in a line. A spark rides on it.",
+    "shape": "line",
+    "factor": 1.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hard jet of water with a spark"
+   },
+   {
+    "name": "Live Hose",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "He lets go of the hose. It whips from side to side and shocks enemies in front.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "stun",
+    "dur": 0.6,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hose that whips like a snake"
+   },
+   {
+    "name": "Kick the Valve",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "He kicks the barrel with his wooden foot. Water bursts out round him, and enemies near him are slow.",
+    "shape": "circle",
+    "factor": 1.2,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "burst valve on a barrel"
+   }
+  ],
+  "default": [
+   "Full Bore",
+   "Live Hose"
+  ]
+ },
+ {
+  "id": "sidney",
+  "name": "Sidney Eaves",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Guard",
+  "arc": 2,
+  "trait": {
+   "name": "Full House",
+   "text": "The more friends stand close to him, the less damage all of them take."
+  },
+  "skills": [
+   {
+    "name": "Come Under",
+    "kind": "shield",
+    "points": 1,
+    "wait": 10,
+    "text": "He runs to the weakest friend and holds the roof over both of them. That friend gets a shield.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 12,
+    "icon": "small tiled roof over a light"
+   },
+   {
+    "name": "Shake Off",
+    "kind": "stop",
+    "points": 1,
+    "wait": 8,
+    "text": "He shakes like a wet dog. Water and sparks fly off the tiles, and enemies near him are slow.",
+    "shape": "circle",
+    "factor": 1.3,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tiles that throw off drops and sparks"
+   },
+   {
+    "name": "Drip Line",
+    "kind": "shield",
+    "points": 2,
+    "wait": 17,
+    "text": "He sets the roof down. Rain runs off its edge like a curtain and stops enemy shots.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "curtain of rain under a roof edge"
+   }
+  ],
+  "default": [
+   "Shake Off",
+   "Drip Line"
+  ]
+ },
+ {
+  "id": "ketil",
+  "name": "Ketil Soke",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Healer",
+  "arc": 4,
+  "trait": {
+   "name": "Loose Shoulders",
+   "text": "A friend whom he heals attacks a little faster for a short time."
+  },
+  "skills": [
+   {
+    "name": "Feet In",
+    "kind": "heal",
+    "points": 2,
+    "wait": 16,
+    "text": "He sets down the warm tub. Friends who stay near it heal bit by bit.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "steaming wooden tub"
+   },
+   {
+    "name": "Small Shock",
+    "kind": "heal",
+    "points": 1,
+    "wait": 9,
+    "text": "Auntie touches the weakest friend with her tail. It stings, and then it heals.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 10,
+    "shield": 0,
+    "icon": "tail of an eel with a soft spark"
+   },
+   {
+    "name": "Auntie Says No",
+    "kind": "stop",
+    "points": 2,
+    "wait": 8,
+    "text": "The eel jumps out of the tub and bites the nearest enemy. The shock stuns it and jumps to one more.",
+    "shape": "shot",
+    "factor": 1.7,
+    "status": "stun",
+    "dur": 0.7,
+    "heal": 0,
+    "shield": 0,
+    "icon": "electric eel that leaps"
+   }
+  ],
+  "default": [
+   "Small Shock",
+   "Auntie Says No"
+  ]
+ },
+ {
+  "id": "soraya",
+  "name": "Soraya Clew",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Binder",
+  "arc": 3,
+  "trait": {
+   "name": "Every Drop Counts",
+   "text": "The sail fills while she does not attack. When it is full, her next skill reaches wider."
+  },
+  "skills": [
+   {
+    "name": "Haul In",
+    "kind": "stop",
+    "points": 1,
+    "wait": 10,
+    "text": "She throws the sail out wide and pulls. Enemies in front land in one wet heap, and they are slow.",
+    "shape": "arc",
+    "factor": 1.2,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wet sail thrown wide"
+   },
+   {
+    "name": "Wring Out",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "The sail wraps one enemy. She twists it hard, and water and sparks run out.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "sail twisted like a rope"
+   },
+   {
+    "name": "Wet Blanket",
+    "kind": "stop",
+    "points": 2,
+    "wait": 16,
+    "text": "The soaked sail drops on a group. Nobody under it can move for a moment.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "stun",
+    "dur": 1.4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "soaked sail that falls over rocks"
+   }
+  ],
+  "default": [
+   "Wring Out",
+   "Wet Blanket"
+  ]
+ },
+ {
+  "id": "zanny",
+  "name": "Zanny Plank",
+  "tier": "S",
+  "force": "Storm",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Right After the Flash",
+   "text": "When a friend uses an ultimate, thunder follows and hits all enemies near the target once more."
+  },
+  "skills": [
+   {
+    "name": "Far Thunder",
+    "kind": "boost",
+    "points": 3,
+    "wait": 17,
+    "text": "A long low roll from behind the scene. The whole team hits harder for a short time.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "dark curtain with far lightning"
+   },
+   {
+    "name": "Near Thunder",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "One hard shake. The noise rolls out in a ring and makes all enemies that it meets weak.",
+    "shape": "ring",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "shaken metal sheet"
+   },
+   {
+    "name": "Your Cue",
+    "kind": "boost",
+    "points": 2,
+    "wait": 14,
+    "text": "A spark falls on one friend like a stage light. That friend gets a skill back sooner.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "spotlight on an empty stage"
+   }
+  ],
+  "default": [
+   "Near Thunder",
+   "Your Cue"
+  ]
+ },
+ {
+  "id": "alda",
+  "name": "Alda Corrick",
+  "tier": "SR",
+  "force": "Wind",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "The Fast End",
+   "text": "The tip of the sail moves fastest. Enemies at the far end take more damage than enemies close to her."
+  },
+  "skills": [
+   {
+    "name": "Morning Grind",
+    "kind": "hit",
+    "points": 1,
+    "wait": 7,
+    "text": "She turns once with the sail held out. All enemies around her are hit and small ones slide away.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "mill sail in one round turn"
+   },
+   {
+    "name": "Sail Down",
+    "kind": "hit",
+    "points": 3,
+    "wait": 10,
+    "text": "The sail comes over her head and falls in a long, narrow line. The first enemy it hits loses armour.",
+    "shape": "line",
+    "factor": 2.6,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "mill sail that falls like a hammer"
+   },
+   {
+    "name": "Loose Canvas",
+    "kind": "stop",
+    "points": 2,
+    "wait": 12,
+    "text": "She turns the cloth to the wind. It scrapes up enemies near her and carries them out to the tip of the sail.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "torn canvas that scoops up leaves"
+   }
+  ],
+  "default": [
+   "Morning Grind",
+   "Loose Canvas"
+  ],
+  "ultimate": {
+   "name": "Four Arms Again",
+   "text": "Three sails of light join hers. A whole mill turns over a wide circle, hits four times and throws small enemies out.",
+   "factor": 7.5,
+   "icon": "whole mill made of light"
+  }
+ },
+ {
+  "id": "yola",
+  "name": "Yola Coppice",
+  "tier": "SR",
+  "force": "Wind",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Count to Four",
+   "text": "While she stands still, she breathes in. Her next shot flies farther and hits harder."
+  },
+  "skills": [
+   {
+    "name": "Winged Seed",
+    "kind": "hit",
+    "points": 2,
+    "wait": 6,
+    "text": "One seed flies far and sticks in the first enemy. A moment later it opens and hits again.",
+    "shape": "shot",
+    "factor": 2.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "winged seed that spins"
+   },
+   {
+    "name": "White Fluff",
+    "kind": "stop",
+    "points": 1,
+    "wait": 11,
+    "text": "She blows a cloud of seed down in front of her. Small enemies drift back and all in it are slowed.",
+    "shape": "arc",
+    "factor": 1.2,
+    "status": "slow",
+    "dur": 3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "cloud of seed down"
+   },
+   {
+    "name": "Thirsty Root",
+    "kind": "stop",
+    "points": 2,
+    "wait": 15,
+    "text": "A seed lands on a far spot. A young tree jumps up and its roots pull near enemies to the trunk.",
+    "shape": "zone",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "young tree with strong roots"
+   }
+  ],
+  "default": [
+   "Winged Seed",
+   "White Fluff"
+  ],
+  "ultimate": {
+   "name": "The Whole Wood",
+   "text": "She blows one long breath. Seeds rain on a wide circle, stick in every enemy, and open together as a white wood.",
+   "factor": 7.5,
+   "icon": "white wood that grows at once"
+  }
+ },
+ {
+  "id": "florin",
+  "name": "Florin Weir",
+  "tier": "SR",
+  "force": "Wind",
+  "role": "Healer",
+  "arc": 3,
+  "trait": {
+   "name": "Lowest Deck First",
+   "text": "The friend with the least health gets a stronger heal from each of his skills."
+  },
+  "skills": [
+   {
+    "name": "Fresh Air",
+    "kind": "heal",
+    "points": 2,
+    "wait": 10,
+    "text": "A clean draught runs along a line. It heals each friend in it and pushes small enemies to the end.",
+    "shape": "line",
+    "factor": 1.0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "open vent with clean wind"
+   },
+   {
+    "name": "Bad Air Out",
+    "kind": "hit",
+    "points": 3,
+    "wait": 15,
+    "text": "He sucks slow, weak and burn off every friend. Then he blows it all at the nearest enemy.",
+    "shape": "party",
+    "factor": 1.8,
+    "status": "weak",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "dark smoke sucked into a pipe"
+   },
+   {
+    "name": "Open Hatch",
+    "kind": "heal",
+    "points": 3,
+    "wait": 18,
+    "text": "A square of daylight opens on the floor. Friends who stand in it heal little by little.",
+    "shape": "zone",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 18,
+    "shield": 0,
+    "icon": "square of daylight on a floor"
+   }
+  ],
+  "default": [
+   "Fresh Air",
+   "Bad Air Out"
+  ],
+  "ultimate": {
+   "name": "All Hatches Open",
+   "text": "Hatches open in the sky above the whole party. Wind falls in, heals them, takes bad effects away and pushes enemies back.",
+   "factor": 2.5,
+   "icon": "many open hatches in the sky"
+  }
+ },
+ {
+  "id": "yetta",
+  "name": "Yetta Quillow",
+  "tier": "SR",
+  "force": "Wind",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "Good Approach",
+   "text": "A friend who uses a skill inside her lane gets that skill back sooner."
+  },
+  "skills": [
+   {
+    "name": "This Way",
+    "kind": "boost",
+    "points": 2,
+    "wait": 13,
+    "text": "She marks a long lane with both paddles. A tail wind fills it. Friends in the lane move and attack faster.",
+    "shape": "line",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "lane of wind between two paddles"
+   },
+   {
+    "name": "Come Alongside",
+    "kind": "hit",
+    "points": 2,
+    "wait": 9,
+    "text": "She waves in one far enemy. It slides over the floor to her feet and loses armour.",
+    "shape": "shot",
+    "factor": 2.0,
+    "status": "cracked",
+    "dur": 5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "round paddle that waves something in"
+   },
+   {
+    "name": "Not You",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "She crosses the paddles. The air in front stops like a wall, hits all enemies there and stuns them.",
+    "shape": "arc",
+    "factor": 1.5,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two crossed paddles"
+   }
+  ],
+  "default": [
+   "This Way",
+   "Come Alongside"
+  ],
+  "ultimate": {
+   "name": "Room for One More",
+   "text": "She waves in a small wild isle. It slides over the field, bumps every enemy aside and leaves a tail wind for the party.",
+   "factor": 6,
+   "icon": "small wild isle that slides in"
+  }
+ },
+ {
+  "id": "winslow",
+  "name": "Winslow Tack",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Striker",
+  "arc": 1,
+  "trait": {
+   "name": "The Fish Knows",
+   "text": "The vane points at one enemy. Hits on this enemy fill the ultimates of friends faster."
+  },
+  "skills": [
+   {
+    "name": "Point Made",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "A straight stab with the fish. It hits one enemy hard and pushes it back.",
+    "shape": "line",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "fish of a weather vane that stabs"
+   },
+   {
+    "name": "Change of Mind",
+    "kind": "hit",
+    "points": 1,
+    "wait": 9,
+    "text": "The vane spins on its pole. It hits all enemies around them and picks a new one to point at.",
+    "shape": "circle",
+    "factor": 1.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "weather vane that spins"
+   },
+   {
+    "name": "Fine, That Way",
+    "kind": "stop",
+    "points": 2,
+    "wait": 11,
+    "text": "The vane drags them over the floor to the enemy that it points at, fish first.",
+    "shape": "dash",
+    "factor": 1.9,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "weather vane with a dust trail"
+   }
+  ],
+  "default": [
+   "Point Made",
+   "Fine, That Way"
+  ]
+ },
+ {
+  "id": "arvid",
+  "name": "Arvid Stamm",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Striker",
+  "arc": 4,
+  "trait": {
+   "name": "Warm Legs",
+   "text": "As long as he keeps moving, his kicks get faster. If he stands still, he starts again."
+  },
+  "skills": [
+   {
+    "name": "Left Foot",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "One hard kick. Air bursts out of the boot and throws a small enemy far back.",
+    "shape": "arc",
+    "factor": 2.1,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "bellows boot with a burst of air"
+   },
+   {
+    "name": "Night Shift",
+    "kind": "stop",
+    "points": 1,
+    "wait": 10,
+    "text": "He stamps on the spot, again and again. Rings of air run out and shove enemies away.",
+    "shape": "ring",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "boot with rings of air"
+   },
+   {
+    "name": "Both Feet",
+    "kind": "stop",
+    "points": 3,
+    "wait": 14,
+    "text": "Both boots breathe out at once. He flies a short way and lands on one enemy, which is stunned.",
+    "shape": "dash",
+    "factor": 2.3,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "two bellows boots that land"
+   }
+  ],
+  "default": [
+   "Left Foot",
+   "Both Feet"
+  ]
+ },
+ {
+  "id": "wilfred",
+  "name": "Wilfred Quire",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Shooter",
+  "arc": 2,
+  "trait": {
+   "name": "Not an Accident",
+   "text": "A few pinwheels stay on the floor. A friend's shot that passes one flies faster and hits harder."
+  },
+  "skills": [
+   {
+    "name": "Spoiled Form",
+    "kind": "hit",
+    "points": 1,
+    "wait": 5,
+    "text": "A pinwheel spins at one enemy, cuts it and sticks in the floor behind it.",
+    "shape": "shot",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "paper pinwheel that spins"
+   },
+   {
+    "name": "In Three Copies",
+    "kind": "hit",
+    "points": 1,
+    "wait": 8,
+    "text": "He throws three pinwheels in a fan. Each one hits the first enemy on its way.",
+    "shape": "arc",
+    "factor": 1.4,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "three pinwheels in a fan"
+   },
+   {
+    "name": "Office Draught",
+    "kind": "stop",
+    "points": 1,
+    "wait": 12,
+    "text": "Every pinwheel on the floor turns at once. Each one blows on the enemies near it and pushes them off.",
+    "shape": "zone",
+    "factor": 1.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "pinwheels on the floor with loose sheets"
+   }
+  ],
+  "default": [
+   "Spoiled Form",
+   "Office Draught"
+  ]
+ },
+ {
+  "id": "fava",
+  "name": "Fava Loam",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Shooter",
+  "arc": 5,
+  "trait": {
+   "name": "Nothing Wasted",
+   "text": "A loaf that hits an enemy bounces on to a hurt friend, who eats it and gets a little health."
+  },
+  "skills": [
+   {
+    "name": "Yesterday's Loaf",
+    "kind": "hit",
+    "points": 1,
+    "wait": 6,
+    "text": "An old loaf, hard as slate, flies low and fast. It hits one enemy and knocks it back.",
+    "shape": "shot",
+    "factor": 2.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "hard loaf that flies"
+   },
+   {
+    "name": "Butter Side Down",
+    "kind": "stop",
+    "points": 1,
+    "wait": 11,
+    "text": "A buttered loaf lands and slides about. All enemies in the puddle slip and get slow.",
+    "shape": "circle",
+    "factor": 1.0,
+    "status": "slow",
+    "dur": 3.5,
+    "heal": 0,
+    "shield": 0,
+    "icon": "buttered bread in a slippery puddle"
+   },
+   {
+    "name": "Round Trip",
+    "kind": "hit",
+    "points": 1,
+    "wait": 9,
+    "text": "A wide loaf curves out, hits each enemy on its way and comes back to the shovel.",
+    "shape": "line",
+    "factor": 1.5,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "loaf that curves back to a shovel"
+   }
+  ],
+  "default": [
+   "Yesterday's Loaf",
+   "Butter Side Down"
+  ]
+ },
+ {
+  "id": "amaro",
+  "name": "Amaro Latch",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Guard",
+  "arc": 3,
+  "trait": {
+   "name": "Please Knock",
+   "text": "Each hit on the closed door fills the ultimates of the friends who stand behind it."
+  },
+  "skills": [
+   {
+    "name": "Everybody In",
+    "kind": "shield",
+    "points": 2,
+    "wait": 15,
+    "text": "He stands the door in front of him. It stops shots, and friends behind it get a shield.",
+    "shape": "wall",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 11,
+    "icon": "door that stands alone, warm light behind it"
+   },
+   {
+    "name": "Terrible Draught",
+    "kind": "stop",
+    "points": 1,
+    "wait": 9,
+    "text": "He opens the door a little. A gust comes out and pushes a line of enemies away.",
+    "shape": "line",
+    "factor": 1.2,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "door open a gap with a gust"
+   },
+   {
+    "name": "Mind Your Fingers",
+    "kind": "stop",
+    "points": 3,
+    "wait": 12,
+    "text": "The door swings open, waits, and slams. It hits one enemy in front and stuns it.",
+    "shape": "arc",
+    "factor": 2.1,
+    "status": "stun",
+    "dur": 1.3,
+    "heal": 0,
+    "shield": 0,
+    "icon": "door that slams"
+   }
+  ],
+  "default": [
+   "Everybody In",
+   "Terrible Draught"
+  ]
+ },
+ {
+  "id": "yorgen",
+  "name": "Yorgen Eider",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Healer",
+  "arc": 4,
+  "trait": {
+   "name": "One More Blanket",
+   "text": "After he heals a friend, the next hit on this friend is softer."
+  },
+  "skills": [
+   {
+    "name": "Tuck In",
+    "kind": "heal",
+    "points": 1,
+    "wait": 9,
+    "text": "He throws a quilt round the weakest friend. It heals, and the friend is no longer slow.",
+    "shape": "ally",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 13,
+    "shield": 0,
+    "icon": "patchwork quilt round a light"
+   },
+   {
+    "name": "Split Seam",
+    "kind": "heal",
+    "points": 2,
+    "wait": 17,
+    "text": "The pack bursts open. A cloud of feathers heals near friends, and enemies in it become weak.",
+    "shape": "circle",
+    "factor": 0,
+    "status": "weak",
+    "dur": 4,
+    "heal": 9,
+    "shield": 0,
+    "icon": "pillow that bursts into feathers"
+   },
+   {
+    "name": "Fluff Up",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "He beats one enemy like a flat pillow, front and back. The puff of air pushes the others off.",
+    "shape": "arc",
+    "factor": 1.8,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "flat pillow and a puff of air"
+   }
+  ],
+  "default": [
+   "Split Seam",
+   "Fluff Up"
+  ]
+ },
+ {
+  "id": "finola",
+  "name": "Finola Pegler",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Binder",
+  "arc": 3,
+  "trait": {
+   "name": "Never Quite Dry",
+   "text": "A wrapped enemy that is pushed or pulled stays wrapped for longer."
+  },
+  "skills": [
+   {
+    "name": "Wet Sheet",
+    "kind": "stop",
+    "points": 1,
+    "wait": 7,
+    "text": "A wet sheet flies out and wraps the first enemy. It can hardly walk.",
+    "shape": "shot",
+    "factor": 1.6,
+    "status": "slow",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "wet sheet round a post"
+   },
+   {
+    "name": "Washing Day",
+    "kind": "stop",
+    "points": 2,
+    "wait": 14,
+    "text": "A line snaps tight across the field. Enemies that run into it stop, stunned, and swing back.",
+    "shape": "wall",
+    "factor": 1.1,
+    "status": "stun",
+    "dur": 1.2,
+    "heal": 0,
+    "shield": 0,
+    "icon": "tight washing line with sheets"
+   },
+   {
+    "name": "Wring It Out",
+    "kind": "stop",
+    "points": 2,
+    "wait": 13,
+    "text": "She twists the line. All near enemies are pulled into one heap and squeezed until they are weak.",
+    "shape": "circle",
+    "factor": 1.2,
+    "status": "weak",
+    "dur": 4,
+    "heal": 0,
+    "shield": 0,
+    "icon": "twisted cloth with drops"
+   }
+  ],
+  "default": [
+   "Wet Sheet",
+   "Washing Day"
+  ]
+ },
+ {
+  "id": "wenna",
+  "name": "Wenna Hitch",
+  "tier": "S",
+  "force": "Wind",
+  "role": "Caller",
+  "arc": 5,
+  "trait": {
+   "name": "All Three",
+   "text": "Each time all three knots are open, the whole party hits harder for a while."
+  },
+  "skills": [
+   {
+    "name": "One for a Breeze",
+    "kind": "boost",
+    "points": 2,
+    "wait": 10,
+    "text": "She unties a small knot. A light wind lifts the whole party, and they walk and attack faster.",
+    "shape": "party",
+    "factor": 0,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "small loose knot with a light breeze"
+   },
+   {
+    "name": "Two for a Sail",
+    "kind": "hit",
+    "points": 1,
+    "wait": 12,
+    "text": "She unties a fat knot. A strong wind runs down a line and carries enemies to its end.",
+    "shape": "line",
+    "factor": 1.3,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "fat knot that opens in the wind"
+   },
+   {
+    "name": "Three for Trouble",
+    "kind": "stop",
+    "points": 3,
+    "wait": 22,
+    "text": "She looks away and pulls the last knot. A gale hits all around her and throws small enemies up.",
+    "shape": "circle",
+    "factor": 1.6,
+    "status": "none",
+    "dur": 0,
+    "heal": 0,
+    "shield": 0,
+    "icon": "last knot in the middle of a storm"
+   }
+  ],
+  "default": [
+   "One for a Breeze",
+   "Two for a Sail"
+  ]
+ }
+]

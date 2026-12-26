@@ -1,0 +1,702 @@
+[
+ {
+  "id": "friendly_acre",
+  "name": "The Friendly Acre",
+  "title": "The isle that only wants to say hello",
+  "chapter": 21,
+  "stage": 3,
+  "force": "Echo",
+  "role": "Slow heavy",
+  "size": "huge",
+  "look": "A small round isle with grass on top and roots below. On it one white cottage: two square windows glow yellow like eyes, a red front door is the mouth, the chimney puffs. Two hedges at the sides move like arms.",
+  "story": "It is one acre big, and it was alone for sixty years. Then it saw Slackwater, with neighbours on all sides, and it fell in love with the idea. It bumps into other isles to say hello. Each hello breaks about nine windows. Nobody has ever said hello back, because everybody was holding the plates.",
+  "personality": "Backs away, ashamed, after each bump. Then it tries again with more feeling.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 0.9,
+   "defence": 1.05,
+   "speed": 1.2,
+   "poise": 1.2
+  },
+  "attacks": [
+   {
+    "name": "Hello",
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It bumps the market. The red edge shows where the two isles will meet."
+   },
+   {
+    "name": "Hedge Hug",
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "Both hedges close around you. It is a hug. It is far too strong."
+   },
+   {
+    "name": "Chimney Cough",
+    "warn": 51,
+    "factor": 0.8,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Three round puffs of soot. It is nervous."
+   },
+   {
+    "name": "Big Hello",
+    "warn": 75,
+    "factor": 1.9,
+    "shape": "zone",
+    "size": 7,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Phase 2. It takes a long run from far away."
+   }
+  ],
+  "phases": [
+   "100 to 50: small bumps from three sides. Its door is shut.",
+   "50 to 0: it takes longer runs, and its door flies open at each bump. Inside, the table is laid for eight."
+  ],
+  "trick": "It always bumps the side of the market where the team stands. Walk to the side with the hay. The bump is soft there, and its door stays open twice as long.",
+  "weak_moment": "After each bump the red door hangs open for two seconds, or four at the hay. Tap the doorstep, and the team runs over its grass and hits it.",
+  "ends": "It stops one step away from the market and does not dare to come closer. Junia shouts a new street name: FRIENDLY ACRE, NUMBER ONE. It gets a house number, and its chimney does not stop smoking all night.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "big_rustle",
+  "name": "The Big Rustle",
+  "title": "As big as people say",
+  "chapter": 21,
+  "stage": 6,
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "huge",
+  "look": "First: only a huge moving shape in tall grass, with two far apart yellow lights. Then smaller with each cut. At the end: a brown animal as big as a cat, very large soft ears, a stripe of white on its nose, deeply embarrassed.",
+  "story": "Everyone in Driftgrass has heard the Big Rustle, and each person describes another animal. It has six legs, or wings, or a hat. The truth is that it grew with every story, because it hides in what people say about it. It never wanted to be big. It only did not know how to correct them.",
+  "personality": "Terribly shy. Roars, and then listens if anybody was offended.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 1.05,
+   "defence": 0.85,
+   "speed": 4.3,
+   "poise": 0.85
+  },
+  "attacks": [
+   {
+    "name": "Something Runs",
+    "warn": 42,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The grass opens in a straight line towards you, with a white star between the stalks."
+   },
+   {
+    "name": "Something Jumps",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "none",
+    "text": "A big dark shadow in the grass. Then a loud thump."
+   },
+   {
+    "name": "Terrible Roar",
+    "warn": 60,
+    "factor": 0.7,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "All the grass lies flat for a moment. Now you see its real size."
+   },
+   {
+    "name": "Panic",
+    "warn": 45,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Phase 2. A very small animal runs between your feet, with all its courage."
+   }
+  ],
+  "phases": [
+   "100 to 40: it is huge. Each strip of grass that the team cuts makes it one size smaller, and its blows weaker.",
+   "40 to 0: only one bush is left. The thing inside is as big as a cat, and it goes on fighting because everyone is looking."
+  ],
+  "trick": "Its size is the size of the grass around it. Tap the tall grass, and the team cuts it. Cut first and hit later. The star shines through the stalks and shows where it hides.",
+  "weak_moment": "After the Terrible Roar the grass lies flat, and it needs three seconds to hide again.",
+  "ends": "It puts both ears over its eyes. A small girl, Nonie Pike, walks through all of you and picks it up. \"It is only little,\" she says, very angry. From now on it lives on her isle, and it still sounds enormous.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "old_contrary",
+  "name": "Old Contrary",
+  "title": "The compass that was right once",
+  "chapter": 22,
+  "stage": 3,
+  "force": "Iron",
+  "role": "Trapper",
+  "size": "large",
+  "look": "A brass compass as big as a cart wheel on six thin bent drawing-pen legs. Cracked glass, cream dial, one long needle in signal red. A small tin label hangs from the rim: OUT OF ORDER. The turning middle of the needle is its eye.",
+  "story": "In the first spring, Old Contrary pointed out of the harbour and shook. It meant: the winter is over, sail now. Nobody wanted to hear that, because the key was lost and nobody would say so. They wrote \"out of order\" on a label and shut the drawer. Since that day it has pointed the wrong way, to everyone, on purpose.",
+  "personality": "Shakes with delight each time somebody follows it.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.0,
+   "defence": 1.05,
+   "speed": 3.2,
+   "poise": 1.0
+  },
+  "attacks": [
+   {
+    "name": "That Way",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "zone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "First the needle points at one painted corner and shakes: danger! Then the other three corners turn red. It lies. Its corner is the safe one."
+   },
+   {
+    "name": "Needle Work",
+    "warn": 42,
+    "factor": 1.1,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "It bends down and stabs three times in a row."
+   },
+   {
+    "name": "Lost Your Way",
+    "warn": 54,
+    "factor": 0.6,
+    "shape": "circle",
+    "size": 4,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "The dial flashes. If nobody blocks it, the whole hull turns around, and the bow looks the wrong way."
+   },
+   {
+    "name": "Every Way at Once",
+    "warn": 66,
+    "factor": 1.4,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Phase 2. The needle turns two full rounds."
+   }
+  ],
+  "phases": [
+   "100 to 50: it points at the safe corner and hopes that you run away from it.",
+   "50 to 0: it has seen that you know. Now it points three times quickly, and only the last one counts."
+  ],
+  "trick": "It says \"danger\" about the only safe corner. When the needle points at a corner, walk there and stay. When its dial has turned the team around, drag the front back.",
+  "weak_moment": "When you stand in the safe corner, it taps its own glass in anger for three seconds. Hit the glass.",
+  "ends": "Isaura wipes the label clean and looks at the dial. \"You were right,\" she says. \"It was spring.\" The needle shakes once and turns to true north, for the first time in three hundred years. She takes it along.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "first_passenger",
+  "name": "The First Passenger",
+  "title": "Are we there yet?",
+  "chapter": 22,
+  "stage": 6,
+  "force": "Echo",
+  "role": "Defender",
+  "size": "large",
+  "look": "A tall polite figure of green moss that grew over a waiting traveller's coat and hat. Two warm white lights under the brim. In one hand a neat brown suitcase, in the other a ticket. A snail sleeps on his shoulder.",
+  "story": "He bought the first ticket for the first journey of the first isle. They told him to take a seat, it would only be a moment. He took a seat. The moss came in the second year, and he did not want to complain. He is still in a very good mood, but he has begun to ask.",
+  "personality": "Polite to the last hit. Lifts his hat before each blow with the suitcase.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.0,
+   "defence": 1.15,
+   "speed": 1.6,
+   "poise": 1.15
+  },
+  "attacks": [
+   {
+    "name": "Are We There Yet",
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "He asks, and the question gets louder. Stand in the bright spot and turn the front to him. That is an answer, and he is calm again."
+   },
+   {
+    "name": "Suitcase",
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 2.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "He has packed for every weather. It is heavy."
+   },
+   {
+    "name": "Excuse Me",
+    "warn": 51,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "He wants to look out of the window, and you stand in front of it."
+   },
+   {
+    "name": "Next Bench",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "Phase 2. He sits down where you stand. All of him."
+   }
+  ],
+  "phases": [
+   "100 to 50: he asks every 20 seconds, and in between he hits with his suitcase.",
+   "50 to 0: he asks every 10 seconds. The suitcase opens, and three hundred years of moss fall out."
+  ],
+  "trick": "Hits on his chest sink into his coat. When he asks, one spot on the floor shines. Stand the team there and turn the front to him. Each answer makes the moss fall off one side.",
+  "weak_moment": "After an answered question he puts the suitcase down for three seconds to look for his ticket.",
+  "ends": "Teo takes the ticket and stamps it with a screwdriver. \"Next stop, the sea. Have you got everything?\" The Passenger sits down again, very straight, with the suitcase on his knees. He can wait now. Somebody told him where.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "lord_goodmorning",
+  "name": "Lord Goodmorning",
+  "title": "He greets everyone",
+  "chapter": 23,
+  "stage": 3,
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "large",
+  "look": "A tall thin gentleman made of ninety lost shirts, blown full by warm wind: white, striped, one bright yellow. Sleeves stick out on all sides, and every empty cuff waves. A collar stands up at the top, and in it are two kind white lights.",
+  "story": "In the Moored Isles people tie down their washing, because the wind takes it. Nobody asked what the wind does with it. It wears it. It learned one thing from watching people: when you meet someone, you say good morning and shake hands. It has one hundred and eighty sleeves, and it takes manners seriously. Each handshake knocks somebody over a wall.",
+  "personality": "Hurt, deeply, if you do not greet back.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.05,
+   "defence": 0.9,
+   "speed": 3.8,
+   "poise": 0.9
+  },
+  "attacks": [
+   {
+    "name": "Good Morning",
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "He puts out twenty hands at the same time. Turn the front to him in time: that is a handshake, and he must bow."
+   },
+   {
+    "name": "After You",
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "He sweeps his arm to let you go first. The wind goes first."
+   },
+   {
+    "name": "Long Sleeves",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Four sleeves reach out, one after the other, and snap back like washing in a storm. Keep the front on him for all four."
+   },
+   {
+    "name": "Pleased to Meet You All",
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "Phase 2. He greets everybody at the same time."
+   }
+  ],
+  "phases": [
+   "100 to 50: he greets the team from the front, from the sides and from behind. A back that is turned to him hurts his feelings.",
+   "50 to 0: fewer shirts, faster manners. He greets the walls, the birds and his own shadow."
+  ],
+  "trick": "He walks around the team and greets it from every side. Turn the front to him in time. An answered greeting costs him ten shirts. An ignored one gives him two back.",
+  "weak_moment": "After a turn in time he shakes the hand of the hero at the bow and bows to the floor for three seconds. Tap the collar.",
+  "ends": "Only one small shirt is left. Pip Tansey comes down the steps and gives it the best salute of his life. The last sleeve salutes back. Then it is only a warm wind that goes once round Pip. In the morning, ninety people find their shirts on the doorstep, folded.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "door_to_door",
+  "name": "Door-to-Door",
+  "title": "It has lost its house",
+  "chapter": 23,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Defender",
+  "size": "huge",
+  "look": "A walking heap of eleven lost front doors in eleven faded colours, joined like a paper fan on hinge legs. One door in the middle is dark green with warm light under it. Brass knockers rattle. Two eyes look through letter slots.",
+  "story": "Every house that fell from the isles lost its door first. The doors met in the clouds and decided to look for their house together. They walk from town to town and stand before each home and wait. It has never been the right one. People shout at them to go away, and they go. They have learned to stand very still, so that nobody notices them.",
+  "personality": "Stops in a fight to wipe its feet.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 0.95,
+   "defence": 1.2,
+   "speed": 1.5,
+   "poise": 1.2
+  },
+  "attacks": [
+   {
+    "name": "Not Today",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One big door slams in your face."
+   },
+   {
+    "name": "Draught",
+    "warn": 54,
+    "factor": 0.8,
+    "shape": "cone",
+    "size": 6,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "Two doors stand open, and a cold wind blows through."
+   },
+   {
+    "name": "Fall In",
+    "warn": 63,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Three doors fall forward like dominoes, one, two, three."
+   },
+   {
+    "name": "Who Is It",
+    "warn": 60,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Phase 2. All doors open at the same time to look at you. The star shines in the green one."
+   }
+  ],
+  "phases": [
+   "100 to 50: it hides among doors that stand in the snow. All of them look the same.",
+   "50 to 0: it runs from door to door and knocks. It is no longer hiding. It is asking."
+  ],
+  "trick": "Only the green door has a light under it. Walk up to it and tap it twice, like a real knock. It cannot leave a knock without an answer.",
+  "weak_moment": "When you knock at the green door, it opens for four seconds. Inside is a small warm hall with a coat hook. The team hits the frame. Nobody touches the hook.",
+  "ends": "The people of Quench come with tools and wood. They have eleven doors now and no houses, so they build the houses. By evening there is a new street, and every door in it opens at the first knock.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "little_nearly",
+  "name": "Little Nearly",
+  "title": "The lightning that has never landed",
+  "chapter": 24,
+  "stage": 3,
+  "force": "Storm",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "A child-sized bolt of white and violet lightning in the shape of a running figure. Hair stands up like sparks. Big round golden eyes. Bare feet of light that never touch the iron. Thin black burnt lines all around it.",
+  "story": "Every lightning wants to land once. That is the whole job. Little Nearly was born in a storm that has no ground below it, and it has missed for ninety years. It jumped at the chain more than four thousand times. In the last moment it always closes its eyes.",
+  "personality": "Says \"nearly\" after each miss, first proud, then quiet.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 1.15,
+   "defence": 0.85,
+   "speed": 4.5,
+   "poise": 0.8
+  },
+  "attacks": [
+   {
+    "name": "Nearly",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It runs along the link and jumps. It misses you by one step, if you take that step."
+   },
+   {
+    "name": "Three Tries",
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Three bolts in a row. The rhythm is short, short, long."
+   },
+   {
+    "name": "Eyes Closed",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 3.5,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "It jumps high, closes its eyes and hopes. Nobody knows where it comes down. It does not know either."
+   },
+   {
+    "name": "Again",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Phase 2. It turns in the air and comes back at once."
+   }
+  ],
+  "phases": [
+   "100 to 50: wild jumps in all directions. Dry spots appear where it nearly landed.",
+   "50 to 0: it is tired, and it jumps at the hero at the bow only. It looks at that hero first."
+  ],
+  "trick": "Stand the team on a dry spot. Its next bolt then has a white star and comes straight to you. Turn the front to it, and for once it does not have to guess.",
+  "weak_moment": "When the hero at the bow catches it on a dry spot, it stands still for three seconds and looks at its own feet.",
+  "ends": "Anselm puts the end of Low Note on the iron and holds the other end up. \"Here,\" he says. \"Eyes open.\" It lands. It makes a very small sound. It looks at the spot for a long time, and then it runs down the chain to tell the storm.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "lull",
+  "name": "The Lull",
+  "title": "Sit down, you look tired",
+  "chapter": 24,
+  "stage": 6,
+  "force": "Echo",
+  "role": "Helper",
+  "size": "huge",
+  "look": "A huge soft shape of cream and pale gold cloud, like a blanket with a face half asleep. Slow long arms with round ends. It holds one lamp with warm light. Behind it: grey storm without sound. No sharp line anywhere.",
+  "story": "Every storm has a quiet place in the middle. This one has been alone with its quiet for three hundred years, and it wants to share it. Whoever sits down here feels well at once and forgets where they wanted to go. Some of the Loosed sat here for a week, and they still speak of it kindly. It means no harm. It only thinks that nobody should ever have to stand up again.",
+  "personality": "Tucks in every hero that it knocks down.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 0.85,
+   "defence": 0.95,
+   "speed": 0.8,
+   "poise": 1.25
+  },
+  "attacks": [
+   {
+    "name": "Stay a Little",
+    "warn": 60,
+    "factor": 0.0,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "A warm light on the floor. It heals you a little, and it makes you slower and slower."
+   },
+   {
+    "name": "Blanket",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "It lays one arm over everyone. It is soft, and it weighs as much as a house."
+   },
+   {
+    "name": "Hush Now",
+    "warn": 51,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A low hum rolls outwards. Turn the front to it, and everybody stays awake."
+   },
+   {
+    "name": "Five More Minutes",
+    "warn": 66,
+    "factor": 1.7,
+    "shape": "cone",
+    "size": 6,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "Phase 2. It is sad that you want to go, and it breathes out."
+   }
+  ],
+  "phases": [
+   "100 to 50: it is kind. The healing is real. A team that takes too much of it sits down for three seconds, and no tap helps.",
+   "50 to 0: the lamp gets brighter, and there are more warm places than cold ones."
+  ],
+  "trick": "Its warm light heals and slows. After three seconds in it, the heroes sit down. Take a little, then tap the cold floor and walk on.",
+  "weak_moment": "It yawns after \"Hush Now\". The yawn is three seconds long, and the lamp hangs low. Hit the lamp.",
+  "ends": "Otta puts her shield down. \"One minute,\" she says to it. \"We will take one minute. Then we go, and you wave.\" The Lull thinks about this. It has never heard of a rest that ends. It moves over on the bench and makes room.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "grandfather_itch",
+  "name": "Grandfather Itch",
+  "title": "He does not know that you are there",
+  "chapter": 25,
+  "stage": 3,
+  "force": "Frost",
+  "role": "Slow heavy",
+  "size": "huge",
+  "look": "The back of an enormous calm sea animal, blue-grey with old white scars, green weed and orange starfish on it like a garden. One big flipper. One brown eye, half closed, bigger than a hero. The rest stays below the water.",
+  "story": "Three hundred years ago a chain came down into his bay, and it was exactly the right height. Since then he comes each day to rub his back on it. There is one spot that he has never reached. He has moved the reef nine metres in the attempt. When the lock opens, the chain will be gone, and nobody has told him.",
+  "personality": "Hums while he scratches. The fish know the tune.",
+  "stats": {
+   "hp": 1.25,
+   "attack": 1.1,
+   "defence": 1.1,
+   "speed": 0.0,
+   "poise": 1.25
+  },
+  "attacks": [
+   {
+    "name": "Scratch",
+    "warn": 60,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "He rubs his back on the chain. That half of the reef goes under water."
+   },
+   {
+    "name": "Left a Bit",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The chain swings over the reef, low and heavy. The star shines on the chain."
+   },
+   {
+    "name": "Flipper",
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "He pats the reef, as one pats a dog."
+   },
+   {
+    "name": "Sigh",
+    "warn": 66,
+    "factor": 0.9,
+    "shape": "ring",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "He breathes out. The wind is warm and smells of fish."
+   }
+  ],
+  "phases": [
+   "100 to 50: he scratches on the left side, and you look for the spot. Hits in the wrong place only tickle him.",
+   "50 to 0: you are close. He leans in with his whole weight, and the reef tips towards the water."
+  ],
+  "trick": "The itch wanders. A starfish sits on the right spot. It opens its arms when the team stands close. Tap it: every hit there counts double.",
+  "weak_moment": "After \"Sigh\" his eye closes for four seconds, and his whole back lies still above the water.",
+  "ends": "Otta climbs up with her iron ladle and scratches, a little to the left. The eye opens wide. Then it closes. He makes a sound that three isles can hear. He sinks down to sleep, and she leaves her second ladle in the rock for him, at the right height.",
+  "drop": "common and 1 core"
+ },
+ {
+  "id": "still_looking",
+  "name": "Still Looking",
+  "title": "The pool that kept a face",
+  "chapter": 25,
+  "stage": 6,
+  "force": "Ink",
+  "role": "Trapper",
+  "size": "large",
+  "look": "A tall kneeling woman of dark clear water that rises from a round pool. Long wet sleeves, hair like weed, a captain's cap of white shells. Her face is only a reflection, with two pale lights. Her hands move over the floor all the time.",
+  "story": "For the rest of her life the first captain searched the floor of this hall for one small key. She looked into the pool each day. Pools have little to do, and this one learned her by heart. When she was gone, it got up and went on. It does not know what a key is. It only knows three sentences. It is lost. It is my fault. They must not know.",
+  "personality": "Says sorry to every stone that it turns over.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.1,
+   "defence": 0.95,
+   "speed": 2.6,
+   "poise": 1.0
+  },
+  "attacks": [
+   {
+    "name": "It Must Be Here",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Both hands sweep over the floor and take you along."
+   },
+   {
+    "name": "Under This One",
+    "warn": 57,
+    "factor": 1.6,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "none",
+    "text": "She lifts a stone to look below it and lets it fall."
+   },
+   {
+    "name": "Do Not Tell Them",
+    "warn": 60,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "The lamp goes out for a moment. Only the star is left. A cold wave runs from wall to wall."
+   },
+   {
+    "name": "I Had It in My Hand",
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Phase 2. All the water in the hall comes to her hands, and then falls."
+   }
+  ],
+  "phases": [
+   "100 to 50: she searches and does not look at you. She only pushes you out of the way.",
+   "50 to 0: she has seen that Ilo hides something behind his back. Now she searches you."
+  ],
+  "trick": "The hero at the bow carries the lamp, and it lights only what the front looks at. Turn the light on her, and she goes to the nearest dark stone and lifts it.",
+  "weak_moment": "When she lifts a stone, she looks under it for two seconds. Once in phase 2 the key shines at Ilo's place. Tap it: he holds it up, and she stops for five.",
+  "ends": "Brisa takes the key and puts it into the open wet hands. The water closes around it. It looks at the tag for a long time. \"Oh,\" says the pool. Then it is only a pool, and the key lies on the edge, quite dry.",
+  "drop": "common and 1 core"
+ }
+]

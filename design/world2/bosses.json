@@ -1,0 +1,713 @@
+[
+ {
+  "id": "the_queue",
+  "name": "The Queue",
+  "title": "Forty coats that will not lose their place",
+  "chapter": 6,
+  "force": "Echo",
+  "size": "huge",
+  "look": "Forty long coats in one line, grown together at the sleeves like a caterpillar on eighty empty boots. Grey, brown, navy, one bright green. Hats float over the collars, with two pale lights under each brim. In every breast pocket is a small folded slip.",
+  "story": "Thirty years ago forty people stood in line for window nine. They came every day, and in the evening each of them left a coat on the floor to keep the place and went home for supper. Then the window was closed. The people waited one more week, then one more month, and at last they stayed at home, one after the other. Nobody liked to take the coat away, because that would have meant that they had given up. The coats stood up in the end and kept the places themselves. They are very good at it.",
+  "personality": "Polite, stubborn and deeply offended by anyone in a hurry. It clears forty throats at once.",
+  "holds": "Its place in the line. If one coat steps out, then somebody has stopped waiting. In each pocket is the same question on a slip of paper: is there news of the sixty ships?",
+  "rest": "Window Nine comes up the stairs on its four table legs and sits down in the old gap. The sign says NEXT. The coats step forward one by one and hand in their slips. The window has no news. It stamps each slip RECEIVED. That is not an answer, but somebody has taken the question. The green coat goes last, and Oona carries it home.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 0.95,
+   "defence": 0.95,
+   "speed": 1.6,
+   "poise": 1.0
+  },
+  "phases": [
+   {
+    "name": "One Line",
+    "from": 100,
+    "to": 65,
+    "text": "The coats stand in one long line and move up step by step. The front fights with elbows, and the middle reacts only when somebody pushes in."
+   },
+   {
+    "name": "Two Lines",
+    "from": 65,
+    "to": 30,
+    "text": "The line splits and stands on both sides of the hall. Four of the coats hold up numbers, and they strike in that order."
+   },
+   {
+    "name": "The Back Is the Front",
+    "from": 30,
+    "to": 0,
+    "text": "The line turns round, because the last ones have waited just as long. The green coat leads now, and the whole Queue swings like a gate."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Move Up",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "All eighty boots take three steps at once. The bow stops the first coat, and the other thirty-nine bump into its back."
+   },
+   {
+    "name": "Elbows",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 45,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 2.4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 75,
+    "text": "The first four coats make themselves wide, left and right, in quick rhythm."
+   },
+   {
+    "name": "No Pushing In",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 90,
+    "text": "A red field appears where the team stands between the coats. All sleeves close there. Walk out by the shortest way."
+   },
+   {
+    "name": "Take a Number",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 1.8,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 110,
+    "text": "Four coats around the team hold up the numbers 1 to 4. The white star shines on each of them in turn, and a heavy boot follows. Turn the front from number to number, in that order."
+   },
+   {
+    "name": "Closing Time",
+    "phases": [
+     2
+    ],
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 80,
+    "text": "The two lines walk toward each other over a red strip and meet like doors."
+   },
+   {
+    "name": "Turn Around",
+    "phases": [
+     3
+    ],
+    "warn": 63,
+    "factor": 1.7,
+    "shape": "ring",
+    "size": 5,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 150,
+    "text": "The whole Queue swings in a circle around the green coat. It is safe right next to the green coat, so tap the ground there."
+   }
+  ],
+  "arena": "The Long Landing, a white hall with a painted line on the floor and an empty square in the wall, where window nine was. The painted line shows where the Queue will go next. Rows of waiting chairs along the walls break when it swings.",
+  "party_trick": "Once in each phase, a place becomes free at the end of the line: four painted footprints. Walk the team there and drag the front along the line, so that all four stand in it properly. The Queue calms down and turns its back for 5 seconds.",
+  "lines": {
+   "start": "EXCUSE ME. THERE IS A QUEUE.",
+   "phase2": "WE WERE HERE FIRST.",
+   "phase3": "THE BACK IS THE FRONT NOW. THAT IS FAIR.",
+   "end": "...NEXT?"
+  },
+  "reward": "Double coins, 3 seal wax, a coat button, and a slip of paper with a question that will get its answer in the Fleet",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Coat Forty-One"], "when": "first win"}
+ },
+ {
+  "id": "dead_letter",
+  "name": "The Dead Letter",
+  "title": "The stag that wants to arrive",
+  "chapter": 7,
+  "force": "Wind",
+  "size": "huge",
+  "look": "A tall stag folded from thousands of yellowed letters, with sharp creases and handwriting on every side. Antlers of bare white branches with envelopes hanging from them. Old stamps are its eyes. A blue wax seal glows in its open chest like a heart.",
+  "story": "Forty years ago sixty ships left in one night. The families did not know where to write, so they wrote anyway: to the captain, to the storm, to Papa. The Registry had no address and did not want to say so. It told the couriers to hang the letters in the wood, and the last courier who did it was a boy of twelve. The letters hung there in all weathers, and each one still had something to say. One windy night they folded themselves together into something with legs. It runs to every lit window and stops in front of it, because the name on the door is wrong. In the morning people find hoof marks and one loose page.",
+  "personality": "Gentle and in a terrible hurry. It bows its head to read every face, and it is wrong every time.",
+  "holds": "Every word that somebody wanted to say. It thinks that if it stops running, it will only be paper, and then nobody has ever written anything.",
+  "rest": "It lies on the hill and breathes. Ilo breaks a seal for the first time in his life and reads one letter aloud. 'The roof is mended. You can come home now.' The stag puts its head down on his boots. A letter arrives when somebody hears it. It unfolds slowly, page by page, and Ilo packs the pages into his bag. Now it is somebody's job.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.0,
+   "defence": 0.85,
+   "speed": 3.6,
+   "poise": 0.9
+  },
+  "phases": [
+   {
+    "name": "Folded",
+    "from": 100,
+    "to": 65,
+    "text": "The stag runs across the hill with the wind and turns at the edge. Loose sheets show the direction of the next run."
+   },
+   {
+    "name": "Every Address",
+    "from": 65,
+    "to": 30,
+    "text": "It folds itself into four small stags, one for each hero. Only one of them carries the blue seal, and only that one can really be hurt. After each run they change places."
+   },
+   {
+    "name": "Unfolded",
+    "from": 30,
+    "to": 0,
+    "text": "It is one stag again, but its creases are open. Between the runs it opens into one enormous sheet that covers half of the hill."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Dear",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 70,
+    "text": "It lowers its antlers and runs straight at one hero, with the wind behind it. A front that points at it stops the run."
+   },
+   {
+    "name": "Sharp Crease",
+    "phases": [
+     1,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2.6,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 50,
+    "text": "It folds one leg new and kicks with the edge."
+   },
+   {
+    "name": "Rain of Paper",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 57,
+    "factor": 1.1,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 60,
+    "text": "Heavy bundles fall on red circles. They stay on the ground, and the wind takes them away with the next run."
+   },
+   {
+    "name": "Every Address at Once",
+    "phases": [
+     2
+    ],
+    "warn": 60,
+    "factor": 0.9,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 90,
+    "text": "The four small stags run at the team at the same moment, from four sides. Turn the front to the one with the star. The other three only ruffle your hair."
+   },
+   {
+    "name": "Return to Sender",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "cone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 60,
+    "text": "It shakes its antlers, and all envelopes fly out in a red cone at whoever hit it last. Walk to its side."
+   },
+   {
+    "name": "Unfold",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 2.0,
+    "shape": "zone",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 180,
+    "text": "The stag opens into one great sheet with a crease in the middle and claps shut. One half of the hill turns red. Go to the other half."
+   }
+  ],
+  "arena": "A round hill of short grass with no trees, the edge open to the storm. The wind changes side every 15 seconds. Ilo's lamp stands in the middle. Far below, the windows of Inkstair go out one after another as it gets late.",
+  "party_trick": "In phase 2 four small stags stand around the team, and they look the same. The white star shines only on the one that hides the blue seal. Turn the front to it, then tap it before they mix again. The other three are only paper, and paper flies past.",
+  "lines": {
+   "start": "DEAR. DEAR. DEAR.",
+   "phase2": "WHERE DO YOU LIVE NOW?",
+   "phase3": "I HOPE THIS FINDS YOU. I HOPE THIS FINDS YOU.",
+   "end": "...YOURS."
+  },
+  "reward": "Double coins, 3 seal wax, Ilo Fenn, and a bag of letters that the party can bring to Tarpaulin later",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Unpaid Postage"], "when": "first win"}
+ },
+ {
+  "id": "tollkeeper",
+  "name": "The Tollkeeper",
+  "title": "The gate that raised its price for two hundred years",
+  "chapter": 8,
+  "force": "Storm",
+  "size": "huge",
+  "look": "A stone road gate that walks on its two gateposts like legs. Two iron doors hang between them like a coat. On top a slate roof with a lantern as one yellow eye. A red and white bar is its arm. On its back an iron money box, too full to close.",
+  "story": "The man who built Terrace Road died on its last bend. The other builders put up a gate and gave it one order: one coin from each traveller, for his widow Philippa. The coins bought her bread, then a roof, then a cow. She died at ninety-one, and nobody told the gate. The box was not emptied any more, so the gate thought that people paid too little. It raised the price a bit each year, because she must be older now, and old people need more. The travellers complained, then they paid, then they took the long way round. When nobody came at all, the gate stood up and went to look for them.",
+  "personality": "Stern in front, worried behind. It says the price first and 'please' very quietly after it.",
+  "holds": "The money box. It has carried 406,000 coins on its back for a woman who needed one cow. It cannot open, because then nobody would look after her.",
+  "rest": "Olwen, who is Philippa's family, brings the gate to a small stone beside the road and reads it aloud. 'She had enough. She bought a cow.' The gate asks once more if it is paid. Then it sits down where it stood two hundred years ago, opens both doors and puts the box on the ground. The coins repair the road. The bar stays up.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 1.05,
+   "defence": 1.2,
+   "speed": 1.2,
+   "poise": 1.2
+  },
+  "phases": [
+   {
+    "name": "The Price",
+    "from": 100,
+    "to": 65,
+    "text": "It turns its iron doors to the front of the team and takes almost no damage there. The box on its back is open to everyone who gets behind it."
+   },
+   {
+    "name": "The New Price",
+    "from": 65,
+    "to": 30,
+    "text": "The rain gets heavy and the number on its sign jumps. It turns faster now, so nobody can simply run round it. It also lies down across the road."
+   },
+   {
+    "name": "For Philippa",
+    "from": 30,
+    "to": 0,
+    "text": "The lid of the box breaks. Between its hits, the gate holds the lid shut with its bar arm. It fights worse and hits harder, and coins roll down the road with the water."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Barrier",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 3.4,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 70,
+    "text": "The red and white bar comes down, first left, then right. One block is enough for both."
+   },
+   {
+    "name": "Exact Change",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 54,
+    "factor": 1.1,
+    "shape": "cone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 60,
+    "text": "It throws back a fistful of coins that were not the right ones."
+   },
+   {
+    "name": "The Price Has Gone Up",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 90,
+    "factor": 0,
+    "shape": "circle",
+    "size": 1,
+    "answer": "either",
+    "effect": "none",
+    "opening": 110,
+    "text": "The gate stands still, and the number on its sign turns. Tap the box, and the team runs round to it. If nobody hits the box in time, the next attack is 30% stronger."
+   },
+   {
+    "name": "Iron Doors",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 80,
+    "text": "Both doors swing out and shut again with a bang. Turn the front in time, and one door hits the other. They stay open longer than after Barrier."
+   },
+   {
+    "name": "Across the Road",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 72,
+    "factor": 2.2,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 190,
+    "text": "It falls forward over the whole width of the road. Only the open doorway is safe. Tap the ground there, and the gate falls around the team."
+   },
+   {
+    "name": "Two Hundred Years of Coins",
+    "phases": [
+     3
+    ],
+    "warn": 60,
+    "factor": 1.4,
+    "shape": "ring",
+    "size": 5.5,
+    "answer": "walk",
+    "effect": "slow",
+    "opening": 130,
+    "text": "The lid flies off, and coins roll out in a ring. They stay on the ground and make it slippery."
+   }
+  ],
+  "arena": "The top bend of Terrace Road, a wide stone curve in the rain with a wall on one side and nothing on the other. Water runs over the stones from left to right. A small mossy stone stands at the edge. Nobody can break it, and the gate never steps on it.",
+  "party_trick": "This boss has a door, so use it. Turn the front to its white star in time, and both doors hang open for 4 seconds. Tap the ground behind the gate. The whole team walks through it and stands at the money box. The gate needs a moment to find out where you went.",
+  "lines": {
+   "start": "TOLL. FOUR HUNDRED AND SIX THOUSAND. ...PLEASE.",
+   "phase2": "THE PRICE HAS GONE UP. SHE NEEDS MORE.",
+   "phase3": "SHE IS OLD NOW. SHE MUST BE COLD.",
+   "end": "PAID? THEN. GO THROUGH."
+  },
+  "reward": "Double coins, 3 seal wax, a free road, and the first coin that the gate ever took",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Stair Knees"], "when": "first win"}
+ },
+ {
+  "id": "the_index",
+  "name": "The Index",
+  "title": "The machine that is always one short",
+  "chapter": 9,
+  "force": "Iron",
+  "size": "huge",
+  "look": "A round tower of a thousand small oak drawers with brass handles, as high as a house, turning on iron rails. Two green lamps as eyes slide up and down between the rows. Long arms of jointed card trays. Each open drawer is lined with blue felt, like a small bed. One small empty slot is dark.",
+  "story": "The Index has one card for each person in the book, and every night it counts them. When a name is struck, the clerks put a grey slip in the gap, and the count is still right. Ten years ago they were in a hurry: they took one card out, forgot the slip and told the machine that there had never been such a person. The Index counted, and one was missing. It reported this on 3,650 nights, and nobody came. In the end it began to search by itself. Now it files everyone who comes near, in case it is them. It writes a card for each guest, with a name, a height and one honest remark, and it puts them to bed in blue felt. In the whole Registry it is the only one that never agreed to forget her.",
+  "personality": "Exact, tireless and close to tears. It says 'please hold still' as other people say 'please help me'.",
+  "holds": "One empty slot between VANTAR, BRISA and VARLEY, TOM. It cannot leave a gap alone. It would rather put the wrong person in it than nobody.",
+  "rest": "Brisa takes a blank card and writes: Vantar, Isaura. She puts it behind her own. The Index counts from the beginning, out loud, and nobody dares to speak. It takes a long time. Teo sits down. Then the number is right. All drawers close softly, one after another, and the locked one at the bottom opens: two winters of numbers in Isaura's hand.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 0.8,
+   "poise": 1.1
+  },
+  "phases": [
+   {
+    "name": "A to Z",
+    "from": 100,
+    "to": 65,
+    "text": "The tower stands in the middle and opens drawers on the side where the team is. It tries to file one hero, and only one."
+   },
+   {
+    "name": "Out of Order",
+    "from": 65,
+    "to": 30,
+    "text": "The tower moves on its rails and the shelves around it slide. It can file two heroes at once, in two different drawers."
+   },
+   {
+    "name": "Count Again",
+    "from": 30,
+    "to": 0,
+    "text": "All thousand drawers hang open, and it counts louder and louder. It always stops at the same dark slot. There it does not move, and every hit counts."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Drawer",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "One long drawer shoots out at chest height and goes in again. The hero at the bow can push it shut."
+   },
+   {
+    "name": "Filed",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 66,
+    "factor": 0.6,
+    "shape": "circle",
+    "size": 1.8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 80,
+    "text": "A tray arm comes down on a red circle and files whoever stands there. The card says: ONE HERO. WARM. TALKS. The drawer with that hero's letter begins to shake."
+   },
+   {
+    "name": "Loose Cards",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 54,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 4.5,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 60,
+    "text": "A drawer empties itself, and a hundred sharp little cards fly out."
+   },
+   {
+    "name": "Cross Reference",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 60,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "opening": 90,
+    "text": "Two red lines cross the room, and two shelves race along them. SEE ALSO, says the machine. Stand in one of the four corners between the lines."
+   },
+   {
+    "name": "Full Turn",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "circle",
+    "size": 4,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 100,
+    "text": "The whole tower spins once with all drawers out."
+   },
+   {
+    "name": "One Short",
+    "phases": [
+     3
+    ],
+    "warn": 84,
+    "factor": 2.0,
+    "shape": "ring",
+    "size": 7,
+    "answer": "turn",
+    "effect": "stun",
+    "opening": 200,
+    "text": "It counts to the end and slams a thousand drawers shut in one ring of noise. Then it looks at the dark slot and is quite still."
+   }
+  ],
+  "arena": "A round hall with rails in the floor and four tall shelves on them. In phase 2 the shelves slide: they block drawers and cards, and they can crush. High up in the tower is one small dark slot. A thin light falls on it.",
+  "party_trick": "A filed hero is out of the fight, and the portrait shows a letter. The drawer with that letter shakes. The tower opens drawers only on your side, so walk round until you see it, then tap it. The hero jumps out with a free strike. If the bow is filed, the next hero takes the bow.",
+  "lines": {
+   "start": "ONE IS MISSING. IT MAY BE YOU. PLEASE HOLD STILL.",
+   "phase2": "YOU ARE OUT OF ORDER. ALL OF YOU.",
+   "phase3": "COUNT AGAIN. ONE SHORT. COUNT AGAIN. ONE SHORT.",
+   "end": "COUNT CORRECT. GOOD NIGHT."
+  },
+  "reward": "Double coins, 3 seal wax, Isaura's proof, and your own card to keep",
+  "gear_gift": {"tier": "SR", "choose": 1, "of": ["Smallest Drawer"], "when": "first win"}
+ },
+ {
+  "id": "perpetua_crail",
+  "name": "Perpetua Crail",
+  "title": "Examiner of the Registry, keeper of the red pen",
+  "chapter": 10,
+  "force": "Ink",
+  "size": "medium",
+  "look": "A thin, straight woman of 61 in a dark red coat, buttoned to the chin. Light brown skin, grey hair in a hard knot with two pens through it, one white glove, one red hand. She holds a red pen as long as a boat hook. Tired, clear eyes.",
+  "story": "Thirty years ago her younger brother Hobart counted the storm and called the true number across the market. For that he would have gone into the vault for life. Perpetua was the examiner on duty, and she struck his name, because a man who does not exist cannot be locked up. She meant it for one winter. Then the winter ended, and there was no form to undo it, and she had taught everybody that struck is struck. She has read every name since then as if it were his. Each night at nine she puts bread at a door, and she has never knocked. She believes that a clean book keeps the peace, because she needs to believe it.",
+  "personality": "Precise, fair and unable to be late. She has never made a mistake in the book. She corrects your stance, and she is right.",
+  "holds": "The clean book. If one struck name can come back, then all of them could have come back, on every day of thirty years.",
+  "rest": "Her pen breaks. She stands in front of shelf four with empty hands and does not step aside. Brisa puts her sword down. Ilo says, 'He asked us to tell you that the bread is good.' Perpetua sits. She picks up the short end of the pen, opens the book and writes one name back in, in red, because it is the only colour that she has. Then she gives Brisa the grey file.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.1,
+   "defence": 0.95,
+   "speed": 3.0,
+   "poise": 0.95
+  },
+  "phases": [
+   {
+    "name": "First Reading",
+    "from": 100,
+    "to": 65,
+    "text": "She fights calmly and by the rules, and her red lines divide the room. A wet line hurts whoever walks over it. After 4 seconds it is dry and harmless."
+   },
+   {
+    "name": "Remarks",
+    "from": 65,
+    "to": 30,
+    "text": "She writes notes in the air and hooks one hero at a time out of the group to correct them. She does not look at the bread knife on her desk."
+   },
+   {
+    "name": "Fair Copy",
+    "from": 30,
+    "to": 0,
+    "text": "Her hair comes down, and she stops counting her steps. She crosses out the whole room, and the pen begins to run dry."
+   }
+  ],
+  "attacks": [
+   {
+    "name": "Strike Out",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 48,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 60,
+    "text": "One long red line across the floor, very straight. Walk out to the side where she stands. The line stays wet for 4 seconds."
+   },
+   {
+    "name": "Underline",
+    "phases": [
+     1,
+     2
+    ],
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 55,
+    "text": "A low, fast sweep with the pen, twice, because it was important. One block is enough for both."
+   },
+   {
+    "name": "Full Stop",
+    "phases": [
+     1,
+     2,
+     3
+    ],
+    "warn": 54,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "cracked",
+    "opening": 120,
+    "text": "She drives the tip of the pen into the floor. It sticks, and she has to pull it out with both hands."
+   },
+   {
+    "name": "Margin Notes",
+    "phases": [
+     2,
+     3
+    ],
+    "warn": 51,
+    "factor": 0.9,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "opening": 60,
+    "text": "Three small red notes fly at the team. TOO LOUD. LATE. SLEEVES. The hero at the bow has to read all three."
+   },
+   {
+    "name": "See Me",
+    "phases": [
+     2
+    ],
+    "warn": 66,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "stun",
+    "opening": 80,
+    "text": "The hook of the pen comes down a red strip. Whoever still stands there is pulled in front of her desk. Walk the team there to fetch that hero."
+   },
+   {
+    "name": "Fair Copy",
+    "phases": [
+     3
+    ],
+    "warn": 78,
+    "factor": 2.2,
+    "shape": "zone",
+    "size": 8,
+    "answer": "walk",
+    "effect": "weak",
+    "opening": 170,
+    "text": "Four red lines cross the whole office. One square stays white. Tap it. After this the pen is dry, and she shakes it."
+   }
+  ],
+  "arena": "The Examiner's office high under the roof: grey shelves, one lamp, one desk that nobody may touch. On the desk are a covered plate and a bread knife. Red lines on the floor make small rooms and vanish as they dry. If you broke the pipes, they dry faster.",
+  "party_trick": "She never steps over her own wet line, because that smudges. So her line is a wall for her, too. Walk the team to her side of it, and she has nowhere to go for 4 seconds. Stay on the other side, and she dips her pen: the next line is two lines. Ilo's arrows cross every line.",
+  "lines": {
+   "start": "You are not in order, Captain. Please stand still.",
+   "phase2": "I strike one name so that a thousand can sleep. That is the work.",
+   "phase3": "It is a clean book. It is a clean book. It is a clean book.",
+   "end": "Crail, Hobart. One b. I can still spell it."
+  },
+  "reward": "Double coins, 3 seal wax, Isaura's page, and Perpetua Crail as a person in Inkstair who begins to write names back in",
+  "gear_gift": {"tier": "SSR", "choose": 1, "of": ["Stuck on Tuesday", "Unsigned Robe", "Small Print", "Leaky Pen"], "when": "first win"}
+ }
+]

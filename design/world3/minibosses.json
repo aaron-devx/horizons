@@ -1,0 +1,632 @@
+[
+ {
+  "id": "old_gangway",
+  "name": "Old Gangway",
+  "title": "The front door of Tarpaulin",
+  "chapter": 11,
+  "stage": 3,
+  "force": "Iron",
+  "role": "Defender",
+  "size": "huge",
+  "look": "A gangplank as long as a street, honey-brown wood, two rails like raised arms, a red doormat in the middle. At one end a big round brass knob that turns like a head, with two screws for eyes.",
+  "story": "Every person in Tarpaulin came into the town over this plank, forty years ago, wet and in the dark. It carried all of them, one by one, and it did not bend. Since then no stranger has come, and it has become proud. It judges people by their shoes, because shoes are the only part of a guest that it ever sees. It will never forgive Brisa's boots.",
+  "personality": "Formal. Announces every guest, then throws the guest out.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 0.9,
+   "defence": 1.15,
+   "speed": 0.6,
+   "poise": 1.1
+  },
+  "attacks": [
+   {
+    "name": "After You",
+    "warn": 48,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "The whole plank tips to one side. The brass knob leans the same way one second before."
+   },
+   {
+    "name": "Rail Clap",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Both rails close like two hands."
+   },
+   {
+    "name": "Wipe Your Feet",
+    "warn": 54,
+    "factor": 1.1,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "The doormat shoots up under whoever stands on it. The dust alone slows you."
+   }
+  ],
+  "trick": "The floor of the fight is the enemy itself. Hits count anywhere on the plank, but the brass knob takes much more damage. Tap the knob.",
+  "phases": [
+   "100 to 50%: it tips slowly and lets you see where. It comments on your boots.",
+   "50 to 0%: it tips left and right without a pause, and small sails blow across. The mat moves."
+  ],
+  "weak_moment": "After it has tipped twice, it must straighten itself. The brass knob then lies flat on the deck for three seconds. Be near it.",
+  "ends": "It has felt thousands of feet, and it knows the ones that stay. It lies down flat and lets the party walk across. This is an honour. It says so twice.",
+  "drop": "core"
+ },
+ {
+  "id": "spare",
+  "name": "Spare",
+  "title": "The ship that nobody counted",
+  "chapter": 11,
+  "stage": 6,
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "large",
+  "look": "A plump white lifeboat with one red stripe, no name on her bow, two round lamp eyes and a cork edge like a smile. She floats a hand above the deck and wags her rudder.",
+  "story": "She was the lifeboat of First Promise. On the night of the storm nobody needed her. The people tied up sixty ships, counted sixty ships and went to bed. She has waited for forty years for somebody to be in danger, but Tarpaulin is a careful town. So she began to rescue people anyway: from chairs, from the bath, and one groom from his own wedding.",
+  "personality": "Full of joy. Every fight is a rescue to her, and you are all doing very well.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 0.85,
+   "defence": 0.9,
+   "speed": 4.2,
+   "poise": 0.85
+  },
+  "attacks": [
+   {
+    "name": "I Have You!",
+    "warn": 48,
+    "factor": 0.7,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "She races in a line, scoops up one hero and puts the hero down in the far corner, safe."
+   },
+   {
+    "name": "Bump",
+    "warn": 42,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "She pushes with her soft front. She calls it a hug."
+   },
+   {
+    "name": "Women, Children, You",
+    "warn": 60,
+    "factor": 1.0,
+    "shape": "ring",
+    "size": 4,
+    "answer": "either",
+    "effect": "slow",
+    "text": "She turns in a circle and throws out six cork rings."
+   }
+  ],
+  "trick": "She goes for the hero with the least health, because that one needs her most. Walk out of her red lane in time, and she rescues a bucket.",
+  "phases": [
+   "100 to 50%: she rescues one hero at a time, waits and looks for praise.",
+   "50 to 0%: she thinks that this is a real emergency. At last. She is twice as fast and rings with joy."
+  ],
+  "weak_moment": "After a rescue she stops beside the rescued hero and waits for a thank you. For three seconds she does not defend herself at all. Tap her, and the others come running.",
+  "ends": "Selma comes with her slate and writes: sixty-one. The boat goes very quiet. From that day she lies under the last bridge, just in case.",
+  "drop": "core"
+ },
+ {
+  "id": "good_wheel",
+  "name": "The Good Wheel",
+  "title": "The wheel that nobody steers",
+  "chapter": 12,
+  "stage": 3,
+  "force": "Iron",
+  "role": "Slow heavy",
+  "size": "huge",
+  "look": "A ship's wheel as high as a house, dark oak and polished brass, eight spokes with worn handles. In its hub a round brass face with a small sad mouth. It rolls on its rim.",
+  "story": "When Maud and Ezra were nine, they both wanted the wheel. Their mother took it down, rolled it into the forest and put up two small ones. It was the best wheel in the Fleet, and since that day it has rolled up and down the old yards and looked for a hand. It has thought about it for thirty-five years, and it still does not know what it did wrong.",
+  "personality": "Brave face, long silences. Slows down each time it passes a person, then rolls on.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.1,
+   "defence": 1.05,
+   "speed": 3.2,
+   "poise": 1.15
+  },
+  "attacks": [
+   {
+    "name": "Full Turn",
+    "warn": 54,
+    "factor": 1.7,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It rolls from one end to the other. The worn line on the floor shows the way."
+   },
+   {
+    "name": "Eight Hands",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It spins on the spot, and the handles hit one after the other."
+   },
+   {
+    "name": "Lean",
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "circle",
+    "size": 3.5,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "It tips over like a coin and lands flat."
+   }
+  ],
+  "trick": "It can roll only along its worn line and must turn at the wall. Wait in front of the wall and walk off the line when the floor turns red. The wall does the rest.",
+  "phases": [
+   "100 to 50%: it rolls, turns and rolls back. You can hear it count the spokes.",
+   "50 to 0%: it also jumps across to a second line, and the two lines form a cross."
+  ],
+  "weak_moment": "When it hits the end wall, it wobbles. After it has fallen flat, it needs four seconds to stand up. Nobody ever helps it.",
+  "ends": "The twins come and each lays one hand on it. It turns left with them, then right. \"It was never the wheel's fault,\" says Maud. \"No,\" says Ezra. It is the first thing that they agree on.",
+  "drop": "core"
+ },
+ {
+  "id": "half_mast",
+  "name": "Half-Mast",
+  "title": "The longest funeral in the Fleet",
+  "chapter": 12,
+  "stage": 6,
+  "force": "Echo",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A black signal mast on one thick round foot. A long grey pennant hangs from its middle like a bowed head. Two low white lamps are its eyes. A dry flower is pinned to its chest.",
+  "story": "On the night of the storm one name was missing on First Promise: Silas Pannikin, mess boy, fourteen years old. This mast lowered its pennant to the half for him. Somebody would raise it again in the morning, but in the morning everybody was busy. It has mourned for forty years, with great care. Silas lives two decks below and washes cups.",
+  "personality": "Dignified. Sighs. Will not be hurried by people who did not know him.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.0,
+   "defence": 1.0,
+   "speed": 1.2,
+   "poise": 1.05
+  },
+  "attacks": [
+   {
+    "name": "Pennant Sweep",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "The long pennant sweeps across the deck, slow and heavy as a wet coat."
+   },
+   {
+    "name": "One Minute, Please",
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "ring",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It bows its head under a white star. Turn the front to it, then do not tap until its lamps come back. A tap in the dark, and it hits everybody."
+   },
+   {
+    "name": "Laid to Rest",
+    "warn": 57,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It falls forward at full length and gets up again with dignity."
+   }
+  ],
+  "trick": "The silence is meant for your finger. The heroes stand still by themselves, and only a tap disturbs it. Show a little respect, and it has to dry its lamps.",
+  "phases": [
+   "100 to 50%: it reads out what a good boy he was, and bows after every three attacks.",
+   "50 to 0%: it can no longer speak. The silences come twice as often and without a warning speech."
+  ],
+  "weak_moment": "Right after a silence it wipes its lamps with the pennant and sees nothing. You have three seconds.",
+  "ends": "A man of fifty-four climbs up, out of breath, and coughs. \"Sorry,\" he says. \"I am here.\" The mast looks at him for a long time. Then the pennant goes up, all the way, and snaps in the wind like a cheer.",
+  "drop": "core"
+ },
+ {
+  "id": "lastword",
+  "name": "Lastword",
+  "title": "A quarrel without people",
+  "chapter": 13,
+  "stage": 3,
+  "force": "Echo",
+  "role": "Shooter",
+  "size": "large",
+  "look": "Two big brass speaking trumpets, back to back, that turn around each other in the air. Between them a knot of turquoise wind with two angry white mouths. Each trumpet wears a captain's hat.",
+  "story": "Two captains met here and quarrelled about whose ship had come in last. It was a very good quarrel, with old stories in it and somebody's aunt. In the end the captains got tired, laughed and went home. One was best man at the other's wedding. The quarrel had not been invited, so it stayed, and it has been right ever since.",
+  "personality": "Must have the last word. Gives you time to finish, and then uses it against you.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.1,
+   "defence": 0.9,
+   "speed": 2.8,
+   "poise": 0.9
+  },
+  "attacks": [
+   {
+    "name": "And Another Thing",
+    "warn": 42,
+    "factor": 1.1,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Three rings of sound, each one louder than the last."
+   },
+   {
+    "name": "You Always Do This",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "cone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "Both mouths shout together across half of the hollow."
+   },
+   {
+    "name": "No, You",
+    "warn": 45,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It answers your last skill with the same skill. The white star shines while it takes a breath. Turn the front to it."
+   }
+  ],
+  "trick": "It must answer every skill. Use one, turn the front to it, and block the answer. Use two quickly, one after the other, and both mouths answer at once.",
+  "phases": [
+   "100 to 50%: the two mouths take turns, and you can hear who speaks next.",
+   "50 to 0%: it no longer lets you finish. The answers come faster, and some come before the question."
+  ],
+  "weak_moment": "When both mouths talk at once, they hit each other. The trumpets jam for four seconds, and it cannot answer anything.",
+  "ends": "Teo sits down on one of the stone chairs. \"You know what?\" he says. \"You are right.\" It opens both mouths. There is no answer to that. After a while there is only a nice breeze.",
+  "drop": "core"
+ },
+ {
+  "id": "old_tuesday",
+  "name": "Old Tuesday",
+  "title": "The storm on the top shelf",
+  "chapter": 13,
+  "stage": 6,
+  "force": "Storm",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "A thundercloud as small as a washtub, dark violet, two round frightened yellow eyes, small lightning legs like a colt. It drags a glass bottleneck around its middle like a belt.",
+  "story": "A Listener caught it in a bottle, forty years ago, on a Tuesday. He wanted to learn how storms begin. It was born that same morning, so it has never seen a sky, only a shelf. The Listeners feed it steam and read to it. Yesterday the cork came out, and now it is free in a very big room, and it is terrified.",
+  "personality": "Afraid of thunder, and it makes the thunder. Looks for somebody to hide behind.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 1.05,
+   "defence": 0.85,
+   "speed": 4.4,
+   "poise": 0.8
+  },
+  "attacks": [
+   {
+    "name": "Small Lightning",
+    "warn": 42,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "It runs through you in a zigzag, with its eyes shut."
+   },
+   {
+    "name": "Big Thunder",
+    "warn": 57,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It takes a deep breath and frightens everybody, mostly itself."
+   },
+   {
+    "name": "Rain Indoors",
+    "warn": 51,
+    "factor": 0.8,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It cries over one place. The books on the shelf turn their backs."
+   }
+  ],
+  "trick": "After its own thunder it hides behind the team. Do not turn the front to it. If you turn around, it takes fright and runs. If you stay, the heroes reach back and it lets them.",
+  "phases": [
+   "100 to 50%: it runs in circles and hits whatever it runs into.",
+   "50 to 0%: it breaks more bottles, and three small winds help it to panic."
+  ],
+  "weak_moment": "While it hides, it holds on to the coat of the last hero and is open for three seconds. Hit it gently. The game counts all hits as gentle here.",
+  "ends": "Anselm holds out his hand and waits. It climbs up and rains on his shoulder. He carries it outside and shows it the sky. It stays on his arm for a long time. Then it goes, and looks back once.",
+  "drop": "core"
+ },
+ {
+  "id": "eleven_courses",
+  "name": "Eleven Courses",
+  "title": "The trolley that does not hear no",
+  "chapter": 14,
+  "stage": 3,
+  "force": "Ember",
+  "role": "Melee",
+  "size": "large",
+  "look": "A serving trolley with three silver floors, on four squeaking wheels. Eleven domed lids, two long folding arms in white gloves, a small spirit flame. A round brass button on top glows red like one eye.",
+  "story": "Eleven courses were planned for the evening of the sixty captains. The trolley had practised for a month. The captains ran after the first course, and nobody ever saw the other ten. Since then every guest gets all eleven. The last one sold lamp oil and stayed for four days. He still sends greetings.",
+  "personality": "Warm and fast. Remembers what everybody left on the plate.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.0,
+   "defence": 1.0,
+   "speed": 3.4,
+   "poise": 1.0
+  },
+  "attacks": [
+   {
+    "name": "Try This",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "A dish flies at one hero. Whoever is hit is full, and slow."
+   },
+   {
+    "name": "Hot Plate",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "It pours sauce on the floor and lights it, for the show."
+   },
+   {
+    "name": "Coming Through",
+    "warn": 48,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It races down the corridor. The swinging door at the end sends it straight back."
+   },
+   {
+    "name": "Just One More",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A white glove, a very large spoon."
+   }
+  ],
+  "trick": "It counts. After each course one lid stays open, and it has less armour. After the eleventh course all lids are open, and it takes double damage.",
+  "phases": [
+   "100 to 50%: courses one to six, served one at a time, with an explanation.",
+   "50 to 0%: courses seven to eleven, all at once, because the guests look tired."
+  ],
+  "weak_moment": "It stops after every dish to see if you like it. That is two seconds. After the eleventh course it is six.",
+  "ends": "Otta puts down her spoon. \"I am full,\" she says. \"What is in the sixth one?\" In forty years nobody has asked. It closes its lids one by one and opens its smallest drawer for her.",
+  "drop": "core"
+ },
+ {
+  "id": "dame_promise",
+  "name": "Dame Promise",
+  "title": "The face of the flagship",
+  "chapter": 14,
+  "stage": 6,
+  "force": "Wind",
+  "role": "Defender",
+  "size": "huge",
+  "look": "A carved wooden woman, twice as tall as a door, blue cloak, white dress with flaking paint, gold hair in a carved wind. Her right hand reaches forward, worn smooth. Calm painted grey eyes.",
+  "story": "The ship and the lady at her bow have the same name. Each morning the first captain patted her hand and said: \"We will get everybody there.\" She took it as her own promise too. For forty years she has looked into the fog and felt that the ship did not move. Last night she climbed down to ask somebody about it. There was nobody to ask.",
+  "personality": "Patient. Never raises her voice against the wind. Speaks to everybody as if they were cold.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.0,
+   "defence": 1.2,
+   "speed": 1.6,
+   "poise": 1.2
+  },
+  "attacks": [
+   {
+    "name": "Forward",
+    "warn": 51,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "She reaches out and walks. She has never had to stop for anything."
+   },
+   {
+    "name": "Cloak",
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Her carved cloak pushes everybody in front of her to the back."
+   },
+   {
+    "name": "Bow Wave",
+    "warn": 60,
+    "factor": 1.4,
+    "shape": "cone",
+    "size": 6,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "She strikes the deck, and fog rolls forward like water in front of a ship."
+   },
+   {
+    "name": "Look Ahead",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "Two beams from her eyes sweep along the deck."
+   }
+  ],
+  "trick": "Her front takes almost no damage. She always turns to face the wind. Watch the pennant and tap the ground on the side where the wind goes, not where it comes from.",
+  "phases": [
+   "100 to 50%: the wind changes every ten seconds, and she turns with it like a ship.",
+   "50 to 0%: the wind changes every six seconds, and fog covers the pennant for a moment each time."
+  ],
+  "weak_moment": "Each time the wind turns, she needs two seconds to turn after it. Her back is old bare wood without paint. Nobody ever saw it but the crew.",
+  "ends": "\"Did everybody get there?\" she asks. Brisa could lie. \"Not yet,\" she says. The lady nods, as one watchman to another. She climbs back to the bow and puts out her hand again. \"Then I will look a little longer.\"",
+  "drop": "core"
+ },
+ {
+  "id": "first_cut",
+  "name": "The First Cut",
+  "title": "Hedra Marl, second hand of the Loosed",
+  "chapter": 15,
+  "stage": 3,
+  "force": "Iron",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A strong woman of fifty, grey cropped hair, grey hood thrown back, chalk on her cheek. She holds one half of a huge pair of shears like a sword. A silver watch on her wrist, always half turned to her eyes.",
+  "story": "Hedra cooked in the school of Pell Rock, a small isle on one chain. The chain pulled harder each year, until the school wall cracked. One night she took a saw to it. It was the first chain that the Loosed ever cut. Pell Rock rose, and for one day everybody danced. On the second day it tipped. Since then she plans every cut to the minute, and every town gets a letter first. She says that it was worth it. Each time she says it, she looks at her watch.",
+  "personality": "Calm, tired, exact. Asks how old you are and does not like the answer.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.05,
+   "defence": 1.0,
+   "speed": 3.6,
+   "poise": 1.0
+  },
+  "attacks": [
+   {
+    "name": "Clean Edge",
+    "warn": 42,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "One fast cut. She steps back at once and looks at the time."
+   },
+   {
+    "name": "Two Chalk Lines",
+    "warn": 57,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "She draws a cross of white lines, and the platform jumps open along them."
+   },
+   {
+    "name": "Not Yet",
+    "warn": 48,
+    "factor": 0.6,
+    "shape": "cone",
+    "size": 4,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "She kicks chalk dust into the air and is somewhere else."
+   }
+  ],
+  "trick": "She does not try to win. She keeps her distance and blocks, and a straight chase only goes in circles. Come from the middle of the platform, and she has the edge behind her and no step back.",
+  "phases": [
+   "100 to 50%: she tells you which minute it is, and gives ground.",
+   "50 to 0%: she stops talking and puts herself in front of the shining link."
+  ],
+  "weak_moment": "Each time she looks at her watch, her guard is down for two seconds. She does it every twelve seconds, exactly.",
+  "ends": "She sits down on the chain and closes her watch. \"Thank you,\" she says. \"I needed four minutes.\" Behind her the thin link opens with a small sound, like a cup that somebody puts down. The whole town hears it.",
+  "drop": "core"
+ },
+ {
+  "id": "save_yourselves",
+  "name": "Save Yourselves",
+  "title": "Two words from a bad night",
+  "chapter": 15,
+  "stage": 6,
+  "force": "Echo",
+  "role": "Trapper",
+  "size": "huge",
+  "look": "A huge open mouth of dark blue fog between the ribs of the hull, with no face around it. Many small white mouths open and close in it. Pale running footprints appear on the walls and fade.",
+  "story": "On the night of the storm a man stood on this ladder, saw the masts come down and shouted two words. He meant it well. Everybody in the hold heard him, and everybody ran. It was the only hour in which the people of the Fleet hurt each other. The man never shouted again in his life. The shout is still here. It has run around in the dark for forty years, and it cannot find the door.",
+  "personality": "Not evil. Frightened. It cannot say anything else, although it tries.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.1,
+   "defence": 0.9,
+   "speed": 0.0,
+   "poise": 1.1
+  },
+  "attacks": [
+   {
+    "name": "SAVE",
+    "warn": 54,
+    "factor": 1.5,
+    "shape": "cone",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A wall of sound. The hero at the bow takes it, and the people behind the team feel only a draught."
+   },
+   {
+    "name": "YOURSELVES",
+    "warn": 60,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 9,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "The second word runs along the plank, right through the line."
+   },
+   {
+    "name": "Footsteps",
+    "warn": 51,
+    "factor": 0.9,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Pale steps run across the floor and land on one place."
+   },
+   {
+    "name": "Everybody at Once",
+    "warn": 66,
+    "factor": 1.6,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "All small mouths shout together. The hull rings like a pot."
+   }
+  ],
+  "trick": "It does not aim at heroes. It aims at the line of people. Stand before them with the front to the mouth, and behind you there is a quiet place where everybody walks slowly again.",
+  "phases": [
+   "100 to 50%: the two words come one after the other, with a pause between them.",
+   "50 to 0%: the pause is gone, and the line of people begins to hurry. Otta starts to sing, badly."
+  ],
+  "weak_moment": "After \"Everybody at Once\" it has no breath for four seconds. In that time the small mouths whisper, and they can be hit.",
+  "ends": "The people walk past it in pairs and hold hands. Somebody tells the one about the two captains. Nobody runs. The shout gets as small as one man on a ladder. \"Is everybody all right?\" it asks. \"Getting there,\" says Selma.",
+  "drop": "core"
+ }
+]

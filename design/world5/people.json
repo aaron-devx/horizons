@@ -1,0 +1,632 @@
+[
+ {
+  "id": "npc_mapper",
+  "name": "Nell Chalkley",
+  "age": 46,
+  "work": "Mapmaker, in chalk",
+  "lives": "A raft isle with a drawing board, somewhere near Slackwater",
+  "look": "Small and quick, brown plait, a long coat with forty pockets full of chalk. Both sleeves are white. A pocket watch hangs around her neck.",
+  "personality": "Exact to the minute. Writes the time on everything, also on birthday cards.",
+  "story": "Nell once drew maps in ink, and people paid well for them. Her brother Jarvis took one into Driftgrass. It was one day old, and he came back after nine days, hungry and furious. He has not spoken to her since. She burned her pens and bought chalk, because chalk does not promise anything. Now she makes forty maps a day and wipes them away herself, and she has begun to like it.",
+  "wants": "One map that is still true tomorrow.",
+  "secret": "She has one map in ink. She drew it when she was seven: five big isles, side by side, on something blue.",
+  "voice": "Fast, with the time in it. \"It is ten past two. Everything I say is good until three.\"",
+  "day": {
+   "dawn": "Draws the first map of the day while the sky changes colour.",
+   "day": "Sells maps from the raft and shouts corrections after her customers.",
+   "dusk": "Rows out to see how wrong she was.",
+   "night": "Wipes the board clean, slowly, and looks at the empty black."
+  },
+  "gives": "Maps of Driftgrass that show rare plants and small isles for one day. She also starts the quest for the Isle at Noon.",
+  "quest": {
+   "name": "The Isle at Noon",
+   "text": "Each day at noon an isle drifts by that is on no map. Nell asks you to land on it and see who lives there. You find Winifred, and she asks you to forget that you saw her. If Nell draws the isle, guests come every noon, and Winifred complains and bakes for them. If you leave it out, Nell paints one white spot on every map, and Winifred lets only you in."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 3,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Marks one hidden chest on each new map."
+   ],
+   [
+    "5",
+    "Shows you the map in ink and lets you hang it on the ship."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "She buys one pen. Her map of the first beach is still right after a week. She checks it every hour."
+ },
+ {
+  "id": "npc_josper",
+  "name": "Josper Tidd",
+  "age": 63,
+  "work": "Decides things",
+  "lives": "The meeting hall of Slackwater, in a green chair",
+  "look": "Thin man with round glasses, mustard waistcoat, grey curls and one untied shoe. He always sits on the front edge of the chair, ready to leave.",
+  "personality": "Kind, careful, tired of fences. Answers every question with a better question.",
+  "story": "Slackwater has no mayor. The rule is simple: whoever sits in the green chair at a meeting has to decide. So everybody stands. Eleven years ago Josper sat down to tie his shoe. Since then he has decided four thousand questions, most of them about fences. He gave up his boat building for it. He thought that he was bad at the job, until he saw that people do not come for the answer. They come because somebody listens.",
+  "wants": "To stand up.",
+  "secret": "His shoe was not open that day. He wanted the chair, and he has never told anyone.",
+  "voice": "Slow and friendly. \"I can decide that. But first tell me what you want me to say.\"",
+  "day": {
+   "dawn": "Walks around the green chair three times before he sits down.",
+   "day": "Decides things. Twenty before lunch, on a good day.",
+   "dusk": "Tests his old tools, and puts them back.",
+   "night": "Sleeps in the chair, so that nobody has to carry it."
+  },
+  "gives": "The meeting board: small jobs around Slackwater, with Coins and driftwood. He is also the first who agrees to send a helm crew.",
+  "quest": {
+   "name": "Whose Turn Is It",
+   "text": "Josper asks you to find somebody else for the green chair. Junia would do it, but she is seventeen and very sure of herself. You can bring her to the chair, or you can take the chair out and let it drift away. If Junia sits, the town gets quick and loud answers, and some of them are good. If the chair goes, every meeting lasts three hours, and Josper sits on the floor with the others and laughs."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Decides one price in the town in your favour."
+   ],
+   [
+    "5",
+    "Tells you about the shoe. Then he builds a small boat for the ship."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "He builds boats again. There is a queue. He lets the queue decide."
+ },
+ {
+  "id": "npc_junia",
+  "name": "Junia Rook",
+  "age": 17,
+  "work": "Street crier",
+  "lives": "On a yellow stool, on the highest roof",
+  "look": "Tall girl with short black curls, a yellow scarf up to her chin, big boots and a speaking horn made of tin. Freckles, one tooth missing at the side.",
+  "personality": "Loud, fast, honest. Has never finished a secret.",
+  "story": "Every morning the streets of Slackwater lie in a new place, and somebody must say where. Her grandmother did it for fifty years, until her voice was used up. She taught Junia with a slate, because she could not speak any more. Junia climbs up before dawn, looks where the town has gone and shouts it out. She has done it for four years without a day off. She thinks that the town would fall apart if she slept late, and once she did, and it did not, and that hurt.",
+  "wants": "To see a place that is still there the next day.",
+  "secret": "At night she sings, very softly, and stops when somebody opens a window.",
+  "voice": "Capital letters. \"GOOD MORNING! YOUR HOUSE IS BEHIND YOU!\" At night, almost nothing.",
+  "day": {
+   "dawn": "Shouts the streets. It takes nine minutes. Then she drinks tea with honey.",
+   "day": "Runs messages over the gaps between streets. She does not look down.",
+   "dusk": "Climbs up again and makes notes for tomorrow.",
+   "night": "Sits on the roof beside her grandmother. Both are quiet."
+  },
+  "gives": "The street news: each day she tells you where shops, chests and rare visitors are. She joins a helm crew at once, before you ask.",
+  "quest": {
+   "name": "The Quiet Street",
+   "text": "Lamp Street has not answered her call for two weeks. You find two old neighbours there who had a quarrel about a hedge and pushed their houses apart with poles. You can pull the two halves together again, or let them drift as two streets. If they come back, they quarrel at breakfast and are happy. If they stay apart, Junia has one more name to shout, and the two throw rude messages at each other, baked into flat bread."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 5,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Shouts your name in the morning. People give you small gifts."
+   ],
+   [
+    "5",
+    "Sings for the party on the roof, once. It heals more than soup does."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "She shouts the streets on the first morning. They are all where they were. She reads her list again and starts to laugh."
+ },
+ {
+  "id": "npc_winifred",
+  "name": "Winifred Lea",
+  "age": 79,
+  "work": "Keeps one goat and one isle",
+  "lives": "The Isle at Noon",
+  "look": "Small and straight, white hair cut short, blue apron, strong bare arms. She stands in her doorway with a cup. A white goat looks out from behind her.",
+  "personality": "Calm, sharp, never in a hurry. Talks to the goat as to a colleague.",
+  "story": "When Winifred was eight, her isle drifted off with her on it. It was a good morning, and she shouted that she would be back by noon. She was back by noon. Her father had gone out into the weather to look for her. Since then the isle has passed by every day, and every day she has looked for him at the wrong hour. She learned to read the wind, to bake and to be alone. She knows what the tall thing in the grass is. She has waved to it for seventy-one years.",
+  "wants": "One evening with him. Only one.",
+  "secret": "She could have left the isle at any time. She stays, so that he can find her where he lost her.",
+  "voice": "Short and dry. \"I am not lost, dear. I am punctual.\"",
+  "day": {
+   "dawn": "Milks the goat. This is the ninth goat, and all of them were called Monday.",
+   "day": "At noon she stands at the door with a cup and waves.",
+   "dusk": "Drifts far out, where nobody goes, and reads the wind.",
+   "night": "Leaves a lamp in the window. It is an old habit."
+  },
+  "gives": "Rare plants from places that nobody else passes. In chapter 23 she reads the wind for a helm crew.",
+  "quest": {
+   "name": "Where the Crook Goes",
+   "text": "After the Drover rests, his driftwood crook lies in the grass. Winifred asks you to put it where it belongs, and she will not say where that is. You can stand it at her door, or at the place with the 211 sticks. At her door, her isle stays two hours instead of one, and she sets a second cup on the table. At the sticks, the small isles come together each evening by themselves, and nobody has to push them."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 5,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Lets you ride with her for a whole day and shows you three hidden isles."
+   ],
+   [
+    "5",
+    "Gives you her father's whistle. No Shoo will ever push you again."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "Her isle comes down beside the beach and stops. At noon she still goes to the door. People wave back."
+ },
+ {
+  "id": "npc_nonie",
+  "name": "Nonie Pike",
+  "age": 8,
+  "work": "Owner of an isle",
+  "lives": "Mine, an isle four steps long",
+  "look": "Small girl with a round face, two uneven braids, a red oilskin cape and bare feet. She carries a stick as a sceptre and has chalk laws on a slate.",
+  "personality": "Strict about her laws, generous with everything else. Never says please to grown-ups who do not.",
+  "story": "Nonie's parents run the slow ferry and pass Slackwater every nine days. In between she lives with her aunt Wendeline above the oven. When she was six, a very small isle bumped into the bakery, and nobody wanted it, so she said \"Mine\", and that is its name now. It has three laws. Law one is that shoes come off. She has waited two years for a second person to live there, and so far everybody has been too big.",
+  "wants": "Somebody who stays.",
+  "secret": "She is afraid of the dark. The Big Rustle is too. They have agreed not to tell anyone.",
+  "voice": "Like a queen with a cold. \"You may come in. You may not touch the hill. That is the hill.\"",
+  "day": {
+   "dawn": "Checks her borders. It takes eleven steps.",
+   "day": "Goes to school when the school drifts past.",
+   "dusk": "Collects tax: one biscuit for each guest.",
+   "night": "Sleeps with a lamp on and one large soft ear over her nose."
+  },
+  "gives": "A safe place to rest on her isle, with biscuits. The Big Rustle finds lost things for you once a day.",
+  "quest": {
+   "name": "Law Number Four",
+   "text": "The neighbours are afraid of the Rustle and want it gone. Nonie needs a new law, and she asks you to help with the words. You can write \"Everyone may be loud once a day\" or \"Nobody tells stories about someone who can hear it\". With the first law, the whole town roars together at noon, and it feels very good. With the second, the gossip board is taken down, and the Rustle comes out in daylight."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Makes you a citizen. You are allowed to touch the hill."
+   ],
+   [
+    "5",
+    "Gives you half of the isle. It is the wet half."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "Mine is the first isle that anyone reaches from the beach. She stands at the edge and collects biscuits from everybody."
+ },
+ {
+  "id": "npc_vester",
+  "name": "Vester Crane",
+  "age": 60,
+  "work": "Cook of the floating kitchen",
+  "lives": "Here Today, a kitchen on a raft",
+  "look": "Big man with a shaved head, grey beard in two short braids, a striped apron and old rope scars on both hands. A ship's pan hangs on his back.",
+  "personality": "Generous with food, short with words. Leaves the room before anybody can say goodbye.",
+  "story": "Vester was bosun of the Lantern Kite for fourteen years and pulled up every hero who rode the chain. When the old crew broke up, he left before breakfast, because he cannot stand goodbyes. He told himself that somebody would come after him. Nobody did, because each of them had thought the same. He found an empty raft and a pan. For nine years he has fed whoever drifts by, and he has never asked for a name.",
+  "wants": "To be missed, and never to be asked back.",
+  "secret": "He keeps forty bowls. He only ever needs eight.",
+  "voice": "Three words at a time. \"Sit. Eat. Hot.\" With Otta he says four.",
+  "day": {
+   "dawn": "Fishes for driftwood with a hook and lights the stove.",
+   "day": "Cooks one dish. It has no name, and there is no menu.",
+   "dusk": "Feeds the ferry people, who pay with news.",
+   "night": "Washes forty bowls, although thirty-two are clean."
+  },
+  "gives": "Meals that help for the next stage. The recipe of his one dish. A strong pair of hands for a helm crew.",
+  "quest": {
+   "name": "One Bowl",
+   "text": "Otta brings him his old bowl from the Lantern Kite and asks him to come back. He says no, and he means it. She nods, and she needs a moment. You can leave the bowl with him, or take it home to the ship. If it stays, his dish gets a name at last: Otta Was Wrong About Salt. If it goes home, Otta keeps his place free, and after the end he comes for one evening and leaves before breakfast, but this time he says goodbye."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 3,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Cooks a second dish, only for you."
+   ],
+   [
+    "5",
+    "Tells you the forty names that belong to the bowls."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "The raft floats on real water now. He is seasick for a week and cooks anyway."
+ },
+ {
+  "id": "npc_wat",
+  "name": "Wat Sedgley",
+  "age": 34,
+  "work": "Poleman. Pushes isles apart",
+  "lives": "A hammock between two isles, so it is sometimes long",
+  "look": "Very tall, sunburnt nose, straw hat tied under the chin, sleeves rolled up. He carries a pole as long as three men and a small mowing knife.",
+  "personality": "Gentle, slow, stubborn. Knows the name of every isle and of almost no person.",
+  "story": "Wat mowed one field, like his father before him. One night the field drifted away, with the scythe still standing in it. He took a pole and went after it. That was six years ago. On the way he found that isles crash less if somebody stands between them and pushes a little, so he did that too. People began to bring him lunch. He has not looked very hard for the field lately.",
+  "wants": "He says: his field. He looks at his feet when he says it.",
+  "secret": "He saw the field last spring. The scythe had a bird's nest on it. He waved, and let it go past.",
+  "voice": "Slow, with long gaps. \"That one is Little Harriet. She bumps. You are the... captain.\"",
+  "day": {
+   "dawn": "Pushes the night's crashes apart.",
+   "day": "Stands between two isles with his arms wide and talks to both.",
+   "dusk": "Mows a path that will lead nowhere tomorrow.",
+   "night": "Lies in the hammock and feels through the ropes who is coming."
+  },
+  "gives": "Opens short ways in Driftgrass. Teaches the party to pull house isles with a pole. The strongest puller in the Slack Isles.",
+  "quest": {
+   "name": "The Field with a Scythe",
+   "text": "You find a small field in the flock with a scythe standing in it. You can tell Wat where it is, or you can say nothing and leave it to him. If you tell him, he goes there, mows it one last time and comes back with the bird's nest under his hat. If you say nothing, he looks at you for a while and says thank you. After that he knows your name."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 2,
+   "nerve": 3,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Keeps one path open for you, always."
+   ],
+   [
+    "5",
+    "Lets you name an isle. The name stays."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "His field lies next to the beach. He mows it once a year, around the nest."
+ },
+ {
+  "id": "npc_tilda",
+  "name": "Tilda Croome",
+  "age": 52,
+  "work": "Lost and Found",
+  "lives": "A shop called Somebody's",
+  "look": "Broad woman with a purple shawl, six pairs of glasses on strings and a pencil behind each ear. Every button on her cardigan is different.",
+  "personality": "Curious, firm, always right in a way that takes a week to notice.",
+  "story": "Tilda lost her mother's watch when she was twenty, and she went to look for it in everything that drifts past. She did not find it. She found everybody else's things. After some years she noticed that she could look at a person and see what they had lost. So she gives people things that were never theirs, and somehow they are the right things. She has a shelf, number nine, for things that were thrown away on purpose. She dusts it herself.",
+  "wants": "To hear a certain watch tick.",
+  "secret": "She found the watch long ago, on shelf nine. Her mother had thrown it away on purpose. Tilda has never wound it.",
+  "voice": "Looks over her glasses. \"No, no. You came for a rope. What you need is this spoon.\"",
+  "day": {
+   "dawn": "Pulls in the night's lost things with a long net.",
+   "day": "Gives people what they did not ask for.",
+   "dusk": "Writes labels: Found, Sunday, still warm.",
+   "night": "Sits by shelf nine with a duster and a cup."
+  },
+  "gives": "The gear shop of world 5. She buys spare gear and sometimes sells something rare that fits you suspiciously well.",
+  "quest": {
+   "name": "Shelf Nine",
+   "text": "On shelf nine stands a small toy boat with two names scratched into it: Brisa and Isaura. One of them threw it into the storm as a child, after a quarrel, and neither will say who. You can give it to Isaura now, or keep it until the journey is over. If she gets it now, she laughs for the first time in years, and it stands beside the wheel. If you keep it, it is the first ship that ever sails on the sea."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Finds one item for you that you have searched for."
+   ],
+   [
+    "5",
+    "Winds the watch while you stand beside her."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "People bring her things that they have found on the beach. For the first time, the owners live close enough to ask."
+ },
+ {
+  "id": "npc_viggo",
+  "name": "Viggo Harbin",
+  "age": 28,
+  "work": "Net man of the Loosed, now alone",
+  "lives": "A black glider and a tent, never far from the party",
+  "look": "Lean, dark red jacket with the badge torn off, wind-burnt face, one eyebrow with a scar. A long bolt cutter hangs on his back like a sword.",
+  "personality": "Proud, quick, hurt. Races everybody and calls it an accident.",
+  "story": "Viggo's home isle hung on a chain that was too short. One winter it was pulled in two. Everyone got out, and nobody ever apologised. He was eighteen when a woman fell out of the sky into his net, and he was the one who pulled her in. Isaura taught him to cut chains, and he believed every word. Then she changed her mind. He understood her reasons, and that made it worse. Now he wants to reach the lock before her and cut it, because a plan that needs trust has never worked for him.",
+  "wants": "To hear her say that he was not a fool.",
+  "secret": "He has followed the party for days to make sure that nobody falls.",
+  "voice": "Sharp, with a grin that does not last. \"I was here first. I only waited so that you could see it.\"",
+  "day": {
+   "dawn": "Is already there when you arrive.",
+   "day": "Follows the party from a distance and says that he does not.",
+   "dusk": "Repairs his net. He is very good at it.",
+   "night": "Sharpens the bolt cutter and does not use it."
+  },
+  "gives": "Races through Driftgrass for floats. Hints about the next boss, given as insults. In chapter 23, the strongest nerves of all.",
+  "quest": {
+   "name": "The Last Cutter",
+   "text": "Viggo has one bolt cutter left that can cut a sky chain. Isaura asks him for it, and he laughs. You can take it from him in a race, or let him keep it and ask him to watch it. If you win it, he comes with empty hands and pulls at a helm harder than anyone. If he keeps it, he uses it once in chapter 25: a loose chain falls towards a school, and he cuts it in time."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 5,
+   "heart": 1
+  },
+  "trust": [
+   [
+    "3",
+    "Tells you where he hides his best floats, and says that he forgot them."
+   ],
+   [
+    "5",
+    "Asks Isaura the question. She says: \"You were never a fool. I was in a hurry.\""
+   ]
+  ],
+  "first_seen": "c22",
+  "after_landing": "He teaches net fishing. He is the first person in three hundred years who catches a fish, and he lets it go."
+ },
+ {
+  "id": "npc_nerys",
+  "name": "Nerys Vane",
+  "age": 41,
+  "work": "Weather reporter, for yesterday",
+  "lives": "A tall thin house full of weather glasses",
+  "look": "Pale woman with a long nose, silver raincoat, neat bun. One shoulder is always wet. She carries an umbrella and never opens it.",
+  "personality": "Precise and careful. Goes red when somebody asks about tomorrow.",
+  "story": "Nerys used to tell people the weather of the next day. Once she was wrong, and a wedding of forty guests landed in a hedge. She resigned the same evening. Since then she reports only yesterday's weather, and she has never been wrong again. People laugh, but she has the only complete weather book in the isles. Anselm reads it for one night and gets very quiet, because he can see in it how the storm has climbed.",
+  "wants": "To be right about tomorrow, once, out loud.",
+  "secret": "Every evening she writes a forecast for the next day and locks it in a box. All of them have been right.",
+  "voice": "Like an official letter. \"I can confirm that it rained yesterday. You are welcome.\"",
+  "day": {
+   "dawn": "Measures the night's rain and nods, because she knew.",
+   "day": "Reads yesterday's weather aloud on the steps. Four people come.",
+   "dusk": "Writes tomorrow's weather, folds it, locks it away.",
+   "night": "Listens to the wind and moves her lips."
+  },
+  "gives": "Reports that show the weather of a stage before you start it. For the player this is tomorrow's weather, but she calls it a mistake.",
+  "quest": {
+   "name": "Tomorrow, Cloudy",
+   "text": "The box with the forecasts falls open, and you see that all of them were right. You can read them aloud on the steps, or give the box back and tell only her. If you read them, she hides for a day, and then she says tomorrow's weather to a full street, with her eyes shut. If you tell only her, she writes one forecast each day for the party, and nobody else knows."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 5,
+   "nerve": 1,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you a coat for tomorrow's weather. She does not explain."
+   ],
+   [
+    "5",
+    "Opens the umbrella. It is bright orange inside."
+   ]
+  ],
+  "first_seen": "c22",
+  "after_landing": "She says: \"Tomorrow, no storm.\" It is the first time that anybody has ever said it. She is right."
+ },
+ {
+  "id": "npc_jolyon",
+  "name": "Jolyon Wray",
+  "age": 70,
+  "work": "Swimming teacher",
+  "lives": "A row of twelve wooden benches on a windy roof",
+  "look": "Upright old man in a striped bathing suit and a woollen hat, with a brass whistle on a string. He wears flat wooden shoes.",
+  "personality": "Cheerful, strict, without any doubt. Bows to laughter.",
+  "story": "Jolyon has taught swimming in Slackwater for thirty years. There is no water in Slackwater, apart from the rain barrel. His pupils lie on benches and move their arms and legs, and he corrects them. His grandmother left him one book about it, and he found it beautiful. People laughed for the first ten years, then they got used to it, and now half of the town has a certificate. Nobody knows what for. He says that one should be ready.",
+  "wants": "Water. Any amount above the knee.",
+  "secret": "He has never swum. He does not know if it works.",
+  "voice": "Like a drum. \"And ONE and TWO! Chin up! Imagine that it is wet!\"",
+  "day": {
+   "dawn": "Does one hundred strokes on bench number one.",
+   "day": "Teaches. The youngest pupil is four, and the oldest is eighty-one.",
+   "dusk": "Washes the bathing suits and hangs them in the wind.",
+   "night": "Reads the book again. He knows it by heart."
+  },
+  "gives": "Lesson one gives the whole party a little more health for good. In chapter 25, everyone with a certificate is not slow in high water.",
+  "quest": {
+   "name": "Lesson One",
+   "text": "Jolyon needs four pupils to open his summer course, and the party has to lie down on the benches. Teo knows how swimming works, and he sees that the leg kick is wrong. You can let him say so, or let him be quiet. If he says it, Jolyon turns red, thanks him, and teaches the right kick from now on. If he is quiet, all five isles swim the wrong way after the landing. It is called Slackwater Style, and it is faster."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 2,
+   "nerve": 5,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you a certificate with a stamp."
+   ],
+   [
+    "5",
+    "Tells you that he has never swum. You are the first to know."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "He walks into the sea up to his knees and stands there for an hour. Then he blows the whistle. Two hundred people know exactly what to do."
+ },
+ {
+  "id": "npc_wendeline",
+  "name": "Wendeline Oast",
+  "age": 39,
+  "work": "Baker",
+  "lives": "The bakery, usually below the town",
+  "look": "Strong round arms, flour up to the shoulders, red headscarf, a gap between her front teeth. She holds a flat loaf like a plate, ready to throw.",
+  "personality": "Warm, loud, impatient. Throws bread to customers and has never missed.",
+  "story": "Every oven in the isles leans, so every bread is flat. Wendeline has accepted many things in life, but this she has not accepted. She found a drawing of a round loaf in an old book, and it hangs over her bed. Her husband went to Quench, where ovens stand still, and he writes that the bread is flat there too, because the forges shake. She raises her niece Nonie above the oven and has not let the fire go out for nine years.",
+  "wants": "One round loaf.",
+  "secret": "She has given the loaf in the drawing a name. It is Gerald.",
+  "voice": "Calls over a whole street. \"CATCH! That one is rye! Tell me if it is still warm!\"",
+  "day": {
+   "dawn": "Bakes two hundred flat loaves and says good morning to each.",
+   "day": "Throws bread to rafts, roofs and passing isles.",
+   "dusk": "Puts one ball of dough in the oven, hopes, and eats the flat result.",
+   "night": "Sleeps beside the oven, one hand on the warm stones."
+  },
+  "gives": "Bread for the road, which heals a little in every stage of the day. Strong arms for a helm crew.",
+  "quest": {
+   "name": "The Round Loaf",
+   "text": "An old compass hangs in two rings, so it stays level when everything leans. Wendeline wants to hang her oven in such rings, and Nell needs the same rings for a table that does not shake. There is only one pair. If the baker gets it, she bakes the first round loaf in history and cuts it into 211 pieces. If Nell gets it, her maps last twice as long, and the round loaf has to wait for a floor that stands still."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 1,
+   "nerve": 3,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Throws you a loaf wherever you are. Even in Driftgrass."
+   ],
+   [
+    "5",
+    "Introduces you to Gerald."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "The first morning on the sea, the oven stands straight. She opens it and sits down on the floor. It is round. She does not let anyone eat it until Tuesday."
+ },
+ {
+  "id": "npc_tamsin",
+  "name": "Tamsin Ebb",
+  "age": 12,
+  "work": "Pilot's apprentice, she says",
+  "lives": "The slow ferry, in a crate with a window",
+  "look": "Thin girl with a cap that is too big, goggles made of bottle glass, ink on her nose and a thick notebook on a string. Trousers with one long leg.",
+  "personality": "Serious, exact, full of questions. Writes down the answers and the silences.",
+  "story": "Tamsin found an old boat book in the ferry when she was five, and she has steered everything since then, first spoons, then toy boats in the rain barrel. Nim Addery once flew over Slackwater, very low, by mistake, and she thought that it was the finest thing she had ever seen. She writes down every rule that he says. Rule seven is \"Never fly when the rope is damp\". She has noticed that the rope is damp quite often. She keeps the rule anyway, because he looked sad when he said it.",
+  "wants": "One hour at a real wheel.",
+  "secret": "She knows that Nim is afraid. She is afraid too, and she wants to know how he does it anyway.",
+  "voice": "Quick, with a pencil. \"Is that rule twelve, or did you only sneeze?\"",
+  "day": {
+   "dawn": "Tests the wind with a spoon on a string.",
+   "day": "Steers the ferry's toy boat around the rain barrel, with full signals.",
+   "dusk": "Asks Nim nine questions and writes down eleven answers.",
+   "night": "Reads the notebook under a blanket, with a lamp that she built."
+  },
+  "gives": "Nim's Rules, a small book of tips that grows. The sharpest eyes for a helm crew.",
+  "quest": {
+   "name": "Rule Seven",
+   "text": "Tamsin asks Nim for her first lesson. He says that the rope is damp. You can push Nim to fly with her, or let her take the wheel while he only sits beside her. If Nim flies, his hands shake, and he tells her why, and she writes nothing down. If she flies, he keeps his eyes shut, and she brings the ship home in a straight line. In chapter 23, the one who flew brings the last crew through the storm."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 3,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Reads you one rule each day. Half of them help."
+   ],
+   [
+    "5",
+    "Gives you the notebook to read. The last page says: Rule 40, go anyway."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "She steers the first ferry on the sea. Nim sits in the bow and tells everybody that he taught her."
+ },
+ {
+  "id": "npc_vera",
+  "name": "Vera Loach",
+  "age": 66,
+  "work": "Shoemaker, heavy soles only",
+  "lives": "A cellar shop, the only cellar in Slackwater",
+  "look": "Soft round face, grey bob, brown leather apron, small strong hands. Her own shoes are huge, with soles of lead. She walks like someone on stairs.",
+  "personality": "Warm and worried. Gives you a second pair of laces, in case.",
+  "story": "Vera was born in Lowbell and lived there until the night when the north chain sang. It was only the wind in the iron, but she lay awake and thought about what holds what. She left for the free isles, where nothing can break, because nothing is tied. That was thirty years ago, and she tells everyone that she has never slept so well. She makes heavy shoes for visitors who are afraid of floating off. Most of her customers think that she makes them as a joke.",
+  "wants": "One night of sleep.",
+  "secret": "She ties her ankle to the bed every night, and an old iron link lies under her pillow.",
+  "voice": "Soft, with many small checks. \"Does it press? It should press a little. Then you know that it is there.\"",
+  "day": {
+   "dawn": "Unties her ankle and puts the cord in a drawer before anyone knocks.",
+   "day": "Measures feet and asks about home.",
+   "dusk": "Walks once around the edge of the town and stays one step away from it.",
+   "night": "Lies awake and counts footsteps on the street above."
+  },
+  "gives": "Shoes: small upgrades, so that wind and leaning floors push the team less. In a crew, she keeps everyone together.",
+  "quest": {
+   "name": "The Cord in the Drawer",
+   "text": "Brisa sees the cord in the drawer and says nothing. That evening Vera asks her how a captain sleeps on a floor that moves. Brisa can help her to untie the knot for good, or she can tell her the truth, that she tied her own bed to a tree. With the first, Vera sleeps badly for three nights, and then for eleven hours. With the second, they laugh until the lamp goes out, and each keeps one half of the cord."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Makes shoes for one hero, exactly right."
+   ],
+   [
+    "5",
+    "Gives you the iron link. She does not need it under the pillow now."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "She takes her shoes off at the beach and leaves them there. They are too heavy for the tide to take, so they become a landmark."
+ },
+ {
+  "id": "npc_nolan",
+  "name": "Nolan Fisk",
+  "age": 31,
+  "work": "Oar maker, and almost married",
+  "lives": "A workshop on the west side, or wherever west is",
+  "look": "Friendly face, big ears, a black wedding suit with patches on both elbows, sawdust on it. A dry flower in the buttonhole. He holds an oar.",
+  "personality": "Patient beyond reason. Practises one sentence at a time.",
+  "story": "Nolan loves Jette Holm, who lives on an isle that passes Slackwater every nine days, for about one minute. They cannot leave their isles, because he has a workshop and she has eleven beehives. So they decided to get married while passing. In each minute they manage one sentence, if the wind is good. The wedding began two years ago, and they have come as far as \"in good weather and\". He wears the suit every day, because one never knows. The guests bring their own chairs and have become friends.",
+  "wants": "To say the end of the sentence.",
+  "secret": "He is a little afraid of what comes after the wedding. The waiting has been so nice.",
+  "voice": "Happy, with stops in the middle. \"I do. I mean, I will. I mean, on Thursday.\"",
+  "day": {
+   "dawn": "Brushes the suit and looks west.",
+   "day": "Makes oars. For what, nobody could say until now.",
+   "dusk": "Practises his next sentence with the goat of a neighbour.",
+   "night": "Writes to her and throws the letter in the right direction."
+  },
+  "gives": "Oars and poles, and driftwood at a good price. In chapter 23 he pulls for two. Guests of the wedding give small gifts.",
+  "quest": {
+   "name": "In Good Weather And",
+   "text": "Three sentences of the wedding are missing, and the storm is coming closer. You can hold Jette's isle for ten minutes with poles, so that they can finish at once. Or you can carry the last three sentences to her, one with each visit, and let it take its time. If you hold the isle, they are married before the storm, and the whole street helps to pull. If you carry the words, the last one is said after the landing, when both isles stop side by side."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 1,
+   "nerve": 4,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Invites you to the wedding, row two."
+   ],
+   [
+    "5",
+    "Makes an oar with your name for the ship. It is the first one that ever touches water."
+   ]
+  ],
+  "first_seen": "c21",
+  "after_landing": "Both isles lie still, next to each other. They look at the gap. There is none. He forgets every sentence, and she says all of them."
+ }
+]

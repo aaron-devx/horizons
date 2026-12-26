@@ -1,0 +1,9 @@
+node_modules/
+dist/
+shots/
+__pycache__/
+*.jks
+*.keystore
+*.idsig
+password.txt
+.DS_Store

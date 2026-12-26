@@ -1,0 +1,672 @@
+[
+ {
+  "id": "still_nine",
+  "name": "Still Nine",
+  "title": "The milestone that walks away",
+  "chapter": 16,
+  "stage": 3,
+  "force": "Frost",
+  "role": "Defender",
+  "size": "large",
+  "look": "A tall grey milestone with a round top, a cap of snow and two short legs of stone. QUENCH 9 is cut into its chest and painted red. Two small round holes above the number are the eyes. A dent on top, worn by three hundred years of sitting.",
+  "story": "It was set nine miles from Quench. Tired people sat on it, took off their boots and talked, and that was the best part of its life. Then they always stood up and said: only nine more miles. So it began to walk ahead in the night and wait behind the next bend. People who still have nine miles to go sit down for a minute. It does not know that Sergeant Kross and her patrol have done this for nineteen days.",
+  "personality": "Shy and full of hope. It walks away when you chase it, and comes back when you look tired.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 0.95,
+   "defence": 1.15,
+   "speed": 2.2,
+   "poise": 0.9
+  },
+  "phases": [
+   "100 to 50: it walks away from the party and throws itself at you from the bends of the road.",
+   "50 to 0: it is afraid that you will leave. It stays close, falls down in front of you and makes the road longer with walls of snow."
+  ],
+  "attacks": [
+   {
+    "name": "Only Nine More",
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 6,
+    "answer": "either",
+    "effect": "none",
+    "text": "It runs at you with its number first. Turn the front to it, or walk out and let it hit a marker pole. Then it stands there dizzy."
+   },
+   {
+    "name": "Have a Seat",
+    "warn": 57,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It lies down flat, very fast, like a bench. It hopes that somebody is just about to sit."
+   },
+   {
+    "name": "Long Way Round",
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 4,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "It stamps, and the road in front of it fills up with snow."
+   }
+  ],
+  "trick": "Chase it, and it walks away. Stand the team still, and it comes closer to offer its seat.",
+  "weak_moment": "When the team stands still for a full second, it bends its knees beside you, so that you can sit. Now it is open for three seconds.",
+  "ends": "Otta sits down on it and takes off a boot. \"Lovely stone,\" she says. Brisa asks it how far it really is. The stone turns round. On its back somebody has scratched two words: NEARLY THERE. It stays where it is now, and it has company every day.",
+  "drop": "core"
+ },
+ {
+  "id": "cold_shoulder",
+  "name": "The Cold Shoulder",
+  "title": "Thirty winters of snow, pushed aside",
+  "chapter": 16,
+  "stage": 6,
+  "force": "Frost",
+  "role": "Slow heavy",
+  "size": "huge",
+  "look": "A wall of old snow in the shape of a giant back with two round shoulders. Layers of white, grey and blue like a cake. Bits of fence, one sledge and a hat stick out. When it looks over its shoulder, a small round face with soot eyes appears.",
+  "story": "Snow falls for days, and all that it wants is to lie down. On this road it never could. Each morning for thirty years the Plough came and pushed it to the side, and nobody ever said sorry. Now it is as high as two houses and turns its back to everyone. It would love to be asked what is wrong. It would say: nothing.",
+  "personality": "Deeply offended. Looks round every few seconds to see if you are still there.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 0.6,
+   "poise": 1.2
+  },
+  "phases": [
+   "100 to 45: it shows you its hard back, leans on the road and makes it narrow.",
+   "45 to 0: it turns round at last. It is soft in front and has a lot to tell you, all at once."
+  ],
+  "attacks": [
+   {
+    "name": "Shrug",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One big shoulder goes up and comes down on you."
+   },
+   {
+    "name": "It Is Nothing",
+    "warn": 57,
+    "factor": 1.2,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It says nothing, and the air around it goes so cold that your boots stick to the road."
+   },
+   {
+    "name": "Shove",
+    "warn": 51,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It pushes you aside, the way it was pushed."
+   },
+   {
+    "name": "And Another Thing",
+    "warn": 66,
+    "factor": 1.8,
+    "shape": "cone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "Only in the second half. Thirty winters come down at the same time, with the sledge and the hat."
+   }
+  ],
+  "trick": "Its back is hard as ice and takes one third of the damage. Every six seconds it looks over its shoulder.",
+  "weak_moment": "When the small face looks round to see if you are still there, use your skills. If the team stands close, it looks longer.",
+  "ends": "The party is still here. The big white back goes soft. It lies down across the whole road with a sigh as wide as the valley, and sleeps. Everybody climbs over it on tiptoe. Then they hear an engine. \"Oh no,\" says Brisa.",
+  "drop": "core"
+ },
+ {
+  "id": "round_trip",
+  "name": "Round Trip",
+  "title": "The train that follows itself",
+  "chapter": 17,
+  "stage": 3,
+  "force": "Iron",
+  "role": "Fast disruptor",
+  "size": "huge",
+  "look": "Seven rusty ore tubs in a closed ring on a round track, each hooked to the next. The first and the last tub are joined by one bright red pin. Each has one lamp eye, and all of them look at the tub in front. Blue ore on top.",
+  "story": "On the day of the alarm the driver jumped off to save his life. The first tub ran on, met the last tub, and the hook closed. Since then the front pulls the back and the back pushes the front. Each of the seven believes that the one before it knows the way. They have been nearly there for twelve years. The ore on top was meant for the evening lift.",
+  "personality": "Full of trust. All seven tubs are proud of how fast the others go.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.1,
+   "defence": 1.15,
+   "speed": 4.4,
+   "poise": 1.1
+  },
+  "phases": [
+   "100 to 50: the train runs round the party. Its ring gets a little smaller with each lap.",
+   "50 to 0: it feels that something is wrong and goes faster. Ore flies off in the bends."
+  ],
+  "attacks": [
+   {
+    "name": "Load Shift",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Three lumps of ore fly off into the middle, one after the other."
+   },
+   {
+    "name": "Pull Together",
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "ring",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "The ring jumps one step inwards. The striped edge shows how far. Walk to the middle."
+   },
+   {
+    "name": "Next Stop",
+    "warn": 45,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "All seven tubs lean out and hit whoever stands near the track, one after the other. One turn of the front stops them all."
+   }
+  ],
+  "trick": "The fight is inside the ring, and the ring shrinks. Tap the red pin, and the heroes hit it to make the ring wide again.",
+  "weak_moment": "The red pin comes past once in each lap. After three good hits on it, the train brakes and stands still for four seconds.",
+  "ends": "The pin jumps out. The first tub sees free track in front of it and stops, a little scared. Then it leads all seven to the lift and tips its load on the scale. Isak writes a receipt. All seven tubs line up to look at it.",
+  "drop": "core"
+ },
+ {
+  "id": "old_stull",
+  "name": "Old Stull",
+  "title": "He holds the roof",
+  "chapter": 17,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Defender",
+  "size": "large",
+  "look": "A thick pit prop of dark oak with two arms, both hands flat against the rock above. An iron shoe on each foot, an iron collar like a scarf. The grain of the wood makes a long bearded face. The knees are bent and shake a little.",
+  "story": "He was cut for this gallery eighty years ago and has held its roof ever since. When the alarm came, everybody ran. A lamp boy called back to him: hold it for a moment, grandad! That was twelve years ago. He thinks that people are still down here, and that one push could cost them all their lives. So he hits everyone who comes close, and then he says sorry, because he cannot look down to see who it was.",
+  "personality": "Short of breath and very polite. Asks everybody what time it is and never waits for the answer.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.1,
+   "defence": 1.1,
+   "speed": 0,
+   "poise": 1.25
+  },
+  "phases": [
+   "100 to 50: he fights with his feet and one hand. The other hand stays on the roof.",
+   "50 to 0: he shakes. Stones fall in lines, and between two hits he must use both hands."
+  ],
+  "attacks": [
+   {
+    "name": "Not Now, Please",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 2.8,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One arm comes down from the roof, swings once and is back up before anything falls."
+   },
+   {
+    "name": "Shift the Weight",
+    "warn": 63,
+    "factor": 1.6,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "text": "He moves his feet, and stones fall from the roof on the far side of the room."
+   },
+   {
+    "name": "Stamp",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 4,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "An iron shoe hits the floor. The shake runs outwards in one ring."
+   },
+   {
+    "name": "Eighty Years of Dust",
+    "warn": 48,
+    "factor": 0.7,
+    "shape": "cone",
+    "size": 4,
+    "answer": "either",
+    "effect": "weak",
+    "text": "He coughs. He has wanted to do that for a long time."
+   }
+  ],
+  "trick": "He never leaves his place. Tap an iron jack, and the team carries it. Tap a mark near him, and it stands. Three jacks, always between two of his warnings.",
+  "weak_moment": "After he shifts the weight, he needs both hands for the roof. For three seconds he cannot hit anybody.",
+  "ends": "Teo turns the third jack until it creaks. \"I have it,\" he says. Old Stull does not believe him. Then his hands come down, for the first time in eighty years. He bends his knees and sits, and he is asleep before he reaches the floor.",
+  "drop": "core"
+ },
+ {
+  "id": "sow_of_bed_four",
+  "name": "The Sow of Bed Four",
+  "title": "Mother of twelve bars",
+  "chapter": 18,
+  "stage": 3,
+  "force": "Ember",
+  "role": "Slow heavy",
+  "size": "huge",
+  "look": "A long low body of rough black iron, straight from the sand, on six short legs. Six thick iron bars hang from each side like the teeth of a comb. Hot orange cracks. A flat iron nose, two sand-filled eyes. Black sand falls from her.",
+  "story": "Smiths call the big channel in the sand the sow, and the small moulds beside it her pigs. Each day iron runs in, cools down, and somebody breaks the bars off. Then they become chains, stoves and spoons. In the long shift nobody had time to break the bars off Bed Four. She waited, then she got up. She keeps all twelve close to her, and so none of them has ever become anything.",
+  "personality": "Counts her bars all the time and always gets twelve. Growls at spoons.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 1.1,
+   "defence": 1.2,
+   "speed": 1.6,
+   "poise": 1.2
+  },
+  "phases": [
+   "100 to 50: twelve bars protect her sides. She is slow, heavy and never turns her back on you.",
+   "50 to 0: half of the bars are gone. She is lighter, faster and very worried."
+  ],
+  "attacks": [
+   {
+    "name": "Hands Off",
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "She swings her whole side round, with six iron bars on it."
+   },
+   {
+    "name": "Hot Channel",
+    "warn": 60,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "She digs her nose in the sand, and glowing iron runs down the big channel."
+   },
+   {
+    "name": "Lie Down",
+    "warn": 66,
+    "factor": 1.9,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "none",
+    "text": "She lets herself fall on her side to cover her bars. The small moulds in the floor are safe."
+   },
+   {
+    "name": "Sand",
+    "warn": 42,
+    "factor": 0.7,
+    "shape": "cone",
+    "size": 4,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "She shakes herself like a wet animal. The sand is hot and gets into everything."
+   }
+  ],
+  "trick": "Each bar that breaks off takes armour from that side. Walk to one side of her and stay there until it is bare.",
+  "weak_moment": "After she lies down, she counts her bars from one to twelve. That takes four seconds, and she does not look up.",
+  "ends": "The last bar falls. She stands over them and cannot count. \"They will be part of a helm, love,\" says Otta. \"They will see all five isles.\" She thinks for a while. Then she pushes the smallest bar over to Brisa with her nose.",
+  "drop": "core"
+ },
+ {
+  "id": "back_pay",
+  "name": "Back Pay",
+  "title": "The safe that waits for everybody",
+  "chapter": 18,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Defender",
+  "size": "large",
+  "look": "A square green iron safe on four lion feet, taller than Otta. A brass wheel lock is the nose, two keyholes are the eyes. The heavy door opens like a mouth, and inside are rows of brown envelopes. A paper list is stuck to its front.",
+  "story": "It holds the wages of one week, one hundred and sixty envelopes, from thirty years ago. That was the week in which the strike began. Its order is: pay all on one day, all must sign. One name on the list was missing, because she had left on the Slag Road. So nobody got anything, and the safe has watched over the money ever since. Two robbers came. Both left with bruises and a receipt.",
+  "personality": "Honest to the last button. It suffers when money lies on the floor.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.0,
+   "defence": 1.2,
+   "speed": 2.4,
+   "poise": 1.15
+  },
+  "phases": [
+   "100 to 50: it stays behind its counter, throws small change and shuts its door in your face.",
+   "50 to 0: envelopes fall out. It comes over the counter and runs after every one of them."
+  ],
+  "attacks": [
+   {
+    "name": "Closed for Lunch",
+    "warn": 45,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 2.4,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "The door swings open and shuts with a bang. It has not eaten for thirty years either."
+   },
+   {
+    "name": "Small Change",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It spits a handful of coins, and counts them while they fly."
+   },
+   {
+    "name": "Interest",
+    "warn": 60,
+    "factor": 1.5,
+    "shape": "zone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "none",
+    "text": "A red square on the floor grows slowly, and then very fast. The safe drops on it from above."
+   },
+   {
+    "name": "That Is Not Yours",
+    "warn": 51,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It runs straight at the hero who carries an envelope. Walk out, and it runs into the wall and looks hurt."
+   }
+  ],
+  "trick": "It follows the envelope. Walk over one to pick it up, and you decide where the safe runs. Tap the counter to give the envelope back.",
+  "weak_moment": "When it gets an envelope back, it opens its door to put it away. The inside is soft for four seconds.",
+  "ends": "BARROWE, O., says the list. Otta signs. It was the last name. The door opens, and one hundred and sixty people are paid, some of them grandchildren by now. In Otta's envelope are eleven coins and a button from her old coat.",
+  "drop": "core"
+ },
+ {
+  "id": "thin_wheel",
+  "name": "The Thin Wheel",
+  "title": "It sharpens everything except itself",
+  "chapter": 19,
+  "stage": 3,
+  "force": "Storm",
+  "role": "Fast disruptor",
+  "size": "large",
+  "look": "A tall grindstone that rolls upright, pale grey and as thin as a slice of bread. Light shines through it. Two wooden arms hold the axle like a man who holds his own belt. One wet round eye in the middle. White sparks and grey dust.",
+  "story": "It was cut from one block, as thick as a house wall and higher than a door. It has sharpened ten thousand blades, and each of them took a little of it away. The Great Shears took the most. Now it is so thin that you can see the lamp behind it. It is proud of every blade and knows them all by name. It has never asked what is left to sharpen the next one.",
+  "personality": "A perfect craftsman. Stops in the middle of a fight to correct the edge of your sword.",
+  "stats": {
+   "hp": 0.8,
+   "attack": 1.15,
+   "defence": 0.85,
+   "speed": 4.2,
+   "poise": 0.8
+  },
+  "phases": [
+   "100 to 50: it rolls from wall to wall and drinks from a water tub when it is hot.",
+   "50 to 0: it does not stop to drink any more. It glows, wobbles and loses a little more of itself with every turn."
+  ],
+  "attacks": [
+   {
+    "name": "Edge On",
+    "warn": 48,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "It turns its thin side to you, so that you hardly see it, and rolls through the whole hall."
+   },
+   {
+    "name": "Spark Fan",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 4,
+    "answer": "turn",
+    "effect": "burn",
+    "text": "It grinds on the floor and throws a fan of white sparks. They jump off the bow when the front points at them."
+   },
+   {
+    "name": "Let Me See That",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It takes your weapon between its arms and gives it one hard pull over the stone."
+   }
+  ],
+  "trick": "It must cool down in one of four water tubs. Tap a tub to kick it over. The water makes a sheet of ice, and there the wheel slides.",
+  "weak_moment": "While it drinks, it stands still for three seconds. On the ice it falls over and lies there for five.",
+  "ends": "It stops. It is as small as a plate now. Otta picks it up, spits on it in a friendly way and draws her bread knife over it. \"Kitchen work,\" she says. \"Twice a week. Sundays off.\" It begins to hum.",
+  "drop": "core"
+ },
+ {
+  "id": "reidun_stithe",
+  "name": "Reidun Stithe",
+  "title": "The Left Hand of the Chainwright",
+  "chapter": 19,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A strong woman of thirty-four in a grey coat with the sleeves cut off. Black braid, soot on one cheek, steady brown eyes. She holds an old smith's hammer as long as herself. Six steel wedges with green cloth sit in her belt.",
+  "story": "When she was four, she had the fever, and her father broke the strike to pay for her medicine. She got well. The other children never let her forget the price. At sixteen she took his hammer and walked out into the snow. Years later the Loosed found her in one of their nets. Isaura counts her people every night, and Reidun is always number one. The woman behind this door has not slept for three days. So nobody goes in.",
+  "personality": "Fair and quiet. Waits until you have your breath back, then goes on.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.15,
+   "defence": 0.95,
+   "speed": 3.2,
+   "poise": 1.05
+  },
+  "phases": [
+   "100 to 50: she sets one wedge after the other and drives you between them.",
+   "50 to 0: she hears a spoon against a pot on the stair behind you. Her blows get wilder, and she misses one."
+  ],
+  "attacks": [
+   {
+    "name": "Father's Swing",
+    "warn": 45,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 2.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One wide, slow, perfect swing. Roald teaches it to everybody in the first week."
+   },
+   {
+    "name": "Drive It In",
+    "warn": 54,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 7,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "She hits a wedge, and a crack runs through the floor to the next one."
+   },
+   {
+    "name": "Off My Step",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A push with the handle. She wants you further down the stair, that is all."
+   },
+   {
+    "name": "All Six",
+    "warn": 69,
+    "factor": 1.9,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "Only in the second half. One blow in the middle, and the whole field between her wedges breaks up."
+   }
+  ],
+  "trick": "Cracks only run between wedges. See where they stand, then tap a place far from them. She follows, and has no crack to use.",
+  "weak_moment": "After the sixth wedge her belt is empty. She walks round to collect them and cannot swing for four seconds.",
+  "ends": "She sits down on the step. Roald puts a bowl beside her. \"Do you want the hammer back?\" she asks. \"No,\" he says. \"You hold it better.\" She eats. After a while she says that the door behind her was never locked.",
+  "drop": "core"
+ },
+ {
+  "id": "great_muffler",
+  "name": "The Great Muffler",
+  "title": "Forty winters of wool",
+  "chapter": 20,
+  "stage": 3,
+  "force": "Echo",
+  "role": "Trapper",
+  "size": "huge",
+  "look": "A giant ball of scarves, socks and blankets, packed into a brass tunnel and rolled round to face you. Red, mustard and grey stripes. Two coat buttons of different size are the eyes. Many scarf ends move like arms. One sock hangs out.",
+  "story": "On the night when the sixty ships left, a young man from the Registry asked Quench for wool. The whole town gave what it had, because they thought that he was cold. He packed it into the horn himself, alone, until morning. Since then the wool has caught every word that came down the horn from the sky. It keeps them all warm and close, so that nobody can be hurt by them. Nobody ever told it that some of them were good news.",
+  "personality": "Gentle and thick. Puts a scarf round your neck, then forgets to stop.",
+  "stats": {
+   "hp": 1.25,
+   "attack": 0.9,
+   "defence": 0.95,
+   "speed": 0.8,
+   "poise": 1.0
+  },
+  "phases": [
+   "100 to 50: it fills the tunnel, and its scarves reach for you from all sides. There is no sound at all.",
+   "50 to 0: it comes loose from the brass and rolls. Bits of old voices fall out of it."
+  ],
+  "attacks": [
+   {
+    "name": "Long Scarf",
+    "warn": 42,
+    "factor": 1.1,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One scarf shoots out, straight as a stick. It smells of soap."
+   },
+   {
+    "name": "Wrapped Up Warm",
+    "warn": 57,
+    "factor": 1.0,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "The wool on the floor closes round your feet and pulls itself tight."
+   },
+   {
+    "name": "Shh",
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 4,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "It lays itself over everything. In there your voice is very small."
+   },
+   {
+    "name": "Tumble",
+    "warn": 48,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Only in the second half. It rolls down the brass tunnel like a very soft wall."
+   }
+  ],
+  "trick": "At 75, 50, 25 and 0 percent one old message comes out. While it sounds, the wool stands still and listens too.",
+  "weak_moment": "While a message sounds. The first one is about a lost goat. The second one says that supper is ready.",
+  "ends": "The last voice is forty years old and out of breath. \"All sixty here. Nobody lost. Tell Osric he was right.\" Ilo sits down on the wool. Nobody speaks. Then he cuts off that piece of scarf and puts it into his bag.",
+  "drop": "core"
+ },
+ {
+  "id": "all_is_well",
+  "name": "All Is Well",
+  "title": "The master gauge",
+  "chapter": 20,
+  "stage": 6,
+  "force": "Ink",
+  "role": "Helper",
+  "size": "huge",
+  "look": "A white dial as big as a mill wheel, hung on pipes over a dark hall. One black needle, nailed to the word FINE. A painted smile, half worn off. Behind the glass one wet green eye looks to the red side. Pipes like shoulders, steam.",
+  "story": "Twenty years ago the pressure went into the red, and the gauge said so. It was the first time that anybody had needed it, and it was right. The manager was afraid of a panic, so he took a hammer and nailed the needle to FINE. It has said FINE through two fires and a flood. The nail hurts. It shakes all day. This morning Quenby looked at it and went down calm.",
+  "personality": "Says that everything is normal, in a voice that is close to tears.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.05,
+   "defence": 1.0,
+   "speed": 0,
+   "poise": 1.0
+  },
+  "phases": [
+   "100 to 50: it smiles and shows green lamps on the wrong side. Steam comes out where it says that it is safe.",
+   "50 to 0: the needle pulls against the nail. The smile cracks, and now and then a true word slips out."
+  ],
+  "attacks": [
+   {
+    "name": "Perfectly Safe",
+    "warn": 60,
+    "factor": 1.6,
+    "shape": "zone",
+    "size": 5,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "A green lamp lights up over one half of the hall. Steam comes out there. Trust the red floor and not the lamp."
+   },
+   {
+    "name": "Needle Point",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The tail of the needle swings down and stabs along the floor."
+   },
+   {
+    "name": "Nothing to See",
+    "warn": 48,
+    "factor": 0.8,
+    "shape": "circle",
+    "size": 3,
+    "answer": "either",
+    "effect": "weak",
+    "text": "It blows warm fog at you and tells you to go home."
+   },
+   {
+    "name": "Round Figure",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "ring",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Only in the second half. The whole dial rings like a dropped plate."
+   }
+  ],
+  "trick": "Its lamps lie. Its needle cannot. When the needle shakes hard, the next attack is a big one.",
+  "weak_moment": "Every time it says FINE, the needle strains, and the glass over the nail opens a finger wide. Tap the nail now.",
+  "ends": "Teo pulls the nail. The needle flies to red, and the gauge screams all that it could not say for twenty years. People run to the valves. Slowly the needle comes back to green. This time it is true, and the eye behind the glass is dry.",
+  "drop": "core"
+ }
+]

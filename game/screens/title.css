@@ -1,0 +1,46 @@
+/* title: the first picture. .tt-w = the painting, 1536 x 864 px of its own, scaled by title.js */
+.title{background:#241a44}
+.tt-w{position:absolute;left:0;top:0;width:1536px;height:864px;transform-origin:0 0}
+.tt-w>*,.tt-w .tt-a{position:absolute}.tt-w img{display:block;position:absolute}
+.tt-l{left:0;top:0;width:0;height:0;will-change:transform}
+@keyframes tt-dx{from{transform:translate3d(calc(var(--d)*-1),0,0)}to{transform:translate3d(var(--d),0,0)}}
+@keyframes tt-bob{from{transform:translate3d(0,-3px,0)}to{transform:translate3d(0,4px,0)}}
+@keyframes tt-sail{0%{transform:translate3d(-14px,3px,0) rotate(-1.2deg)}50%{transform:translate3d(6px,-6px,0) rotate(.9deg)}100%{transform:translate3d(22px,2px,0) rotate(-.6deg)}}
+@keyframes tt-op{from{opacity:var(--a,.35)}to{opacity:var(--b,1)}}
+@keyframes tt-fl{0%,62%,71%,100%{opacity:0}64%{opacity:.95}66%{opacity:.2}68%{opacity:.8}}
+@keyframes tt-fly{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--x),var(--y),0)}}
+@keyframes tt-wing{from{transform:scaleY(1)}to{transform:scaleY(-.35)}}
+@keyframes tt-up{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:1}100%{transform:translate3d(var(--x),var(--y),0);opacity:0}}
+@keyframes tt-sheet{0%{transform:translate3d(0,0,0) rotate(0) ;opacity:0}10%,85%{opacity:.95}100%{transform:translate3d(var(--x),var(--y),0) rotate(300deg);opacity:0}}
+.tt-sun{left:-420px;top:-400px;width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(255,236,170,.85),rgba(255,196,110,.36) 34%,rgba(255,170,110,.12) 62%,transparent);animation:tt-op 6s ease-in-out infinite alternate;--a:.6;--b:.95}
+.tt-rays{left:-520px;top:-520px;width:1240px;height:1240px;opacity:.5;background:repeating-conic-gradient(from 96deg at 50% 50%,transparent 0 5deg,rgba(255,232,170,.36) 7deg 9deg,transparent 12deg 19deg);-webkit-mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);animation:tt-op 7s ease-in-out infinite alternate;--a:.25;--b:.6}
+.tt-bolt{border-radius:50%;background:radial-gradient(closest-side,rgba(236,190,255,.9),rgba(176,96,255,.42) 45%,transparent);opacity:0;animation:tt-fl 7s linear infinite}
+.tt-fire{border-radius:50%;background:radial-gradient(closest-side,rgba(255,190,90,.75),rgba(255,110,30,.3) 55%,transparent);animation:tt-op 1.7s ease-in-out infinite alternate;--a:.45;--b:1}
+.tt-em{width:5px;height:5px;border-radius:50%;background:#ffb35a;opacity:0;animation:tt-up 5s linear infinite}
+.tt-sh{width:25px;height:17px;background:radial-gradient(circle at 50% 52%,#c22a34 0 2.6px,rgba(194,42,52,0) 3.2px),linear-gradient(33deg,rgba(150,110,60,0) 48%,rgba(150,110,60,.75) 50%,rgba(150,110,60,0) 54%) 0 0/50% 60% no-repeat,linear-gradient(-33deg,rgba(150,110,60,0) 46%,rgba(150,110,60,.75) 50%,rgba(150,110,60,0) 52%) 100% 0/50% 60% no-repeat,linear-gradient(120deg,#fff9e6,#ecd8a8);border-radius:2px;box-shadow:1px 1px 0 rgba(120,80,40,.6);opacity:0;animation:tt-sheet 17s linear infinite}
+.tt-b{animation:tt-fly 60s linear infinite}.tt-b svg{display:block;animation:tt-wing .42s ease-in-out infinite alternate}
+.tt-sea{left:-40px;top:560px;width:1620px;height:310px;background:linear-gradient(180deg,transparent,rgba(20,11,44,.55) 62%,rgba(16,9,36,.86))}
+/* the name */
+.tt-logo{left:300px;width:800px;height:191px;transform:scale(1.175);transform-origin:0 0}
+.tt-logo .tt-back{left:-110px;top:-70px;width:1020px;height:330px;background:radial-gradient(closest-side,rgba(34,16,66,.72),rgba(34,16,66,.42) 52%,transparent)}
+.tt-logo img.tt-n{left:0;top:0;width:800px;height:191px}
+.tt-hole{left:138px;top:46px;width:80px;height:85px;border-radius:50%}
+.tt-logo .tt-hole img{left:9px;top:3px;width:62px;animation:tt-bob 3.6s ease-in-out infinite alternate}
+.tt-lamp{left:290px;top:-28px;width:140px;height:140px;border-radius:50%;background:radial-gradient(closest-side,rgba(150,255,246,.95),rgba(60,220,230,.42) 32%,rgba(50,150,255,.13) 62%,transparent);animation:tt-op 2.6s ease-in-out infinite alternate;--a:.5;--b:.9}
+.tt-shine{inset:0;-webkit-mask:url(../a/tt_logo.webp) 0 0/100% 100% no-repeat;mask:url(../a/tt_logo.webp) 0 0/100% 100% no-repeat;overflow:hidden;mix-blend-mode:screen}
+.tt-shine i{position:absolute;left:-240px;top:-40px;width:150px;height:280px;transform:translateX(0) skewX(-22deg);background:linear-gradient(90deg,transparent,rgba(255,252,225,.85),transparent);animation:tt-sw 8s ease-in-out 1.6s infinite}
+@keyframes tt-sw{0%{transform:translate3d(0,0,0) skewX(-22deg)}26%,100%{transform:translate3d(1290px,0,0) skewX(-22deg)}}
+.tt-sub{left:0;width:800px;top:197px;text-align:center;font:800 21px ASC,AS;letter-spacing:.3em;text-indent:.3em;color:#ffe9b8;text-shadow:0 1px 2px #1a0d33,0 0 8px #1a0d33,0 0 3px #1a0d33}
+/* words below */
+.tt-go{position:absolute;left:0;right:0;bottom:calc(var(--sb) + 26px);text-align:center;pointer-events:none}
+.tt-go b{display:inline-flex;align-items:center;gap:16px;font-size:29px;font-weight:800;color:#fff6dc;text-shadow:0 2px 3px #160b30,0 0 10px #160b30,0 0 22px rgba(255,190,80,.5);animation:tt-op 1.5s ease-in-out infinite alternate;--a:.76;--b:1}
+.tt-go b:before,.tt-go b:after{content:"";width:74px;height:3px;border-radius:2px;background:linear-gradient(90deg,transparent,#e3c389)}.tt-go b:after{transform:scaleX(-1)}
+.tt-go p{margin-top:6px;font-size:17px;color:#e9d9c0;text-shadow:0 1px 2px #160b30,0 0 6px #160b30}
+.tt-cor{position:absolute;right:calc(20px + var(--sr));top:calc(16px + var(--st));display:flex;gap:10px;opacity:.94}
+.tt-cor button{height:48px;min-width:52px;padding:0 13px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:17px}
+.tt-in{animation:tt-in 1.1s cubic-bezier(.2,.9,.3,1) both}@keyframes tt-in{0%{opacity:0;transform:translate3d(0,-26px,0) scale(1.09)}}
+.tt-go.wait,.tt-cor.wait{opacity:0;transform:translateY(10px)}.tt-go,.tt-cor{transition:opacity .6s,transform .6s}
+.tt-white{position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,#fffbe8,#ffdf9a);opacity:0;pointer-events:none;transition:opacity .42s}
+@media (prefers-reduced-motion:reduce){.title *{animation-duration:0s!important}}
+/* the hull goes down into the cloud */
+.tt-mist{position:absolute;left:1096px;top:648px;width:400px;height:112px;background:radial-gradient(30% 48% at 22% 58%,rgba(92,66,136,.95),rgba(92,66,136,0)),radial-gradient(30% 50% at 46% 66%,rgba(70,50,112,.95),rgba(70,50,112,0)),radial-gradient(28% 46% at 68% 56%,rgba(98,72,146,.9),rgba(98,72,146,0)),radial-gradient(24% 42% at 86% 66%,rgba(60,42,100,.9),rgba(60,42,100,0));animation:tt-mi 11s ease-in-out infinite alternate}@keyframes tt-mi{from{transform:translate3d(-16px,2px,0)}to{transform:translate3d(18px,-3px,0) scale(1.05)}}

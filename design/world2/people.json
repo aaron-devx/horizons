@@ -1,0 +1,617 @@
+[
+ {
+  "id": "npc_quenby",
+  "name": "Osric Quenby",
+  "age": 71,
+  "work": "Registrar of the Moored Isles",
+  "lives": "Two rooms behind the Registry, with a door to the roof garden",
+  "look": "Tall, a little bent, brown skin, short white beard, round glasses pushed up on his forehead. A grey coat with worn elbows, a clean collar, a teacup in his left hand. Soil under one fingernail.",
+  "personality": "Polite, tired, exact and afraid. He listens to the end of every sentence. He says no as if he had to pay for it.",
+  "story": "At thirty-one he was the youngest storm clerk of the Registry, and he published a true report. Sixty ships fled in one night, and he waved to the first one because he thought it was a holiday. They did not come back. Since then he has kept every bad number to himself, so that nobody runs. He knows that the chains feed the storm. Isaura Vantar proved it to him on a garden bench, and he thanked her, and then he let her name be struck.",
+  "wants": "One night in which nobody has to be told anything.",
+  "secret": "He carries a list of the sixty ships in his waistcoat pocket. When he cannot sleep, he says their names in the order in which they left.",
+  "voice": "Full sentences, never loud, always a small excuse at the start. 'I am sorry, I really am. I have looked for a reason to say yes since breakfast.'",
+  "day": {
+   "dawn": "Waters the beans on the roof and looks at the storm for one minute, never longer",
+   "day": "At his desk with the door open; everybody may come in, nobody gets what they want",
+   "dusk": "Signs form three for all who missed lunch, and forgets his own",
+   "night": "Walks through the empty halls and puts out lamps, one by one, by hand"
+  },
+  "gives": "Main story. After chapter 20: a crew place, the key to the lower floor of the Stacks, and every form that you ever needed, already signed.",
+  "quest": {
+   "name": "Form Three",
+   "text": "Quenby has given lunch to the whole building for forty years and has never asked for one himself. Otta fills in form three for him, and he needs an hour to accept a bowl of soup. Then he asks for a favour: his own storm report lies on the locked floor of the Stacks, and he has not dared to read it since that night. You can bring it to him and go, or you can read it to him on the bench. If you read it, it stays on his desk, and in chapter 20 he stops the first winch before Ilo has finished the page."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 3,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "He tells you which door is not guarded, and he is careful to call it a safety notice"
+   ],
+   [
+    "5",
+    "He gives you the list of the sixty ships and asks you to say their names once, somewhere in the wind"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_clerk",
+  "name": "Phoebe Tallow",
+  "age": 34,
+  "work": "Loan clerk of the Stacks",
+  "lives": "A folding bed behind the loan desk, between History and Weather",
+  "look": "Small and neat, warm brown skin, black hair held by three library cards. A moss-green cardigan with a pencil in each buttonhole. Felt shoes. A candle hangs on her belt.",
+  "personality": "Whispers everywhere, even on the ship. She is strict with books, soft with people and quietly very funny.",
+  "story": "Her family has worked at the loan desk for four generations. She learned to read there, under the desk, by the light through a crack. When she took over the desk, not one reader came in the first year. She dusts two hundred chairs each morning anyway. In the vault she met a man who told jokes through the wall, and she found out that there is a card for everything, also for a person.",
+  "wants": "A reader. One would be enough to start with.",
+  "secret": "The reader who left ninety years ago with a book under his coat was her great-grandfather. She has known it since she was ten.",
+  "voice": "A whisper with a full stop after each thought. 'Quiet, please. That was a joke. You may laugh. Quietly.'",
+  "day": {
+   "dawn": "Dusts two hundred chairs and says good morning to the green lamp",
+   "day": "Sits at the loan desk with the stamp ready and looks at the door",
+   "dusk": "Reads the last page of a book first, then decides if it was a good day",
+   "night": "Walks through the shelves with a candle and writes down which ones have moved"
+  },
+  "gives": "Side quest Late Fee. Lends one book at a time: each gives the party a small bonus for a whole world. A crew place.",
+  "quest": {
+   "name": "Late Fee",
+   "text": "A book has been missing for ninety years, a picture book about the sea. You find it in a tea tin in the house of Phoebe's grandmother, with jam on page nine, and the late fee is 32,850 coins. Phoebe must ask for it, because the rule has no exception for family. You can work off the fee with her, or you can help her to change the rule at the counter. The fee buys new books, but the new rule fills the reading room with children by the next chapter."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 3,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "She lends you two books at once and looks to both sides before she does it"
+   ],
+   [
+    "5",
+    "She reads to the crew at night, in a normal voice, and she is wonderful at it"
+   ]
+  ],
+  "first_seen": "c09"
+ },
+ {
+  "id": "npc_struck",
+  "name": "Hobart Crail",
+  "age": 58,
+  "work": "Storm counter, before he was struck",
+  "lives": "The Struck Room, behind a door that is on no plan",
+  "look": "Thin, light brown skin, long grey hair tied with red ribbon. A coat sewn from old map cloth. Bare feet, because shoes are loud. He stands at the edge of every room.",
+  "personality": "Says sorry before he speaks and is very happy when somebody answers. He counts things to stay calm.",
+  "story": "Hobart had the best eyes on the isle and counted the height of the storm from the market roof. Thirty years ago the number was so high that he shouted it down to the people. The next morning there was no Hobart Crail any more. Nobody could sell him bread, rent him a bed or say his name, and his friends looked through him, because the rule said so. He found a room full of struck names and began to put them in order. He is not angry with his sister, only curious if she still hums when she cuts bread.",
+  "wants": "To be called to the table by his name.",
+  "secret": "He knows who brings the bread. He has known it since the second evening. He is afraid that she stops if he opens the door.",
+  "voice": "Quick, low, with small breaks as if he had to look for the words. 'You can see me? Good. Yes. Hello. Hello is what one says.'",
+  "day": {
+   "dawn": "Reads out ten names from the wall, a different ten each day",
+   "day": "Sorts paper strips and glues torn names together",
+   "dusk": "Counts the storm through a crack in the wall and writes the number where nobody will see it",
+   "night": "Sits behind the door at nine and listens to the steps"
+  },
+  "gives": "Side quest Names on the Wall. He reads the storm for you: a short warning before each boss of the next world. A crew place.",
+  "quest": {
+   "name": "Names on the Wall",
+   "text": "After chapter 20 the book is open again, and Hobart wants to put six struck people back into it. You find one trace of each: a cup, a debt, a dance step, a dog that still waits. For each name you decide how it goes back in: in black, as if nothing had happened, or in red, so that everybody can see that it was struck and came home. The wall in Inkstair keeps your colours. In the epilogue Quenby reads the names in that order."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 4,
+   "nerve": 4,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "He puts on shoes and walks once around the Arrival Hall with you, close to the wall"
+   ],
+   [
+    "5",
+    "He says a storm number out loud on the market roof again, and this time people write it down"
+   ]
+  ],
+  "first_seen": "c10"
+ },
+ {
+  "id": "npc_perpetua",
+  "name": "Perpetua Crail",
+  "age": 61,
+  "work": "Examiner; later she writes struck names back in",
+  "lives": "One room above her office, with a kitchen that is too large for one",
+  "look": "Thin and straight, light brown skin, grey hair in a hard knot with two pens in it. Dark red coat, one white glove, one hand red with ink. After the fight the coat is open.",
+  "personality": "Precise and fair, and she cannot be late. She does not say sorry. She does things again, correctly.",
+  "story": "She was the best pupil that the Registry ever had, and she became Examiner at twenty-nine. Two years later she struck her own brother out of the book to keep him out of the vault. She meant it for one winter. After that she could not make a single exception, because then she would have had to ask why it was not this one. Since her defeat her red pen is as short as a finger. She uses it to write names back in, five each day, and she reads each one aloud first.",
+  "wants": "To knock at a door on the back stair.",
+  "secret": "She bakes the bread herself, before dawn, from their mother's recipe. She has never eaten a slice of it.",
+  "voice": "Short, exact, with corrections. 'You are four minutes early. That is also not on time. Come in.'",
+  "day": {
+   "dawn": "Bakes one loaf with the window shut, so that nobody can smell it",
+   "day": "Reads the book from the first page and marks what she did wrong",
+   "dusk": "Washes her red hand for a long time. It stays red",
+   "night": "Goes down the back stair at nine with a covered plate and counts the steps"
+  },
+  "gives": "From chapter 11: she examines your gear and writes one good word on it, which makes an upgrade cheaper. A crew place.",
+  "quest": {
+   "name": "Knock",
+   "text": "For thirty years Perpetua has put a plate in front of a door and gone away. Now she asks you to go with her, because of the dark, she says, and at the door her hand goes up and stops. You can knock for her, or you can wait beside her, even if it takes three evenings. If you knock, brother and sister eat together that night and talk about bread. If you wait, she knocks by herself, and in chapter 23 the two of them ask for places at the same wheel."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 5,
+   "nerve": 5,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "She corrects your stance, and from then on each white star shines a little longer for you"
+   ],
+   [
+    "5",
+    "She gives you the first slice of the bread and waits for your judgement with a straight back"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_place_keeper",
+  "name": "Oona Latcham",
+  "age": 9,
+  "work": "Holds places in queues, one coin an hour",
+  "lives": "Landing two, third door, with her mother and a lot of coats",
+  "look": "Small, dark brown skin, two puffs of black hair, one front tooth missing. A folding stool on her back, a lunch box, a grown man's scarf. She writes the time on her arm.",
+  "personality": "Businesslike and patient. She has opinions about every kind of line, and she never pushes in.",
+  "story": "Oona learned to stand in line before she could read, because her grandad took her with him. He said that a place in a queue is a promise. When the window closed, he left his green coat there and visited it each Sunday. Oona goes now, every day, with half a sandwich. She has made a small business out of waiting. She has saved forty-four coins and does not know yet what they are for.",
+  "wants": "To find out what is at the front.",
+  "secret": "Grandad died last winter. She has not told the coat.",
+  "voice": "Serious and fast, like a shopkeeper. 'Standing is two coins. Rain is three. For friends it is also three, but I say hello.'",
+  "day": {
+   "dawn": "Checks which windows have a line and chooses the longest one",
+   "day": "Sits on her stool in somebody else's place and reads",
+   "dusk": "Brings the green coat its half sandwich and tells it the news",
+   "night": "Counts her coins under the blanket and starts again when she gets to forty"
+  },
+  "gives": "For one coin she waits for you: shops have their new goods one stage earlier. After chapter 6 she gives you a button. A crew place.",
+  "quest": {
+   "name": "The Green Coat",
+   "text": "After the Queue goes home, Oona has the green coat, and it is much too big for her. In the pocket is the slip with Grandad's question: his sister Pella was on one of the sixty ships. You can help Oona to cut the coat to her size, or to hang it by the door for anyone who is cold. If she wears it, she comes along on the ship once and asks in the Fleet herself. If it hangs by the door, the people of landing two begin to leave gloves and scarves there, too."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 3,
+   "nerve": 3,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "She keeps a place for you in a line where you did not even know that you needed one"
+   ],
+   [
+    "5",
+    "She tells you about last winter. Then she offers you the other half of the sandwich"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_tea",
+  "name": "Odette Marl",
+  "age": 44,
+  "work": "Tea seller on the Great Stair",
+  "lives": "Landing twelve, in a kitchen as wide as its door",
+  "look": "Broad shoulders, tan skin, short curly hair going grey. A copper kettle as big as a child on her back, twelve cups on her belt. A white dress under the apron, washed so often that it is thin.",
+  "personality": "Loud, warm and exact with money. She knows how each person on the stair takes their tea, and why.",
+  "story": "Fourteen years ago she waited on landing twelve in a white dress, and the man did not come. So she sold the wedding tea to the guests by the cup, and she sold out in an hour. The next day people asked for more. She has carried the kettle up and down nine hundred steps every day since then, and her legs are the strongest in town. He did come, one hour late, and she sells him tea, too. He pays double, and neither of them has ever said why.",
+  "wants": "To sit down once and have somebody bring her a cup.",
+  "secret": "Every evening she puts her best cup on landing twelve at the hour of the wedding. She drinks it herself.",
+  "voice": "Calls everything out as if it were for sale. 'Hot tea! Honest opinion! The opinion costs extra!'",
+  "day": {
+   "dawn": "Fills the kettle at the lowest tap, because the water there is best",
+   "day": "Sells tea by height: one coin at the bottom, five at the top",
+   "dusk": "Sits on landing twelve with one good cup",
+   "night": "Washes twelve cups and always counts them twice"
+  },
+  "gives": "Tea before a stage: one small bonus of your choice. She knows every rumour between the first step and the last. A crew place.",
+  "quest": {
+   "name": "Cup Nine",
+   "text": "Each morning Odette sends cup nine up to the Registrar, and each evening it comes back full, with a coin beside it. You find out that Quenby lets it get cold, because he thinks that he has not earned a break. You can carry the cup up and stay until he drinks, or you can write one line on the saucer. If you stay, he talks, and you learn which doors are never locked. If you write, Odette asks what the line was, and she laughs for the first time in weeks. Either way, Odette thanks you with 2 Floats. They were the spare corks of her kettle."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 3,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "The price at the top of the stairs is suddenly the price at the bottom"
+   ],
+   [
+    "5",
+    "She sits down, lets you pour, and tells you about the white dress"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_umbrella",
+  "name": "Hartley Spokes",
+  "age": 63,
+  "work": "Umbrella mender and seller of small useful things",
+  "lives": "A shop under the lowest stairs, where it always drips",
+  "look": "Long and thin, pale, big ears, white hair that stands up when it rains. A waistcoat full of ribs, springs and hooks. His own umbrella is always broken.",
+  "personality": "Gentle and absent-minded. He can repair everything except the thing that he needs at the moment.",
+  "story": "He grew beans on Terrace Road until a stupid quarrel about a leaking roof. He went down to Inkstair to cool his head, and he waited for one word from his wife that he could come back. No word came. He thought that this was the word. In twenty-two years he has repaired four thousand umbrellas and sent a new roof hook up the road each spring, without a name on it. He tells everybody that he likes the noise of the rain.",
+  "wants": "To know if the roof is still leaking.",
+  "secret": "He has a full set of roof tools under his counter, oiled and packed, ready to go.",
+  "voice": "Starts in the middle and forgets the end. 'It is the third rib, it is always the third rib, my wife used to say... well. Third rib.'",
+  "day": {
+   "dawn": "Puts eleven buckets under eleven drips and listens to the tune",
+   "day": "Mends umbrellas and gives good advice about other people's families",
+   "dusk": "Walks to the foot of Terrace Road, looks up, and turns round",
+   "night": "Oils tools that he never uses"
+  },
+  "gives": "Shop for accessories. He mends the umbrella of Piers, and after his quest he sells roof hooks that help against pushing water. A crew place.",
+  "quest": {
+   "name": "Under the Bean Pot",
+   "text": "The great moth in the wood gave back one sentence: COME HOME, THE KEY IS UNDER THE BEAN POT. Olwen wrote it twenty-two years ago, and Hartley never got it. You can give him the sentence at once, or you can go up first and ask Olwen if it is still true. If you tell him at once, he runs up the road without his hat, and she lets him stand in the rain for one day before she opens. If you ask her first, she says nothing, goes outside and puts the key back under the bean pot."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "He gives you his best umbrella and gets wet himself"
+   ],
+   [
+    "5",
+    "He shows you the packed tools and asks which day would be a good day"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_bark_cutter",
+  "name": "Linnet Harrow",
+  "age": 27,
+  "work": "Bark cutter in Paperbark Wood",
+  "lives": "A hut between four white trees, with one lit window",
+  "look": "Strong, short, dark brown skin with a scar on the chin, hair in a green cloth. White bark dust up to the elbows. A curved knife, a heavy axe, a tin full of buttons.",
+  "personality": "Speaks to trees politely and to people as little as possible. When she laughs, birds fly up.",
+  "story": "Her parents cut bark, and theirs did, too, and the wood got thinner with each of them. She says sorry to each tree and ties a button to it, so that nobody cuts it twice. When the Registry asked for double the paper last year, she put the letter into the fire and told them that it had got wet. Then the bark got up and walked, and she felt that it was her fault. She does not know how to do anything else. She has begun to plant.",
+  "wants": "A year in which the wood is left alone.",
+  "secret": "She has seen the paper stag. She told it that her house was the right address, so that it had one door to stop at. It came each night at ten.",
+  "voice": "Three words where others need ten. 'Mind the roots. They were first.'",
+  "day": {
+   "dawn": "Plants three thin trees and marks them with a stick",
+   "day": "Cuts only bark that hangs loose, and says thank you",
+   "dusk": "Sorts her buttons by colour and mends the fence that the stag jumps over",
+   "night": "Keeps one lamp in the window until ten, and then a little longer"
+  },
+  "gives": "Sells paperbark and white wood. She shows a short way through the wood that saves one fight. A crew place.",
+  "quest": {
+   "name": "A Year Without Paper",
+   "text": "The Registry wants twelve carts of bark before winter, and Linnet has three. You can fill the carts with her from fallen trees, which takes three trips through dangerous ground. Or you can bring back twelve carts of old, useless forms from the attic, and let the paper makers use those again. If you bring fallen bark, she gets a year of peace and good pay. If you bring the forms, the Registry finds out that nobody needs new paper at all, and Linnet becomes the first forest warden of the isle. Either way, she gives you 2 Floats, cut from the bark of a fallen tree."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 2,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "She ties a button to your coat. She does not say what it means"
+   ],
+   [
+    "5",
+    "She tells you about the stag, and that ten o'clock is very quiet now"
+   ]
+  ],
+  "first_seen": "c07"
+ },
+ {
+  "id": "npc_rival",
+  "name": "Piers Lovatt",
+  "age": 20,
+  "work": "Courier, first class",
+  "lives": "A tidy bed in the couriers' house, with an empty one beside it",
+  "look": "Slim, golden-brown skin, black hair parted with a ruler. A spotless blue uniform, white socks, a leather tube for orders. A silver badge: NEVER LATE. He walks as if somebody were measuring him.",
+  "personality": "Correct, fast and proud of it. He does his duty to people he likes with a small, unhappy bow.",
+  "story": "Piers and Ilo started on the same day and got the same bag. Piers was always first, and Ilo was always liked, and Piers noted this down as unfair. He has never been late, never lost a letter and never been invited to supper. When Ilo left, he got both routes. Now he brings the party an order in every chapter, and he always hands it over correctly, after the moment when it could still have stopped them. He would call this a coincidence, and he has written the times down very neatly.",
+  "wants": "To be asked to stay for supper, and to have a good reason to say yes.",
+  "secret": "He once read a paper about himself. It said: reliable, no imagination. He has thought about it every day.",
+  "voice": "Official words, then one that slips out. 'I hereby inform you that you are under arrest. The soup smells good.'",
+  "day": {
+   "dawn": "Runs the whole stair once without letters, to be sure of his time",
+   "day": "Delivers orders, and waits politely until people have finished being angry",
+   "dusk": "Writes his report, and leaves a line out of it",
+   "night": "Polishes the badge and looks at the empty bed"
+  },
+  "gives": "One order in each chapter, with a hint hidden in the wrong words. Beat him in a race and you get a bonus. A crew place in chapter 23, if he dares.",
+  "quest": {
+   "name": "First Class",
+   "text": "Piers challenges Ilo to a race from the harbour steps to the roof, for the badge. On landing twenty a cart of old Henrietta's day books has tipped over, and Piers runs past it, and then he slows down. You can win the race, or you can stop and pick up the books with him. If you win, he gives Ilo the badge without a word and becomes a harder rival with better hints. If you both stop, he is late for the first time in his life, writes it down, underlines it, and stays for supper."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 2,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "He tells you the time of the next order before he gets it. By accident, he says"
+   ],
+   [
+    "5",
+    "He takes off the badge, puts it on Otta's table and asks if there is a second bowl"
+   ]
+  ],
+  "first_seen": "c07"
+ },
+ {
+  "id": "npc_farmer",
+  "name": "Olwen Purley",
+  "age": 66,
+  "work": "Bean and goat farmer",
+  "lives": "The farm behind the waterfall on Terrace Road",
+  "look": "Sturdy, sun-browned, freckled, grey plait down to her belt. A man's rain hat, a skirt full of patches, a goat's rope round her waist. One eyebrow is always up.",
+  "personality": "Practical and hard to impress. She feeds people first and asks for their names later, if at all.",
+  "story": "Her family has farmed the terrace since the first Purley bought a cow with toll money. Olwen raised a daughter there and now raises a grandson, because her daughter sails on trading boats. Her husband went down the road after a quarrel, and she wrote to him once and got no answer. She did not write again, because a Purley asks one time. The roof still leaks over his chair. She has never moved the chair.",
+  "wants": "A dry roof, and for the right person to do it.",
+  "secret": "A new roof hook comes up the road each spring without a name. She has all twenty-two of them in a drawer, in order.",
+  "voice": "Dry, with goats in between. 'You look like bad weather. Come in. Not you, Doris.'",
+  "day": {
+   "dawn": "Milks six goats and argues with the seventh",
+   "day": "Works in the beans and throws stones back up onto the wall",
+   "dusk": "Hangs a lamp behind the waterfall, so that the road can find itself",
+   "night": "Puts a bucket on the empty chair and listens to it"
+  },
+  "gives": "A free place to rest on the road. Beans and cheese for Otta's kitchen, which give longer bonuses. A crew place.",
+  "quest": {
+   "name": "The Widow's Box",
+   "text": "The gate has put down 406,000 coins, and by law they belong to Philippa's family. Olwen looks at the box, says that it is a lot of cows, and asks you what it should be used for. You can vote for the road, or for a doctor's room in the old toll house. The road opens a short way for the rest of the game. The doctor heals the party for free, and in chapter 23 two of her patients join the crew."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "She names a goat after you. It is the difficult one"
+   ],
+   [
+    "5",
+    "She opens the drawer with the roof hooks and asks you what you think it means"
+   ]
+  ],
+  "first_seen": "c08"
+ },
+ {
+  "id": "npc_rain_reader",
+  "name": "Lubin Purley",
+  "age": 12,
+  "work": "Goatherd, and reader of the rain gauge, unpaid",
+  "lives": "The loft of the farm behind the waterfall",
+  "look": "Thin, brown skin, a cloud of dark curls with straw in it. Rubber boots of two colours. A thick notebook in oilcloth around his neck. He looks up more than he looks ahead.",
+  "personality": "Curious and very honest, also when it does not help. He asks goats for their opinion and waits for the answer.",
+  "story": "Lubin's mother writes to him from every harbour, and at the end of each letter she asks how the weather is at home. So he began to write it down. He has six years of rain in his notebook, in his own signs, and he was the first who noticed that it only rained on one terrace. Nobody believed a boy with goats. After the party beat the gauge, he wrote the first zero of his life. He has framed that page.",
+  "wants": "To be the weather clerk, with a stool and a stamp.",
+  "secret": "He writes to his mother that it is sunny, even when it is not. He does not want her to worry. It is the only thing that he ever gets wrong.",
+  "voice": "Careful with facts, wild with ideas. 'It is raining. That is certain. Why it is raining is the good part.'",
+  "day": {
+   "dawn": "Reads the glass and says the number to the goats",
+   "day": "Herds goats uphill and draws clouds from below",
+   "dusk": "Checks if the clouds did what he wrote",
+   "night": "Writes to his mother and thinks for a long time about the word sunny"
+  },
+  "gives": "Weather for the next stage: he tells you which twist will come. A crew place, with a note from Olwen that says be careful.",
+  "quest": {
+   "name": "That Is a Number, Too",
+   "text": "The weather office sends Lubin's book back, because it contains zeros, and a zero is not a result. He asks you what a real clerk would do: fill in small numbers, or put the honest book on Quenby's desk. With small numbers he gets the stool and the stamp by the next chapter, and he sleeps badly. With zeros he waits longer, but Quenby reads all six years in one night. In chapter 20 this book then lies next to Isaura's page. Either way, he gives you 2 Floats, the spare corks of the rain gauge."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "He gives you a page with your own weather: mostly clear, some thunder"
+   ],
+   [
+    "5",
+    "He shows you the letter to his mother in which he has written the truth, and asks if it is too short"
+   ]
+  ],
+  "first_seen": "c08"
+ },
+ {
+  "id": "npc_excuses",
+  "name": "Ludo Merrit",
+  "age": 38,
+  "work": "Writes excuses, stamped, while you wait",
+  "lives": "A rented desk on landing eleven, one below Odette",
+  "look": "Round face, olive skin, a thin moustache, ink on his lip. A mustard suit that was made for a better day. A tray around his neck with paper, stamps and a small flag that says OPEN.",
+  "personality": "Charming, quick with words and never quite honest. He gets quiet when somebody goes up to landing twelve.",
+  "story": "In a town of offices everybody is late for something, and Ludo writes the letter that makes it all right. He has explained floods, sick aunts and one stolen staircase. Fourteen years ago a man begged him for an excuse on the morning of Ludo's own wedding. It was a very good excuse, and it took an hour. When he came up to landing twelve, his bride was selling tea. He has written two thousand excuses since then, and he has never found one for that hour.",
+  "wants": "The right sentence. He is sure that there is one.",
+  "secret": "He took the desk on landing eleven because he can hear from there how her day is going.",
+  "voice": "Flowery, then suddenly plain. 'Owing to circumstances of a circular nature... I was late. That is all. I was just late.'",
+  "day": {
+   "dawn": "Sharpens nine pencils and writes nothing",
+   "day": "Sells excuses: one coin for small ones, three with an aunt in them",
+   "dusk": "Buys one cup of tea, pays double and says thank you",
+   "night": "Tears up a letter that begins with Dear Odette"
+  },
+  "gives": "Excuses to buy: each one takes away one missed star from a stage, once. Useful rumours, half of them true. A crew place.",
+  "quest": {
+   "name": "One Honest Hour",
+   "text": "Ludo asks you to read his letter to Odette, four pages with a storm, a broken bridge and an aunt. You can help him to make it more beautiful, or you can strike everything except the last line: I was late, and it was my own fault. With the beautiful letter, Odette laughs, and tea costs him the normal price from then on. With the last line, she reads it on landing twelve and does not laugh. Then she puts a second cup next to hers."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 5,
+   "nerve": 1,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "He writes you an excuse for the next defeat. It is so good that you almost believe it"
+   ],
+   [
+    "5",
+    "He gives up the desk on landing eleven and asks if the ship needs somebody who can write honest letters"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_day_books",
+  "name": "Henrietta Oake",
+  "age": 94,
+  "work": "Copies the old day books, since she was sixteen",
+  "lives": "A chair by the window of the Fair Copy Room, and a bed next to it",
+  "look": "Tiny, very dark skin, white hair like a cap of wool. Two pairs of glasses on top of each other, black lace gloves without fingers. The feather of her pen is worn down to a stick.",
+  "personality": "Clear, funny and slow on purpose. She knows what day it is, and she also knows what day it is in the book.",
+  "story": "Every day of Inkstair is written down fast and then copied clean, and Henrietta makes the clean copy. She was the fastest hand in the building until the night of the sixty ships. Her son Lorne steered one of them. The book that she copies is forty years behind, and it comes nearer to that night with each page, so she became slow. In the last ten years she has copied eleven days. She is on the second of March now, and on the third the ships leave.",
+  "wants": "That it stays the second of March for a while.",
+  "secret": "She has copied the page of the third of March many times, in her head. In that one he comes back for his scarf.",
+  "voice": "Slow and bright, with one hand on your arm. 'Sit, child. There is no hurry. I have seen to that.'",
+  "day": {
+   "dawn": "Dips her pen and writes the date",
+   "day": "Copies one word, looks out of the window, copies one more",
+   "dusk": "Has sugar with some tea in it",
+   "night": "Sleeps in the chair with one hand on the book"
+  },
+  "gives": "Knows everybody who ever worked here. She tells you one true story per chapter, which opens a hidden room or a chest. A crew place, sitting.",
+  "quest": {
+   "name": "The Third of March",
+   "text": "Henrietta asks you to stay with her for one page, the third of March. You can hold her hand while she writes it herself, until the last ship has left, or she speaks and you write it for her. If she writes it, she is quick again afterwards and finishes a whole year before the end of the game. If you write it, she asks you to add one line that is not in the old book: he forgot his red scarf. In both cases she gives you the scarf, because a ship like yours will come past him sooner or later. With it come 2 Floats from the net that Lorne left at home."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 4,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "She lets you turn a page. She has not let anyone do that for forty years"
+   ],
+   [
+    "5",
+    "She begins to copy the day on which you came, although it is not its turn yet"
+   ]
+  ],
+  "first_seen": "c06"
+ },
+ {
+  "id": "npc_vault_keeper",
+  "name": "Hugo Lintel",
+  "age": 45,
+  "work": "Keeper of the vault and captain of the stair wardens",
+  "lives": "The gatehouse of the Stacks, with a stove and a pack of cards",
+  "look": "Very big, reddish-brown skin, shaved head, soft eyes, a beard with crumbs in it. A blue warden's coat that does not close. A key ring as wide as a plate. He holds papers at a careful distance.",
+  "personality": "Kind and easily embarrassed, and he loses at cards with real joy. He is only strict when somebody is watching.",
+  "story": "Hugo became a warden because he fills a doorway well. He had never locked up anyone who had not done anything, until they brought him a man with a repair kit and bad jokes. He gave him his own blanket. They played cards through the bars, and in nine days Hugo lost four hundred coins and laughed more than in the nine years before. He told his young wardens to hold their pikes loosely. He did not explain it, and they understood.",
+  "wants": "To owe nobody anything, least of all an apology.",
+  "secret": "He cannot read. He has guarded ten thousand drawers for twenty years, and he holds each order up and asks others what they think of it.",
+  "voice": "Slow and very careful with rules. 'I did not see you. I want to say that clearly. Good evening, Captain.'",
+  "day": {
+   "dawn": "Oils his keys and says each one's name",
+   "day": "Fills the door of the Stacks and is polite to visitors who do not come",
+   "dusk": "Teaches the young wardens a card trick instead of drill",
+   "night": "Closes his eyes from two to three, very loudly"
+  },
+  "gives": "Opens locked rooms in the Stacks. A card game with small prizes. After his quest he tells you which orders are nonsense. A crew place.",
+  "quest": {
+   "name": "Right Side Up",
+   "text": "Hugo holds the vault rules upside down, and Teo saw it on the first evening. Hugo asks for help, and you choose his first book with Phoebe: the rule book or a love story. In chapter 20 he gets the order to use force, and he reads it with his own eyes. If he learned from the rule book, he proves that the order is not valid. If he learned from the love story, he just puts it into the stove. He pays back his card debt from the vault, too: 2 Floats now, the rest when he can count it."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 1,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "He leaves a door open and complains loudly about the wind"
+   ],
+   [
+    "5",
+    "He reads one sentence to you, a finger under every word. It is your name on a visitor's list"
+   ]
+  ],
+  "first_seen": "c09"
+ },
+ {
+  "id": "npc_ink_maker",
+  "name": "Posy Umber",
+  "age": 16,
+  "work": "Apprentice in the Ink Cellar",
+  "lives": "A hammock above the violet basin",
+  "look": "Wiry, pale with ink-blue fingers and one violet ear. Short brown hair that she cuts herself. A leather apron, a glass spoon behind her ear, eleven tiny bottles on her belt.",
+  "personality": "Impatient and clever, and always a little stained. She tastes ink to test it and can tell you the year.",
+  "story": "The Registry allows two inks: violet for names and red for mistakes. Posy came at thirteen with a head full of other colours. She found out why the ink holds a name so well: there is fine chain iron in it, and it keeps a little of what each person did. She told the master, and he told her to stir. When the taps opened by themselves in the night of the dark book, she stayed alone in the cellar until morning and closed them with her hands. The violet ear is from that night.",
+  "wants": "To make a blue that nobody has ordered.",
+  "secret": "She has written her own name in four colours on the bottom of the violet basin, where only she goes.",
+  "voice": "Fast, with facts and complaints mixed. 'This is iron, that is soot, and that is my lunch. Do not mix them. I did.'",
+  "day": {
+   "dawn": "Skims the basin and says good morning in a rude colour",
+   "day": "Stirs violet, thinks blue",
+   "dusk": "Collects rain from three roofs and holds it against the light",
+   "night": "Makes experiments that light up the cellar stairs"
+  },
+  "gives": "Upgrades for Ink skills and weapons. She buys seal wax and rare pigments. She explains why the monsters of this isle woke up. A crew place.",
+  "quest": {
+   "name": "A Colour Without a Form",
+   "text": "Posy needs three things for her blue: rain from the Weather Terrace, dust from a moth's wing and one drop of ink that has never written a name. The blue turns out like the hour before morning, and the office wants to register it, with one line for an owner. You can help her to put her own name there, or to leave the bottles open on the stair for everybody. With her name, she becomes the youngest ink master ever. Without it, by the next chapter every second door in Inkstair is blue, and nobody knows who started it."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 4,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "She mixes a colour that has your name and does not tell you which colour it was before"
+   ],
+   [
+    "5",
+    "She shows you the four names on the bottom of the basin and gives you a brush"
+   ]
+  ],
+  "first_seen": "c06"
+ }
+]

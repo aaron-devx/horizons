@@ -1,0 +1,203 @@
+"""Sounds of chapter 6 "A Form for Everything" (file ch6). Same format as sounds_ch5.py: S6[name] = (file, variants, loudness dB, function(variant)). build_ch6.py calculates them.
+The office has its own set: rubber stamp on wood, paper, a brass counter bell, ink in glass, cloth ribbon, old stone steps. The polite people speak in small rising thirds (D5 F#5), a refusal is always a falling second (Eb4 D4)."""
+import sounds_ch2 as c2, sounds_ch34 as c3, sounds_ch5 as c5
+from sounds_ch5 import *
+from sounds_ch5 import seq, teeth, call, man, captain, lamp
+from sounds_ch34 import cat, feet, grind, rockslide, rope_pull, hollow, pipe_, hill, ROCK, BRASS, HM, EE
+from sounds_ch2 import noise_, duckin, fit, slide, air, flap, rolls, clear, hall, up, BIG, wingbeat
+from sounds import whistle, P, dirt, iron, on, A, O, U_, E_, I_, gloop
+from dsp import *
+S6 = {}
+def snd(db, n=1, name=None):
+    def d(f): S6[name or f.__name__] = ('ch6', n, db, f); return f
+    return d
+DESK = [(.5, .5, .5), (1, 1, .55), (2.4, .5, .3), (3.9, .3, .18), (5.6, .18, .1)]          # the small bell on a counter
+def rustle(sec, lo, hi, rate, amp=1.0, pk=.3): return bp(noise(sec), lo, hi) * swell(sec, pk, 1.1, 1.4) * (1 + .6 * np.sin(2 * np.pi * rate * T(sec) + R(0, 6))) * amp + grains(sec, 180, lambda u: np.sin(np.pi * u), 2400, 9500, .0016, .5 * amp)
+def sheet(sec, amp=1.0, f=1.0): return rustle(sec, 1500 * f, 8800, 27, 1.2 * amp, .25) + flap(sec, 24, 14, 1500 * f, .5 * amp, lambda u: 1 - u)
+def stamp(b, t, a=1.0, v=0): b.add(t, click(4, 1100, 7500, 1.1 * a)); b.add(t, thump(260 - 12 * v, 88, .05, 1.2 * a, .014, 2.4)); b.add(t, modal(240 + 14 * v, WOOD, 1.1 * a)); b.add(t + .005, modal(520 + 20 * v, HOLLOW, .5 * a)); b.add(t + .05, bp(noise(.06), 500, 2600) * dec(.06, .02) * .5 * a)      # a rubber stamp hits a desk, then leaves it a little sticky
+def dingd(b, t, n='A6', a=1.0): b.add(t, click(1.5, 3500, 12000, .5 * a)); b.add(t, modal(hz(n), DESK, .5 * a, .0006)); b.add(t, modal(hz(n) * 1.498, [(r, q, s * .5) for r, q, s in DESK], .12 * a))
+def steps(b, t, n, gap, f=430, a=1.0, mat=None):
+    for i in range(n): b.add(t + gap * i, click(3, 1000, 6000, .55 * a)); b.add(t + gap * i, modal(f * (1 + .05 * (i % 3)), mat or ROCK, .8 * a)); b.add(t + gap * i, thump(190, 90, .03, .8 * a, .01))
+# =============================================================== hits on new materials
+@snd(-18.5, 3)
+def mat_paper(v): b = Buf(.28); b.add(0, click(2.5, 1800, 9000, .9)); b.add(0, thump(300, 150, .02, .6, .008)); b.add(0, sheet(.24, 1.1, 1 + .08 * v)); b.add(.01, crunch(.12, .018, 1500, 7000, 4, .6)); return room(b.x, .1, .2, 7000)
+@snd(-18, 3)
+def mat_glass(v): b = Buf(.42); b.add(0, click(2, 2600, 12000, 1.2)); b.add(0, modal(1330 + 130 * v, GLASS, 1.0)); b.add(0, modal(2280 + 170 * v, [(r, a, t * .6) for r, a, t in GLASS], .5)); b.add(0, thump(280, 130, .025, .7, .008)); b.add(.012, gloop(.26, 5, .5, 200, 620)); return room(b.x, .12, .26, 8000)
+# =============================================================== things and helpers of the nine stages
+@snd(-18.5, 2)
+def no_stamp(v): b = Buf(.6); b.add(0, click(3, 700, 4200, .7)); b.add(0, gloop(.2, 4, .7, 160, 420)); b.add(.02, note('D#4', MALLET, .5, .7)); b.add(.13, note('D4', MALLET, .6, .8)); b.add(.02, throat(.26, [(0, 175 + 8 * v), (.26, 140)], [(0, HM), (.1, O), (.26, O)], .04, .2, 12, .4, slope=.8), .5); return room(b.x, .12, .26, 4600)
+@snd(-17, 2)
+def paper_cut(v): b = Buf(.6); b.add(0, click(2, 2600, 13000, 1.3)); b.add(0, modal(1750 + 90 * v, BLADE, .4)); b.add(0, bp(noise(.3), 2600, 11000) * np.linspace(1, 0, N(.3)) ** 1.3 * (1 + .7 * np.sin(2 * np.pi * 63 * T(.3))) * 1.6); b.add(.08, sheet(.4, .8)); return room(b.x, .14, .28, 8000)
+@snd(-17)
+def copies_lost(v): b = Buf(1.1); b.add(0, note('D5', PLUCK, .5, .6)); b.add(0, note('F#5', BELL, .25, .6)); [b.add(.08 + .13 * i, sheet(.4, .9 - .15 * i, 1.1 + .1 * i)) for i in range(4)]; b.add(.1, slide(.7, 900, 380, (1, .2), .12, .6)); return room(b.x, .22, .44, 7000)
+@snd(-19.5, 2)
+def paper_falls(v): b = Buf(1.0); [b.add(.16 * i, bp(noise(.3), 1400 - 120 * i, 7000) * swell(.3, .4, 1.4, 1.5) * (1.1 - .15 * i)) for i in range(5)]; b.add(0, flap(.9, 8, 5, 1300, .7, lambda u: 1 - .6 * u)); b.add(.86, thump(240, 150, .015, .4)); return room(b.x, .16, .3, 7000)
+@snd(-18, 2)
+def ink_dry(v): b = Buf(.75); [b.add(t, modal(1500 - 120 * i, GLASS, .5)) or b.add(t, click(2, 2000, 9000, .5)) for i, t in enumerate((0, .1, .19))]; b.add(.26, bp(noise(.3), 900, 4200) * np.abs(np.sin(2 * np.pi * 21 * T(.3))) ** 3 * dec(.3, .12) * 1.8); b.add(.28, throat(.24, [(0, 520), (.24, 330)], [(0, EE), (.24, U_)], .04, .5, slope=.9), .5); return room(b.x, .14, .3, 6500)
+@snd(-18.5, 2)
+def ink_drinks(v): b = Buf(.8); [b.add(.15 * i, gloop(.18, 5, .9, 170 + 25 * i, 520 + 60 * i)) or b.add(.15 * i, throat(.1, [(0, 240 + 30 * i), (.1, 330 + 40 * i)], [(0, U_), (.1, O)], .02, .3, slope=.9), .6) for i in range(5)]; return room(hollow(b.x, (330, 640, 1150), .7), .14, .28, 5200)
+@snd(-18)
+def ink_full(v): b = Buf(.8); b.add(0, gloop(.3, 6, .8, 200, 700)); b.add(.18, modal(1660, GLASS, .7)); b.add(.18, click(2, 2600, 11000, .6)); b.add(.2, slide(.4, 520, 1050, (1, .25), .2, .7)); b.add(.34, note('A5', BELL, .25)); return room(b.x, .18, .34, 6500)
+@snd(-17, 2)
+def ribbon_tied(v): b = Buf(.75); b.add(0, creak(.2, 160, 60, ROPE, .9, .3)); b.add(0, flap(.3, 34, 60, 1700, .9, lambda u: .4 + .6 * u)); b.add(.26, click(3, 1700, 9000, .9)); b.add(.26, modal(720, PLUCK, .5, .01)); b.add(.3, slide(.24, 620, 1240 + 60 * v, (1, .3), .22, .6)); b.add(.42, note('F#5', PLUCK, .3)); return room(b.x, .14, .3, 6500)
+@snd(-18.5, 2)
+def ribbon_falls(v): b = Buf(.75); b.add(0, click(2.5, 1500, 8000, .6)); b.add(0, flap(.6, 44, 9, 1500, 1.1, lambda u: 1 - u)); b.add(.02, slide(.5, 1150, 420, (1, .3), .16, .5)); b.add(.42, thump(230, 130, .02, .5)); return room(b.x, .14, .3, 6200)
+@snd(-15.5)
+def stair_flat(v): b = Buf(1.3); b.add(0, grind(.35, 240, 160, lambda u: 1 - u, .8, 16)); [b.add(.1 + .11 * i, modal(330 - 22 * i, ROCK, 1.1)) or b.add(.1 + .11 * i, thump(230, 66, .07, 1.1, .02, 2.4)) or b.add(.1 + .11 * i, click(5, 700, 5200, .9)) for i in range(5)]; b.add(.68, dirt(.4, 260, 1500, .09, .9)); return room(drive(b.x, 1.2), .24, .5, 3600)
+@snd(-17.5)
+def next_please(v): b = Buf(1.2); b.add(0, click(3, 1400, 8000, .5)); dingd(b, 0, 'D6', .9); dingd(b, .16, 'F#6', 1.0); b.add(.02, note('D5', MALLET, .35)); b.add(.18, note('F#5', MALLET, .4)); b.add(.3, note('A5', MALLET, .35)); return room(b.x, .26, .55, 8000)
+@snd(-17)
+def line_crossed(v): b = Buf(.9); b.add(0, click(4, 900, 6000, .7)); b.add(0, modal(hz('A#5'), [(r, a, t * .3) for r, a, t in DESK], .7)); b.add(.14, modal(hz('A5'), [(r, a, t * .3) for r, a, t in DESK], .8)); b.add(0, note('D#4', PLUCK, .7, .5)); b.add(.14, note('D4', PLUCK, .8, .6)); [b.add(.3 + .06 * i, throat(.14, [(0, f), (.14, f * .85)], [(0, HM), (.14, O)], .05, .5, slope=.9), .28) for i, f in enumerate((190, 240, 150, 280))]; return room(b.x, .24, .5, 5200)
+@snd(-16.5, 2)
+def press_prints(v):                                     # the copy press goes down, turns and comes up
+    b = Buf(1.25); b.add(0, creak(.32, 26, 60, RUST, 1.1, .6)); b.add(0, rolls(.36, 9, 330, IRON, .5, lambda u: .5 + .5 * u)); b.add(.34, click(6, 900, 7000, 1.1)); b.add(.34, thump(230, 60, .08, 1.3, .022, 2.6)); b.add(.34, modal(196, PLATE, .6)); b.add(.34, modal(310, WOOD, .8)); b.add(.58, bp(noise(.3), 1200, 5200) * dec(.3, .09) * .9); b.add(.66, sheet(.45, 1.1)); return room(drive(b.x, 1.15), .18, .36, 4600)
+@snd(-17.5, 2)
+def sheet_taken(v): b = Buf(.7); b.add(0, sheet(.32, 1.1, 1.15)); b.add(.03, click(2, 2500, 10000, .5)); b.add(.05, note(['F#5', 'A5'][v], MALLET, .5)); b.add(.13, note(['A5', 'D6'][v], MALLET, .5)); b.add(.13, note(['A5', 'D6'][v], BELL, .16)); return room(b.x, .18, .34, 7500)
+@snd(-16)
+def shutter_up(v): b = Buf(.9); b.add(0, click(4, 1100, 7000, .7)); [b.add(.028 * i, click(2.5, 1100 + 50 * i, 7500, .6)) or b.add(.028 * i, modal(520 + 16 * i, WOOD, .55)) for i in range(15)]; b.add(.43, thump(220, 90, .05, 1.0)); b.add(.43, modal(360, WOOD, .9)); b.add(.43, modal(880, IRON, .25)); dingd(b, .5, 'A6', .45); return room(b.x, .2, .4, 5600)
+@snd(-15)
+def shutter_down(v): b = Buf(.95); [b.add(.017 * i, click(2.5, 1500 - 40 * i, 7500, .6)) or b.add(.017 * i, modal(740 - 18 * i, WOOD, .55)) for i in range(15)]; b.add(.26, click(8, 800, 7000, 1.4)); b.add(.26, thump(240, 58, .1, 1.5, .026, 2.7)); b.add(.26, modal(236, WOOD, 1.4)); b.add(.26, modal(410, IRON, .5)); return room(drive(b.x, 1.3), .2, .4, 4400)
+@snd(-15.5)
+def shutter_half(v): b = Buf(1.1); [b.add(.02 * i, click(2.5, 1500 - 40 * i, 7500, .5)) or b.add(.02 * i, modal(740 - 18 * i, WOOD, .5)) for i in range(7)]; b.add(.15, click(6, 1300, 9500, 1.3)); b.add(.15, modal(560, IRON, .8)); b.add(.15, thump(260, 100, .05, 1.0)); b.add(.18, creak(.8, 14, 34, TIMBER, 1.1, .5)); return room(b.x, .2, .4, 4800)
+@snd(-15.5)
+def chairs_fall(v): b = Buf(1.35); b.add(0, whoosh(.25, 2100, 1300, 500, .6, .6, 1.0)); [b.add(t, modal(f, WOOD, a)) or b.add(t, modal(f * 1.9, STAFF, .5 * a)) or b.add(t, click(4, 1000, 7500, a)) or b.add(t, thump(230, 86, .045, .9 * a)) for t, f, a in ((.14, 330, 1.2), (.24, 410, .9), (.36, 290, 1.2), (.44, 470, .6), (.58, 350, .9), (.68, 420, .5), (.78, 380, .35))]; return room(drive(b.x, 1.2), .2, .4, 5000)
+@snd(-18)
+def ribbon_loose(v): b = Buf(.7); b.add(0, click(2, 1800, 9000, .5)); b.add(0, slide(.3, 500, 1180, (1, .3), .24, .7)); b.add(.05, flap(.4, 20, 44, 1600, .8, lambda u: u)); b.add(.26, note('A5', PLUCK, .4)); return room(b.x, .16, .3, 6500)
+@snd(-16)
+def tape_cut(v): b = Buf(.8); b.add(0, click(2, 2600, 13000, 1.4)); b.add(0, modal(2100, BLADE, .8)); b.add(.045, modal(1650, BLADE, .6)); b.add(.045, click(2, 2600, 13000, 1.0)); b.add(.06, flap(.5, 50, 12, 1500, 1.1, lambda u: 1 - u)); b.add(.06, note('D5', PLUCK, .4)); b.add(.15, note('A5', PLUCK, .4)); return room(b.x, .18, .34, 7500)
+@snd(-15.5)
+def doors_open(v): b = Buf(1.6); b.add(0, click(4, 1500, 8000, .8)); b.add(0, modal(620, IRON, .5)); b.add(.06, creak(.85, 18, 46, TIMBER, 1.3, .6)); b.add(.1, creak(.8, 14, 34, RUST, .6, .5)); b.add(.9, click(7, 700, 5200, 1.0)); b.add(.9, thump(220, 62, .09, 1.3, .024, 2.5)); b.add(.9, modal(150, WOOD, 1.1)); b.add(.92, note('D5', BELL, .16)); b.add(1.0, note('A5', BELL, .14)); return room(b.x, .28, .6, 4600)
+@snd(-17, 2)
+def tap_shut(v): b = Buf(.95); [b.add(.11 * i, creak(.1, 90, 150, RUST, .9, .5)) for i in range(3)]; b.add(0, bp(noise(.36), 700, 5200) * np.linspace(1, .1, N(.36)) * .9); b.add(.36, click(4, 1600, 9000, 1.0)); b.add(.36, modal(470 + 30 * v, IRON, .8)); b.add(.36, thump(250, 110, .035, .9)); [b.add(.5 + .13 * i, bubble(620 + 90 * i, 1.7, .08, .5 - .12 * i)) for i in range(3)]; b.add(.42, note('F#5', BELL, .2)); return room(b.x, .18, .34, 6000)
+def girl(sec, p, F, br=.22, gr=0): return throat(sec, p, F, .025, br, gr, .4, slope=.98)
+@snd(-17, 2)
+def posy_falls(v): b = Buf(.95); b.add(0, click(5, 900, 6500, .9)); b.add(0, girl(.34, [(0, 440 + 30 * v), (.08, 500), (.34, 290)], [(0, A), (.34, O)], .4), .8); b.add(.24, thump(220, 92, .05, 1.1, .018, 2.2)); b.add(.26, sheet(.3, .7)); b.add(.3, modal(1450, GLASS, .4)); b.add(.38, gloop(.3, 4, .6, 200, 520)); return room(b.x, .18, .34, 5000)
+@snd(-17)
+def posy_up(v): b = Buf(1.1); b.add(0, girl(.16, [(0, 310), (.16, 400)], [(0, U_), (.16, O)], .3), .7); b.add(.18, girl(.34, [(0, 400), (.1, 500), (.34, 470)], [(0, HM), (.12, A), (.34, A)]), .7); [b.add(.1 + .1 * i, note(n, MALLET, .4)) for i, n in enumerate(('D5', 'F#5', 'A5'))]; return room(b.x, .24, .45, 6500)
+@snd(-17.5)
+def posy_done(v): b = Buf(1.3); [stamp(b, .15 * i, .55, i) for i in range(2)]; b.add(.32, sheet(.35, .8, 1.2)); [b.add(.34 + .1 * i, note(n, BELL, .22)) or b.add(.34 + .1 * i, note(n, MALLET, .45)) for i, n in enumerate(('D5', 'A5', 'D6'))]; b.add(.4, girl(.4, [(0, 440), (.14, 560), (.4, 520)], [(0, A), (.4, E_)]), .45); return room(b.x, .26, .55, 7000)
+@snd(-17.5)
+def step_hides(v): b = Buf(1.1); b.add(0, grind(.5, 340, 190, lambda u: np.sin(np.pi * u), .8, 18)); b.add(.0, throat(.4, [(0, 330), (.1, 390), (.2, 340), (.3, 400), (.4, 330)], [(0, HM), (.2, EE), (.4, HM)], .04, .4, 18, .4, slope=.8), .45); b.add(.52, modal(270, ROCK, 1.0)); b.add(.52, thump(210, 80, .05, 1.0)); b.add(.62, modal(300, ROCK, .5)); return room(b.x, .28, .6, 3800)
+@snd(-19, 3)
+def step_creak(v): b = Buf(.65); b.add(0, creak(.4, 24 + 7 * v, 64, TIMBER, 1.1, .5)); b.add(.06, grind(.3, 260, 330 + 20 * v, lambda u: np.sin(np.pi * u), .6, 14)); b.add(0, click(3, 700, 3600, .4)); return room(b.x, .26, .55, 3800)
+@snd(-15.5)
+def step_found(v): b = Buf(1.1); b.add(0, click(6, 900, 7000, 1.2)); b.add(0, thump(250, 74, .08, 1.3, .022, 2.5)); b.add(0, modal(290, ROCK, 1.3)); b.add(.06, throat(.46, [(0, 420), (.08, 520), (.2, 380), (.32, 470), (.46, 300)], [(0, A), (.2, EE), (.46, O)], .05, .3, 22, .4, slope=.85), .7); [b.add(.08 + .08 * i, note(n, BELL, .24)) for i, n in enumerate(('F#5', 'A5', 'D6'))]; return room(drive(b.x, 1.15), .24, .5, 5000)
+@snd(-17, 2)
+def step_jumps(v): b = Buf(.8); b.add(0, click(4, 800, 5000, .7)); b.add(0, slide(.26, 220, 640 + 60 * v, (1, .4, .2), .26, .7)); b.add(0, whoosh(.4, 500, 1500, 800, .6, .4, 1.1)); b.add(.4, click(6, 900, 6500, 1.1)); b.add(.4, modal(260 + 20 * v, ROCK, 1.2)); b.add(.4, thump(220, 66, .07, 1.2, .02, 2.4)); return room(b.x, .24, .5, 4200)
+@snd(-18, 2)
+def step_laughs(v): b = Buf(1.1); [b.add(.13 * i, throat(.11, [(0, f), (.11, f * .8)], [(0, HM), (.05, E_), (.11, HM)], .06, .35, 26, .45, slope=.75), .8) or b.add(.13 * i, modal(210 + 12 * i, ROCK, .5)) for i, f in enumerate((262 + 12 * v, 294, 247, 277, 220, 196))]; b.add(.05, grind(.8, 180, 150, lambda u: np.sin(np.pi * u), .4, 12)); return room(b.x, .3, .7, 3600)
+@snd(-17.5, 2)
+def lamp_out(v): b = Buf(.9); b.add(0, click(3, 1300, 7000, .8)); b.add(0, modal(1180 - 60 * v, GLASS, .5)); b.add(.02, bp(noise(.6), 700, 3400) * dec(.6, .15) * 1.3); b.add(.02, slide(.5, 740, 180, (1, .3), .24, .5)); return room(b.x, .28, .6, 4000)
+@snd(-15)
+def step_slides(v): d = 1.3; b = Buf(d); b.add(0, click(6, 800, 6000, 1.0)); b.add(0, thump(230, 72, .08, 1.1, .022, 2.4)); [b.add(.05 + .115 * i, modal(280 + 16 * (i % 3), ROCK, 1.0)) or b.add(.05 + .115 * i, thump(210, 78, .04, .9)) or b.add(.05 + .115 * i, click(4, 900, 6000, .8)) for i in range(9)]; b.add(0, grind(1.1, 200, 320, lambda u: .5 + .5 * u, .8, 26)); b.add(0, throat(1.0, [(0, 300), (.4, 520), (1.0, 480)], [(0, O), (.4, A), (1.0, A)], .06, .3, 24, .4, slope=.8), .4); return room(drive(b.x, 1.2), .26, .5, 4000)
+@snd(-16)
+def paper_rumbles(v): d = 2.2; b = Buf(d); b.add(0, click(4, 500, 3000, .5)); b.add(0, bp(noise(d), 60, 300) * np.linspace(.15, 1, N(d)) ** 1.4 * 2.2); b.add(.1, bp(noise(d - .1), 900, 5200) * np.linspace(0, 1, N(d - .1)) ** 2 * (1 + .5 * np.sin(2 * np.pi * 13 * T(d - .1))) * .9); b.add(0, tone(d, curve([(0, 65), (d, 98)], d, True), (1, .7, .4, .2), 4, .02, .4, .2, .3)); [b.add(1.0 + .22 * i, sheet(.3, .4 + .1 * i)) for i in range(5)]; return room(b.x, .3, .7, 3800)
+@snd(-14)
+def paper_slide(v): d = 2.0; b = Buf(d); b.add(0, click(7, 700, 5200, .9)); b.add(0, thump(210, 52, .16, 1.3, .03, 2.6)); b.add(0, air(d, [(0, 700, 1.4), (.7, 1500, 2.2), (d, 500, .1)], .7, 1.7, .9)); b.add(0, bp(noise(d), 1800, 9500) * swell(d, .35, .8, 1.5) * (1 + .6 * np.sin(2 * np.pi * 17 * T(d))) * 1.5); [b.add(.12 * i, flap(.3, 30, 20, 1200, .7, lambda u: 1 - u)) for i in range(12)]; return room(b.x, .26, .55, 5200)
+@snd(-15)
+def paper_buries(v): b = Buf(1.1); b.add(0, click(6, 700, 5000, 1.1)); b.add(0, thump(230, 64, .12, 1.4, .026, 2.4)); b.add(0, bp(noise(.7), 500, 3200) * dec(.7, .14) * 2.2); [b.add(.04 + .07 * i, sheet(.3, 1.0 - .12 * i, .8)) for i in range(6)]; b.add(.2, throat(.36, [(0, 220), (.36, 150)], [(0, HM), (.36, HM)], .05, .6, slope=.7), .5); return room(b.x, .2, .4, 3600)
+@snd(-17.5)
+def paper_past(v): b = Buf(1.3); b.add(0, air(1.1, [(0, 1600, 1.6), (.4, 900, 1.0), (1.1, 320, 0)], .6, 1.5, .8)); [b.add(.12 * i, sheet(.35, .9 - .15 * i)) for i in range(4)]; b.add(.12, note('A5', BELL, .28)); b.add(.22, note('D6', BELL, .28)); return room(b.x, .3, .6, 6000)
+def kid(sec, p, F, br=.2, gr=0): return throat(sec, p, F, .02, br, gr, .4, slope=1.02)
+@snd(-18, 2)
+def oona_stops(v): b = Buf(.8); [b.add(.12 * i, click(2.5, 1100, 6500, .6)) or b.add(.12 * i, modal(560 - 30 * i, WOOD, .6)) for i in range(2)]; b.add(.2, kid(.3, [(0, 520 + 30 * v), (.1, 620), (.3, 560)], [(0, HM), (.12, E_), (.3, HM)]), .7); b.add(.24, note('F#5', MALLET, .4)); return room(b.x, .2, .4, 7000)
+@snd(-17)
+def oona_squash(v): b = Buf(.8); b.add(0, click(4, 700, 4200, .9)); b.add(0, gloop(.22, 5, 1.0, 150, 360)); b.add(0, thump(260, 110, .035, .9)); b.add(.06, bp(noise(.2), 900, 5000) * dec(.2, .05) * .9); b.add(.14, kid(.4, [(0, 700), (.1, 760), (.4, 480)], [(0, EE), (.2, A), (.4, O)], .3), .7); return room(b.x, .18, .34, 6000)
+@snd(-17)
+def oona_home(v): b = Buf(1.5); [b.add(.12 * i, note(n, MALLET, .5)) or b.add(.12 * i, note(n, BELL, .2)) for i, n in enumerate(('D5', 'F#5', 'A5', 'D6'))]; b.add(.3, kid(.5, [(0, 560), (.16, 700), (.3, 640), (.5, 720)], [(0, A), (.3, E_), (.5, I_)]), .5); return room(b.x, .3, .7, 7500)
+@snd(-15.5)
+def push_in(v): b = Buf(1.2); b.add(0, click(5, 900, 6000, 1.0)); b.add(0, thump(230, 84, .06, 1.1, .018, 2.3)); b.add(0, modal(hz('D#4'), [(r, a, t * .5) for r, a, t in BRASS], .5)); [b.add(.03 + .045 * i, throat(.3, [(0, f), (.08, f * 1.2), (.3, f * .8)], [(0, U_), (.12, O), (.3, O)], .06, .5, slope=.85), .3) for i, f in enumerate((147, 196, 233, 175, 277, 131, 311))]; return room(b.x, .3, .6, 4200)
+@snd(-16.5)
+def take_number(v): b = Buf(1.3); [b.add(.17 * i, click(3, 1500, 9000, .7)) or b.add(.17 * i, sheet(.14, .8, 1.3)) for i in range(4)]; [dingd(b, .06 + .17 * i, n, .6) for i, n in enumerate(('D6', 'E6', 'F#6', 'A6'))]; return room(b.x, .26, .5, 8000)
+def tramp(sec, rate, a=1.0): return seq(*[(t, fit(modal(f, WOOD, .8 * a) + fit(click(3, 900, 5200, .5 * a), len(modal(f, WOOD, 1))) , N(.12))) for t, f in [(max(0, i / rate + R(-.012, .012)), R(300, 460)) for i in range(int(sec * rate))]])     # many shoes on a stone floor
+@snd(-15.5)
+def queue_moves(v): b = Buf(1.6); b.add(0, click(5, 800, 5500, .9)); b.add(0, thump(210, 74, .07, 1.1)); b.add(.05, tramp(1.2, 26, 1.0)); b.add(.05, tramp(1.2, 19, .7)); b.add(.0, flap(1.2, 9, 14, 700, .7, lambda u: np.sin(np.pi * u))); dingd(b, 1.24, 'D6', .7); return room(b.x, .3, .6, 4400)
+@snd(-15)
+def queue_turns(v): b = Buf(1.5); b.add(0, click(4, 800, 5200, .9)); b.add(0, modal(280, WOOD, .5)); b.add(0, whoosh(.5, 300, 1100, 500, .7, .7, 1.4)); [b.add(.34 + .02 * i, click(3, 900, 5600, .6)) or b.add(.34 + .02 * i, modal(320 + 24 * (i % 4), WOOD, .6)) for i in range(8)]; b.add(.4, thump(220, 58, .12, 1.4, .028, 2.6)); b.add(.42, modal(hz('D3'), [(r, a, t * .7) for r, a, t in BRASS], .8)); b.add(.42, modal(hz('D#3'), [(r, a, t * .7) for r, a, t in BRASS], .6)); return room(drive(b.x, 1.15), .32, .7, 3600)
+@snd(-15)
+def in_line(v): b = Buf(2.2); dingd(b, 0, 'D6', .8); [b.add(.05 * i, tone(2.0, n, (1, .4, .2, .08), 5, .004, .08, 1.0, a, .002)) for i, (n, a) in enumerate((('D3', .24), ('A3', .22), ('D4', .2), ('F#4', .18), ('A4', .12)))]; [b.add(.14 + .12 * i, note(n, MALLET, .45)) for i, n in enumerate(('D5', 'F#5', 'A5', 'D6'))]; b.add(.2, throat(.9, [(0, 131), (.3, 139), (.9, 98)], [(0, HM), (.4, O), (.9, HM)], .03, .5, slope=.7), .4); return room(b.x, .34, .9, 6000)
+@snd(-15.5)
+def queue_bumps(v): b = Buf(1.5); [b.add(.085 * i, thump(290 - 6 * i, 130, .02, .42 - .02 * i, .01)) or b.add(.085 * i, click(3, 900, 6000, .5)) or b.add(.085 * i, flap(.12, 40, 20, 900, 1.0, lambda u: 1 - u)) or b.add(.085 * i, modal(300 + 26 * (i % 3), WOOD, .6)) or b.add(.085 * i, throat(.12, [(0, 170 + 22 * (i * 3 % 5)), (.12, 140)], [(0, O), (.12, HM)], .05, .5, slope=.85), .4) for i in range(10)]; return room(b.x, .24, .5, 4600)
+@snd(-19)
+def phone(v):                                            # Teo's phone wakes up: small, warm, not of this world
+    b = Buf(1.0); [b.add(.13 * i, tone(.5, n, (1, .08, .03), 0, 0, .004, .4, .3)) or b.add(.13 * i, click(1, 3000, 9000, .15)) for i, n in enumerate(('B5', 'F#6', 'E6', 'B6'))]; b.add(0, bp(noise(.8), 90, 260) * np.abs(np.sin(2 * np.pi * 31 * T(.8))) * (T(.8) < .28) * 1.2); return room(b.x, .2, .4, 9000)
+@snd(-15.5)
+def letter_burns(v): d = 1.5; b = Buf(d); b.add(0, click(2, 2600, 10000, .7)); b.add(0, bp(noise(d), 500, 3600) * swell(d, .25, .8, 1.4) * 1.0); b.add(.05, grains(d - .1, 60, lambda u: 1 - u, 1600, 8500, .002, 1.2)); b.add(.2, sheet(.7, .5)); return room(b.x, .2, .4, 5200)
+@snd(-14.5)
+def vault_door(v): b = Buf(2.6); b.add(0, click(5, 900, 7000, 1.0)); b.add(0, chain(.6, 18, lambda u: 1 - u, .8, 620)); b.add(.4, creak(1.1, 8, 20, [(f * .5, a, t * 2.2) for f, a, t in RUST], 1.6, .5)); b.add(1.5, click(9, 600, 5200, 1.4)); b.add(1.5, thump(220, 42, .22, 1.7, .036, 2.9)); b.add(1.5, modal(92, PLATE, 1.3)); b.add(1.5, modal(151, IRON, .8)); return room(drive(b.x, 1.2), .36, 1.1, 3000)
+# =============================================================== attacks of the enemies
+@snd(-14, 2)
+def foe_refuse(v): b = Buf(.85); stamp(b, 0, 1.5, v); b.add(0, click(6, 1000, 8000, 1.3)); b.add(0, thump(250, 58, .11, 1.4, .026, 2.7)); b.add(.0, crunch(.24, .04, 300, 2400, 5, .9)); b.add(.03, gloop(.3, 6, .8, 140, 380)); b.add(.02, note('D#3', PLUCK, .6, .6)); return room(drive(b.x, 1.4), .18, .34, 4000)
+@snd(-15, 3)
+def foe_papercut(v): b = Buf(.55); b.add(0, click(2, 2400, 13000, 1.6)); b.add(0, bp(noise(.2), 2400 + 300 * v, 12000) * dec(.2, .05) * 2.0); b.add(0, modal(1500 + 120 * v, BLADE, .7)); b.add(0, thump(290, 120, .035, .8, .01)); b.add(.03, sheet(.3, 1.0)); return room(b.x, .14, .28, 8000)
+@snd(-15, 2)
+def foe_blot(v): b = Buf(.75); b.add(0, click(5, 900, 7000, 1.2)); b.add(0, gloop(.34, 9, 1.3, 130, 480)); b.add(0, thump(260, 76, .07, 1.2, .018, 2.4)); b.add(0, bp(noise(.3), 500, 3000) * dec(.3, .06) * 1.7); b.add(.12, modal(1420 + 80 * v, GLASS, .25)); return room(drive(b.x, 1.3), .16, .32, 4200)
+@snd(-15)
+def foe_pour(v): d = 1.1; b = Buf(d); b.add(0, click(4, 800, 6000, .9)); b.add(0, bp(noise(d), 380, 2600) * swell(d, .2, .6, 1.3) * 1.5); b.add(0, gloop(d - .1, 26, 1.4, 130, 560)); b.add(0, thump(240, 80, .06, 1.0)); return room(b.x, .18, .34, 4000)
+@snd(-15, 2)
+def foe_bind(v): b = Buf(.85); b.add(0, click(3, 1800, 10500, 1.4)); b.add(0, whoosh(.22, 3600, 1900, 800, .5, .1, 1.5, .4)); b.add(0, flap(.45, 60, 22, 1500, 1.3, lambda u: 1 - u)); b.add(.06, creak(.35, 150, 50, ROPE, 1.1, .2)); b.add(.06, modal(hz('A3'), PLUCK, .7, .01)); b.add(0, thump(270, 100, .04, .9)); return room(b.x, .16, .3, 6000)
+@snd(-14.5)
+def foe_bow(v): b = Buf(.8); b.add(0, click(4, 1500, 9500, 1.3)); b.add(0, thump(270, 84, .06, 1.2, .016, 2.4)); b.add(0, flap(.3, 46, 30, 1300, 1.2, lambda u: 1 - u)); b.add(.0, creak(.2, 180, 90, ROPE, 1.1, .4)); b.add(.12, slide(.3, 520, 1320, (1, .35), .3, .5)); b.add(.3, note('A5', BELL, .28)); return room(drive(b.x, 1.2), .18, .34, 6000)
+@snd(-12.5)
+def foe_liedown(v): b = Buf(1.6); b.add(0, click(8, 800, 8000, 1.4)); b.add(0, thump(240, 44, .2, 1.7, .036, 3.0)); [b.add(.045 * i, modal(210 - 14 * i, ROCK, 1.3 - .15 * i)) or b.add(.045 * i, click(5, 800, 6000, .9 - .1 * i)) for i in range(5)]; b.add(.001, crunch(.6, .09, 230, 2600, 7, 1.4)); b.add(.05, rockslide(1.1, 120, lambda u: (1 - u) ** 1.6, 420, 3400, .9)); return room(drive(b.x, 1.5), .22, .46, 3400)
+@snd(-13.5)
+def foe_heavystep(v): b = Buf(1.1); b.add(0, click(7, 800, 7000, 1.3)); b.add(0, thump(230, 48, .16, 1.6, .032, 2.9)); b.add(0, modal(190, ROCK, 1.4)); b.add(.001, crunch(.4, .06, 240, 2200, 6, 1.1)); b.add(.03, rockslide(.7, 90, lambda u: 1 - u, 460, 3200, .8)); return room(drive(b.x, 1.4), .2, .42, 3600)
+@snd(-14, 2)
+def foe_number(v): b = Buf(.95); b.add(0, click(5, 1100, 8500, 1.3)); b.add(0, thump(260, 74, .08, 1.3, .02, 2.6)); b.add(0, modal(360, WOOD, .9)); b.add(.0, flap(.3, 34, 16, 800, 1.0, lambda u: 1 - u)); b.add(.03, modal(hz(['A5', 'B5'][v]), [(r, a, t * .5) for r, a, t in DESK], .5)); return room(drive(b.x, 1.3), .18, .36, 5000)
+@snd(-13.5)
+def foe_shutter(v): b = Buf(1.0); b.add(0, click(8, 1000, 9000, 1.5)); b.add(0, thump(250, 54, .13, 1.6, .028, 2.9)); b.add(0, modal(230, WOOD, 1.5)); b.add(0, modal(415, IRON, .8)); [b.add(.03 + .03 * i, click(3, 1500 - 80 * i, 7500, .7 - .08 * i)) or b.add(.03 + .03 * i, modal(560 - 24 * i, WOOD, .6 - .07 * i)) for i in range(7)]; return room(drive(b.x, 1.4), .2, .4, 4600)
+@snd(-13.5)
+def foe_counter(v): d = 1.2; b = Buf(d); b.add(0, click(7, 800, 7000, 1.2)); b.add(0, thump(230, 54, .13, 1.5, .03, 2.8)); b.add(0, modal(150, HOLLOW, 1.2)); b.add(0, creak(.7, 60, 18, TIMBER, 1.5, .2)); b.add(0, grind(.8, 260, 150, lambda u: 1 - u, .9, 28)); [b.add(.08 + .1 * i, modal(420 + 40 * (i % 2), WOOD, .6)) for i in range(5)]; dingd(b, .05, 'A6', .35); return room(drive(b.x, 1.35), .2, .4, 3800)
+@snd(-14.5, 2)
+def foe_seat(v): b = Buf(.85); b.add(0, click(6, 1000, 7500, 1.3)); b.add(0, modal(340 + 30 * v, WOOD, 1.3)); b.add(0, modal(720, STAFF, .7)); b.add(0, thump(250, 80, .07, 1.2, .02, 2.4)); [b.add(t, modal(f, WOOD, a)) or b.add(t, click(3, 1100, 7000, .7 * a)) for t, f, a in ((.09, 420, .8), (.17, 380, .6), (.3, 450, .35))]; return room(drive(b.x, 1.3), .18, .34, 5000)
+@snd(-14.5)
+def foe_stumble(v): b = Buf(.95); b.add(0, click(5, 1000, 7500, 1.2)); b.add(0, modal(270, ROCK, 1.2)); b.add(0, thump(250, 72, .08, 1.3, .02, 2.5)); b.add(.0, slide(.4, 760, 240, (1, .4, .15), .3, .4)); b.add(.2, thump(220, 90, .05, .8)); b.add(.21, dirt(.3, 300, 1700, .06, .8)); return room(drive(b.x, 1.25), .2, .4, 4200)
+@snd(-12.5)
+def foe_downstairs(v): b = Buf(1.6); [b.add(t, click(7, 800, 7500, 1.3 * a)) or b.add(t, thump(240, 50, .13, 1.5 * a, .03, 2.8)) or b.add(t, modal(f, ROCK, 1.2 * a)) for t, f, a in ((0, 230, 1), (.13, 260, .8), (.25, 220, .9), (.36, 280, .6), (.5, 240, .5), (.68, 260, .3))]; b.add(0, rockslide(1.3, 110, lambda u: 1 - u, 420, 3200, .9)); b.add(.001, crunch(.5, .08, 230, 2400, 6, 1.1)); return room(drive(b.x, 1.45), .24, .5, 3600)
+@snd(-13)
+def foe_allfeet(v): b = Buf(1.6); b.add(0, click(6, 900, 7500, 1.2)); b.add(0, thump(230, 52, .14, 1.4, .03, 2.7)); b.add(0, tramp(1.3, 34, 1.3)); b.add(.0, feet(1.2, 30, lambda u: 1 - .7 * u, 420, 1.2, ROCK)); b.add(0, rolls(1.2, 11, 150, ROCK, .9, lambda u: 1 - u)); return room(drive(b.x, 1.3), .3, .65, 4000)
+@snd(-14, 2)
+def foe_doublestep(v): b = Buf(.95); [b.add(t, click(6, 1000, 7500, 1.2 * a)) or b.add(t, modal(f, ROCK, 1.2 * a)) or b.add(t, thump(250, 66, .08, 1.3 * a, .022, 2.6)) for t, f, a in ((0, 300 + 14 * v, .8), (.14, 240 + 14 * v, 1.1))]; b.add(.15, crunch(.25, .04, 300, 2400, 5, .8)); return room(drive(b.x, 1.35), .2, .4, 4200)
+@snd(-13.5, 2)
+def foe_moveup(v): b = Buf(1.1); b.add(0, click(6, 1000, 8000, 1.3)); b.add(0, thump(250, 60, .11, 1.5, .026, 2.8)); b.add(0, flap(.5, 30, 14, 760, 1.3, lambda u: 1 - u)); b.add(0, whoosh(.5, 1700, 900, 300, .6, .06, 1.6, .5)); b.add(.03, tramp(.7, 24, .9)); b.add(0, modal(300 + 20 * v, WOOD, .9)); return room(drive(b.x, 1.35), .2, .4, 4200)
+@snd(-14, 2)
+def foe_elbows(v): b = Buf(.9); [b.add(t, click(5, 1100, 8000, 1.2 * a)) or b.add(t, thump(280, 84, .06, 1.3 * a, .017, 2.5)) or b.add(t, flap(.18, 40, 22, 900, 1.0 * a, lambda u: 1 - u)) or b.add(t, modal(f, WOOD, .8 * a)) for t, f, a in ((0, 360 + 20 * v, 1), (.13, 420, .9))]; return room(drive(b.x, 1.3), .18, .34, 4800)
+@snd(-12.5)
+def foe_nopushing(v): b = Buf(1.4); b.add(0, click(8, 900, 8500, 1.5)); b.add(0, thump(250, 46, .18, 1.7, .034, 3.0)); b.add(0, modal(hz('D3'), [(r, a, t * .8) for r, a, t in BRASS], 1.0)); b.add(0, modal(hz('D#3'), [(r, a, t * .8) for r, a, t in BRASS], .8)); stamp(b, 0, 1.3); b.add(.001, crunch(.4, .06, 260, 2400, 6, 1.1)); b.add(.05, flap(.6, 26, 10, 700, .9, lambda u: 1 - u)); return room(drive(b.x, 1.45), .24, .5, 3800)
+@snd(-12)
+def foe_closing(v): b = Buf(2.1); b.add(0, click(9, 900, 8500, 1.6)); b.add(0, thump(260, 42, .22, 1.8, .038, 3.0)); b.add(0, modal(98, PLATE, 1.2)); b.add(0, modal(226, WOOD, 1.4)); b.add(0, chain(.8, 20, lambda u: 1 - u, .9, 560)); [b.add(.1 + .3 * i, modal(hz('D4'), BIG, .5 - .12 * i, .0007)) for i in range(3)]; b.add(.001, crunch(.6, .09, 230, 2400, 6, 1.2)); return room(drive(b.x, 1.4), .32, .9, 3400)
+@snd(-13)
+def foe_turnaround(v): d = 1.5; b = Buf(d); b.add(0, click(7, 900, 8000, 1.3)); b.add(0, thump(250, 50, .15, 1.5, .03, 2.8)); b.add(0, air(1.2, [(0, 500, 1.6), (.35, 1700, 2.0), (1.2, 380, 0)], .6, 1.8, .9)); b.add(0, flap(1.1, 34, 12, 760, 1.3, lambda u: 1 - u)); b.add(.05, tramp(.9, 28, 1.0)); return room(drive(b.x, 1.3), .24, .5, 4200)
+# =============================================================== voices without words
+def voice(nm, call_, hurt, end, db=-20): S6['v_' + nm] = ('ch6', 2, db, call_); S6['v_%s_hurt' % nm] = ('ch6', 2, db, hurt); S6['v_%s_end' % nm] = ('ch6', 1, db, end)
+def boxy(x, k=.6): return hollow(x, (260, 520, 980), k)
+def nay(sec, p, F, gr=30): return boxy(throat(sec, p, F, .04, .2, gr, .5, slope=.85))
+voice('nayblock', lambda v: on(room(cat(nay(.09, [(0, 210 + 14 * v), (.09, 196)], [(0, HM), (.09, O)]), nay(.26, [(0, 196 + 14 * v), (.26, 139)], [(0, O), (.26, O)])), .14, .28, 4600)),
+    lambda v: on(room(nay(.18, [(0, 300 + 26 * v), (.18, 190)], [(0, E_), (.18, O)]), .14, .26, 4600)), lambda v: on(room(cat(nay(.16, [(0, 260), (.16, 220)], [(0, O), (.16, O)]), .03, nay(.5, [(0, 200), (.5, 82)], [(0, O), (.5, HM)], 18)), .2, .38, 4200)), -19)
+def pap(sec, p, F): x = throat(sec, p, F, .05, .75, 0, .3, slope=1.1); return x + .35 * rustle(len(x) / SR, 1800, 9000, 31, .8)[:len(x)]
+voice('triplicate', lambda v: on(room(cat(*[q for i, f in enumerate((587, 659 + 20 * v, 740)) for q in (pap(.1, [(0, f), (.1, f * 1.12)], [(0, EE), (.1, E_)]), .025)]), .14, .28, 7500)),
+    lambda v: on(room(pap(.2, [(0, 880 + 40 * v), (.2, 560)], [(0, EE), (.2, A)]), .14, .26, 7500)), lambda v: on(room(cat(pap(.16, [(0, 740), (.16, 700)], [(0, A), (.16, E_)]), pap(.5, [(0, 660), (.5, 300)], [(0, A), (.5, U_)])), .2, .4, 7000)), -20.5)
+def well(sec, p, F): x = throat(sec, p, F, .03, .2, 14, .4, slope=.95); return x + .5 * gloop(sec, max(3, int(sec * 14)), 1.0, 190, 560)[:len(x)] + .12 * fit(modal(1400, GLASS, 1), len(x))
+voice('wellspit', lambda v: on(room(cat(well(.16, [(0, 330 + 20 * v), (.16, 440)], [(0, U_), (.16, U_)]), .02, well(.24, [(0, 466), (.24, 350 + 20 * v)], [(0, U_), (.24, O)])), .16, .3, 6000)),
+    lambda v: on(room(well(.2, [(0, 620 + 30 * v), (.2, 380)], [(0, I_), (.2, U_)]), .14, .28, 6500)), lambda v: on(room(cat(well(.2, [(0, 560), (.2, 500)], [(0, O), (.2, U_)]), well(.7, [(0, 420), (.7, 150)], [(0, U_), (.7, U_)])), .22, .42, 5200)), -19.5)
+def rib(sec, p, F): return throat(sec, p, F, .02, .25, 0, .3, slope=1.05) + .3 * flap(sec, 30, 40, 1500, 1.0, lambda u: np.sin(np.pi * u))[:N(sec)]
+voice('red_tape', lambda v: on(room(rib(.44, [(0, 392 + 20 * v), (.14, 587), (.28, 494), (.44, 698)], [(0, U_), (.2, I_), (.44, EE)]), .16, .3, 6500)),
+    lambda v: on(room(rib(.22, [(0, 784 + 40 * v), (.22, 440)], [(0, EE), (.22, E_)]), .14, .28, 6500)), lambda v: on(room(rib(.75, [(0, 740), (.2, 660), (.4, 494), (.75, 220)], [(0, EE), (.4, E_), (.75, U_)]), .2, .4, 6000)), -20.5)
+def oldstone(sec, p, F, gr=17): x = throat(sec, p, F, .04, .3, gr, .5, slope=.62); return drive(x + .35 * grind(sec, 190, 140, lambda u: np.sin(np.pi * u), 1.0, 14)[:len(x)], 1.3)
+voice('half_landing', lambda v: on(room(oldstone(.9, [(0, 73 + 4 * v), (.3, 98), (.9, 62)], [(0, HM), (.35, O), (.9, U_)]), .24, .5, 3200)),
+    lambda v: on(room(oldstone(.34, [(0, 147 + 10 * v), (.34, 87)], [(0, O), (.34, O)]), .2, .4, 3400)), lambda v: on(room(cat(oldstone(.4, [(0, 131), (.4, 110)], [(0, A), (.4, O)]), oldstone(1.0, [(0, 104), (1.0, 46)], [(0, O), (1.0, U_)])), .3, .7, 3000)), -17.5)
+def coatv(sec, p, F, br=.7): return throat(sec, p, F, .05, br, 0, .3, slope=.85) + .25 * flap(sec, 14, 10, 700, 1.0, lambda u: np.sin(np.pi * u))[:N(sec)]
+voice('numbered_coat', lambda v: on(room(cat(coatv(.12, [(0, 175 + 14 * v), (.12, 196)], [(0, HM), (.12, E_)]), .03, coatv(.24, [(0, 208 + 14 * v), (.24, 156)], [(0, A), (.24, HM)])), .18, .36, 4200)),
+    lambda v: on(room(coatv(.24, [(0, 262 + 20 * v), (.24, 165)], [(0, A), (.24, O)]), .16, .32, 4400)), lambda v: on(room(coatv(.8, [(0, 220), (.2, 208), (.8, 98)], [(0, O), (.4, U_), (.8, HM)], .9), .24, .5, 3800)), -20)
+def nine(sec, p, F, gr=0): return boxy(throat(sec, p, F, .02, .16, gr, .4, slope=.92), .45)      # a strict lady behind a small window
+voice('window_nine', lambda v: on(room(cat(nine(.14, [(0, 294 + 12 * v), (.14, 330)], [(0, HM), (.14, E_)]), .03, nine(.4, [(0, 392 + 12 * v), (.1, 415), (.4, 262)], [(0, O), (.2, O), (.4, U_)])), .22, .45, 5200)),
+    lambda v: on(room(nine(.26, [(0, 494 + 30 * v), (.26, 294)], [(0, EE), (.26, A)], 12), .18, .36, 5400)), lambda v: on(room(cat(nine(.3, [(0, 440), (.3, 392)], [(0, A), (.3, E_)]), .05, nine(.9, [(0, 370), (.3, 349), (.9, 175)], [(0, O), (.5, U_), (.9, HM)])), .28, .6, 4800)), -18)
+def imp(sec, p, F, gr=24): return throat(sec, p, F, .05, .3, gr, .45, slope=.8) + .25 * grind(sec, 300, 240, lambda u: np.sin(np.pi * u), 1.0, 20)[:N(sec)]
+voice('forty_first_step', lambda v: on(room(cat(*[q for f in (330 + 16 * v, 392, 294, 349) for q in (imp(.1, [(0, f), (.1, f * .84)], [(0, HM), (.05, E_), (.1, HM)]), .02)]), .22, .45, 4400)),
+    lambda v: on(room(imp(.24, [(0, 466 + 24 * v), (.24, 262)], [(0, A), (.24, O)]), .18, .36, 4400)), lambda v: on(room(cat(imp(.26, [(0, 440), (.26, 370)], [(0, A), (.26, E_)]), .03, imp(.8, [(0, 330), (.8, 123)], [(0, O), (.8, U_)], 16)), .28, .6, 4000)), -18.5)
+def many(sec, p, F, k=(1, .749, 1.26, .5, 1.5)):          # forty coats say the same thing, not quite at the same time
+    L = [throat(sec, [(t, f * r * R(.985, 1.015)) for t, f in p], F, .05, .55, 0, .4, slope=.8) for r in k]; return seq(*[(R(0, .045), x * a) for x, a in zip(L, (1, .8, .55, .7, .35))])
+voice('the_queue', lambda v: on(room(cat(many(.3, [(0, 131 + 8 * v), (.3, 147)], [(0, HM), (.3, O)]), many(.8, [(0, 165 + 8 * v), (.25, 175), (.8, 104)], [(0, A), (.4, O), (.8, U_)])), .34, .8, 3600)),
+    lambda v: on(room(many(.36, [(0, 208 + 14 * v), (.1, 220), (.36, 139)], [(0, A), (.36, O)]), .26, .6, 3800)), lambda v: on(room(cat(many(.6, [(0, 196), (.2, 208), (.6, 165)], [(0, A), (.6, O)]), many(1.5, [(0, 156), (.5, 147), (1.5, 65)], [(0, O), (.7, U_), (1.5, HM)])), .4, 1.2, 3200)), -16.5)
+S2 = S6
+HARD2 = tuple(n for n in S6 if n.startswith('foe_')) + ('stair_flat', 'shutter_down', 'chairs_fall', 'step_found', 'step_slides', 'paper_buries', 'queue_turns', 'push_in', 'press_prints')

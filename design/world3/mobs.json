@@ -1,0 +1,494 @@
+[
+ {
+  "id": "luffling",
+  "name": "Luffling",
+  "force": "Wind",
+  "role": "Swarm",
+  "size": "small",
+  "look": "A torn corner of white sail, as high as a knee, that walks on its two lowest tips. One brass eyelet is its only eye, bright gold. A crooked blue stitch looks like a mouth.",
+  "story": "When a sail tears, somebody cuts off the bad corner and throws it aside. The corner does not know that it is the bad one. It still looks for something to cover, and a hero is just the right size.",
+  "personality": "Copies the walk of whoever stands nearest. Hides behind other lufflings and counts as hidden.",
+  "stats": {
+   "hp": 0.4,
+   "attack": 0.6,
+   "defence": 0.5,
+   "speed": 3.8,
+   "poise": 15
+  },
+  "attacks": [
+   {
+    "name": "Wrap",
+    "warn": 36,
+    "factor": 0.7,
+    "shape": "arc",
+    "size": 1.5,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "It throws itself around the legs. Turn the front to it, and it gets one boot and no legs."
+   },
+   {
+    "name": "Flap in the Face",
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It takes a run and slaps with its whole body. It sounds worse than it is."
+   }
+  ],
+  "trick": "Wind fills them. When the wind blows across the map, all lufflings fly one step with it at the same time. Stand on the windy side, and they fly away from you.",
+  "drop": "common"
+ },
+ {
+  "id": "keelover",
+  "name": "Keelover",
+  "force": "Iron",
+  "role": "Defender",
+  "size": "medium",
+  "look": "An upturned rowing boat, tar-black hull, that walks on four short oars. In the dark gap under it glow two round orange eyes. A faded white name on its side, too old to read.",
+  "story": "It was a ship's boat, stored upside down against the rain. For forty years nobody turned it over. By now it believes that the world is mostly floor, and it defends that floor.",
+  "personality": "Shy. Lifts one side to look at you, sees you look back, and drops it again with a bang.",
+  "stats": {
+   "hp": 1.6,
+   "attack": 0.95,
+   "defence": 1.35,
+   "speed": 1.4,
+   "poise": 100
+  },
+  "attacks": [
+   {
+    "name": "Lift and Drop",
+    "warn": 48,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "It jumps with all four oars and lands flat."
+   },
+   {
+    "name": "Oar Poke",
+    "warn": 39,
+    "factor": 0.9,
+    "shape": "line",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One oar comes out from under the boat, quick and embarrassed."
+   }
+  ],
+  "trick": "The hull takes almost no damage. Turn the front to its oar in time, and it loses its balance. Then it lies on its back like a cradle, helpless for four seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "sternlamp",
+  "name": "Sternlamp",
+  "force": "Ember",
+  "role": "Helper",
+  "size": "medium",
+  "look": "A tall brass ship's lamp from the back of a ship, on three thin legs. Behind the glass a yellow flame with two narrow, disapproving eyes. A small tin roof like a hat.",
+  "story": "The lamp at the stern tells the ship behind you to keep its distance. When the fleet was tied together, no ship was behind any other, and the lamps lost their work. Now they watch how other people do theirs.",
+  "personality": "Strict. Clicks its shutter when an ally misses. Never fights, only supervises.",
+  "stats": {
+   "hp": 0.8,
+   "attack": 0.6,
+   "defence": 0.8,
+   "speed": 2.2,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "Look Sharp",
+    "warn": 60,
+    "factor": 0.0,
+    "shape": "circle",
+    "size": 4,
+    "answer": "either",
+    "effect": "none",
+    "text": "Its light turns white. For six seconds, allies in the light hit harder and take less damage."
+   },
+   {
+    "name": "Hot Glass",
+    "warn": 45,
+    "factor": 0.8,
+    "shape": "cone",
+    "size": 3,
+    "answer": "turn",
+    "effect": "burn",
+    "text": "It opens its shutter in your face, as if you had asked a stupid question."
+   }
+  ],
+  "trick": "Allies are stronger only while they stand in its yellow circle. Tap the lamp first, or walk away until the others follow you out of the light.",
+  "drop": "common"
+ },
+ {
+  "id": "dampling",
+  "name": "Dampling",
+  "force": "Frost",
+  "role": "Trapper",
+  "size": "small",
+  "look": "A round little cloud, pale lilac, as high as a chair, with two sleepy black dots for eyes. Each hit makes it a little greyer and rounder. When it is dark grey, it looks sorry.",
+  "story": "Small clouds get separated from big ones in every storm. The people of Tarpaulin feed them steam from the kettle, and that was a mistake. Now they follow everybody who smells of soup.",
+  "personality": "Wants to be patted. Rains when it is hit, when it is happy, and when it is ignored.",
+  "stats": {
+   "hp": 0.65,
+   "attack": 0.6,
+   "defence": 0.55,
+   "speed": 2.0,
+   "poise": 20
+  },
+  "attacks": [
+   {
+    "name": "Cry",
+    "warn": 54,
+    "factor": 0.6,
+    "shape": "zone",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It rains where it stands. The puddle stays for six seconds and slows everybody, enemies too."
+   },
+   {
+    "name": "Cold Hug",
+    "warn": 42,
+    "factor": 0.8,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "either",
+    "effect": "slow",
+    "text": "It leans on you with all its weight, which is mostly water."
+   }
+  ],
+  "trick": "It leaves a puddle where it falls. Choose the place. A dampling that is beaten in front of a charging enemy stops that enemy.",
+  "drop": "common"
+ },
+ {
+  "id": "long_topman",
+  "name": "Long Topman",
+  "force": "Wind",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A round lookout basket on two very long mast legs, three heroes high. Out of the basket look a red woollen cap and two small white eyes. Thin arms made of spars.",
+  "story": "Every mast had a basket, and in every basket sat a man who threw things at people who climbed too slowly. The men went down to breakfast. The baskets kept the habit.",
+  "personality": "Finds everybody short. Says \"Hm\" before each throw, like a man who buys fish.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 1.05,
+   "defence": 0.6,
+   "speed": 1.8,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Mind Below",
+    "warn": 45,
+    "factor": 1.1,
+    "shape": "zone",
+    "size": 1.5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It drops a wooden block on the place where you stand. The block stays there for a while, and shots bounce off it."
+   },
+   {
+    "name": "Long Kick",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "line",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One leg swings forward if somebody comes too near. It is a polite kick."
+   }
+  ],
+  "trick": "It is too tall for near attacks while it stands straight. Each time it throws, it bends down for one second. Walk out from under the block and tap the basket.",
+  "drop": "common"
+ },
+ {
+  "id": "mind_your_head",
+  "name": "Mind-Your-Head",
+  "force": "Iron",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "The thick stump of a mast on a round turning foot. A long heavy boom sticks out of it to one side, with an iron cap painted warning red. Two knotholes are its eyes, half closed.",
+  "story": "The boom swings when the wind turns, and in Tarpaulin the wind turns often. For two hundred years sailors shouted the same three words at it. It has always thought that this is its name.",
+  "personality": "Friendly. Slow to notice anybody. Nods when you shout its name, and that is the attack.",
+  "stats": {
+   "hp": 2.0,
+   "attack": 1.35,
+   "defence": 1.1,
+   "speed": 1.0,
+   "poise": 120
+  },
+  "attacks": [
+   {
+    "name": "Swing Round",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "ring",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The boom sweeps one full circle at head height. The hero at the bow stops it with a bang, and everybody else ducks."
+   },
+   {
+    "name": "Boom Down",
+    "warn": 66,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "The boom falls flat in one direction and stays there for two seconds."
+   }
+  ],
+  "trick": "The boom hits its own friends as well. Stand so that they are between you and it. While the boom lies on the floor, it cannot swing, and you can hit it in peace.",
+  "drop": "common"
+ },
+ {
+  "id": "headlong",
+  "name": "Headlong",
+  "force": "Wind",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "A carved wooden ram's head and chest from the bow of a ship, sky blue paint, gold horns, eyes wide open. It leans far forward and runs on two short wooden legs.",
+  "story": "It has led a ship all its life. It was the first in every harbour and the first in every wave. Nobody told it that second is also a place, and now it runs in front of whatever moves.",
+  "personality": "Must be in front. Overtakes you, stops, looks back and waits, with great patience.",
+  "stats": {
+   "hp": 0.75,
+   "attack": 1.0,
+   "defence": 0.7,
+   "speed": 4.6,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "After Me",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It charges in a straight line and runs four steps too far."
+   },
+   {
+    "name": "Sharp Turn",
+    "warn": 48,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 2,
+    "answer": "either",
+    "effect": "slow",
+    "text": "It brakes hard and throws up a spray of splinters."
+   }
+  ],
+  "trick": "It always wants to be in front of your bow. Turn the front, and it has to run round to the other side. A headlong that runs across the map knocks down its own friends.",
+  "drop": "common"
+ },
+ {
+  "id": "sayagain",
+  "name": "Sayagain",
+  "force": "Echo",
+  "role": "Shooter",
+  "size": "small",
+  "look": "An old brass speaking trumpet that floats in the air. Behind it hangs a body of shaking air, pale turquoise, like heat over a stove. Two rings of light in the trumpet are its eyes.",
+  "story": "Captains shouted from ship to ship through brass trumpets. Some answers came late, and some came when both ships were gone. These are the late answers. They still look for the question.",
+  "personality": "Repeats the last word that anybody said, a little wrong, and hopes that it helps.",
+  "stats": {
+   "hp": 0.6,
+   "attack": 0.95,
+   "defence": 0.55,
+   "speed": 2.6,
+   "poise": 25
+  },
+  "attacks": [
+   {
+    "name": "Pardon?",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A ring of sound flies straight at you."
+   },
+   {
+    "name": "Come Again",
+    "warn": 51,
+    "factor": 0.0,
+    "shape": "shot",
+    "size": 6,
+    "answer": "either",
+    "effect": "none",
+    "text": "It saves the next skill that hits near it and throws it back two seconds later, at half strength."
+   }
+  ],
+  "trick": "It repeats the last skill of the team. Use a weak skill first, let it copy that one, and then use the big one.",
+  "drop": "common"
+ },
+ {
+  "id": "sureglass",
+  "name": "Sureglass",
+  "force": "Storm",
+  "role": "Trapper",
+  "size": "medium",
+  "look": "A tall captain's weather glass on a brass foot. Inside the bright green water a tiny cloud, a tiny sun or a tiny flash shows what comes next. Its eyes are two bubbles that look up.",
+  "story": "Every captain had a glass that told the weather, and every glass was wrong. This hurt their pride. So they stopped guessing the weather and began to make it.",
+  "personality": "Completely sure of itself. Was right once, by accident, and talks about it still.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 1.1,
+   "defence": 0.7,
+   "speed": 1.6,
+   "poise": 50
+  },
+  "attacks": [
+   {
+    "name": "Local Thunder",
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "zone",
+    "size": 2,
+    "answer": "walk",
+    "effect": "stun",
+    "text": "A flash strikes the marked place. It leaves a warm piece of storm glass."
+   },
+   {
+    "name": "Sudden Hail",
+    "warn": 48,
+    "factor": 0.4,
+    "shape": "cone",
+    "size": 5,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "A short, narrow, very personal shower of hail."
+   }
+  ],
+  "trick": "The small picture inside shows the next attack before the warning does. Flash means walk out. Cloud means turn the front to it. Sun means that it has nothing, and you can go to it.",
+  "drop": "common"
+ },
+ {
+  "id": "cover_for_one",
+  "name": "Cover-for-One",
+  "force": "Iron",
+  "role": "Melee",
+  "size": "small",
+  "look": "A white dinner plate with a gold rim as body and face, two painted blue eyes. A silver knife and a silver fork are its arms, a starched white napkin its cape. It stands very straight.",
+  "story": "It was laid for a guest who never came. It has been polite for forty years, and politeness without a guest goes stiff, like bread. Now it fights for the honour of the table.",
+  "personality": "Bows before every attack. If you break it, it apologises for the noise.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.0,
+   "defence": 0.95,
+   "speed": 3.0,
+   "poise": 45
+  },
+  "attacks": [
+   {
+    "name": "Fork, Then Knife",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Two quick strokes, always in the correct order."
+   },
+   {
+    "name": "Pass the Salt",
+    "warn": 42,
+    "factor": 0.8,
+    "shape": "line",
+    "size": 4,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "It slides over the floor on its plate and pokes whoever sits wrong."
+   }
+  ],
+  "trick": "It bows for one second before each attack, and a white star shines on its rim. Turn the front to it. That counts as a bow back, and the next hit does double damage. Good manners win.",
+  "drop": "common"
+ },
+ {
+  "id": "old_tureen",
+  "name": "Old Tureen",
+  "force": "Frost",
+  "role": "Helper",
+  "size": "large",
+  "look": "A big round silver soup bowl on four curled feet, as high as a hero's chest. The lid lifts a finger wide, and two worried grey eyes look out. A ladle swings at its side like a tail.",
+  "story": "The soup was hot when the captains ran. The tureen has carried it for forty years through every corridor, and it is ashamed, because the soup is cold. It gives some to everybody all the same.",
+  "personality": "Worries. Follows the weakest person in the room with the ladle, and does not check whose side it is on.",
+  "stats": {
+   "hp": 1.9,
+   "attack": 0.85,
+   "defence": 1.15,
+   "speed": 1.5,
+   "poise": 105
+  },
+  "attacks": [
+   {
+    "name": "Eat Something",
+    "warn": 60,
+    "factor": 0.0,
+    "shape": "circle",
+    "size": 3,
+    "answer": "either",
+    "effect": "none",
+    "text": "It pours a round of soup. Everybody inside gets back some health, heroes too."
+   },
+   {
+    "name": "Oh Dear",
+    "warn": 54,
+    "factor": 1.2,
+    "shape": "cone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It stumbles, and a wave of cold soup runs over the floor."
+   }
+  ],
+  "trick": "Its soup heals whoever is hurt most, friend or enemy. Stand near it when a hero is hurt, and it works for you. Near a fire its soup is hot and heals twice as much.",
+  "drop": "common"
+ },
+ {
+  "id": "loosed_cutter",
+  "name": "Loosed Cutter",
+  "force": "Iron",
+  "role": "Melee",
+  "size": "medium",
+  "look": "A person in a grey canvas hood and a scarf over the nose. Long iron shears on the back, a harness with a hook, chalk dust on both knees. One red thread is sewn on the left sleeve.",
+  "story": "People whose isles were pulled apart by their own chains. Each of them has seen a chain take a house. They believe that everything must be cut before the storm wins, and they sleep badly.",
+  "personality": "Counts everybody near him before each swing. Never cuts toward a child.",
+  "stats": {
+   "hp": 1.05,
+   "attack": 1.1,
+   "defence": 0.9,
+   "speed": 3.2,
+   "poise": 55
+  },
+  "attacks": [
+   {
+    "name": "Two Hands",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 2,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "The shears open wide and close with a clean sound."
+   },
+   {
+    "name": "Chalk and Snap",
+    "warn": 57,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "He draws a white line on the deck and strikes it. The boards jump open along it."
+   }
+  ],
+  "trick": "They fight in pairs, back to back. Push one away with a skill, and both take more damage. A beaten cutter leaves over the edge into a net. Nobody dies here, and he says so.",
+  "drop": "common"
+ }
+]

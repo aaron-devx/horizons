@@ -1,0 +1,617 @@
+[
+ {
+  "id": "npc_child",
+  "name": "Suvi Oake",
+  "age": 6,
+  "work": "Captain of Not a Toy, a boat as long as her arm",
+  "lives": "The lowest deck, third door, until chapter 15. Then a corner of the tea house",
+  "look": "Small, brown skin, two uneven black plaits, a yellow jacket that was cut from a sail. Bare feet with tar on the soles. A toy boat under one arm.",
+  "personality": "Fearless and exact. Says what she sees. Thinks that grown-ups worry about the wrong edge.",
+  "story": "Suvi was born on the lowest deck and has never stood on a floor that keeps still. She learned to fall before she learned to read. She lives with her grandfather Lorne, who once steered one of the sixty ships, mends the bottom of the town, and still talks about a red scarf that he forgot at home. When the low half falls, their house goes with it, and so does her boat. She is not angry with Teo. She has seen him put things back, so she asks him each morning how far he is.",
+  "wants": "Her house back, with the lamp and the door that squeaks.",
+  "secret": "She did not go back for the boat because it was hers. Teo had to stand there alone for an hour, and she wanted to bring it to him.",
+  "voice": "Short and clear, no doubts. \"That plank is good. That one is lying.\"",
+  "day": {
+   "dawn": "Tests all planks between her door and the tea house with one toe",
+   "day": "Sails her boat in the rain barrels and asks people what they are doing",
+   "dusk": "Shouts her name first in the evening count, before her turn",
+   "night": "Sleeps with one foot tied to the bed. It is the bed that might fall, she says"
+  },
+  "gives": "The quest \"Put It Back\", and the safest paths through Tarpaulin. If Henrietta's red scarf came with you from Inkstair, Lorne ties it around Suvi, and in chapter 15 you can see her in the fog from far away.",
+  "quest": {
+   "name": "Put It Back",
+   "text": "Opens after chapter 15. Suvi draws her house from memory: a door, a window, a lamp, a boat. The party looks for the toy boat in the Cloud Hold and for three things that belonged to the house. Then she asks you how to build it. If it becomes exactly the old house, the neighbours bring back what they saved, and the street feels like before. If it gets a second window, she can see the Lantern Kite from her bed, and she waves each time that it lands."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 3,
+   "nerve": 5,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Shows you the hiding place of the ship's cat, and a chest that the cat sits on"
+   ],
+   [
+    "5",
+    "Stands on a box at the helm and calls out what is in front. She is never wrong. Teo keeps the repaired boat on his workbench"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_twins",
+  "name": "Maud and Ezra Sternway",
+  "age": 44,
+  "work": "The two captains of the Fair Share",
+  "lives": "At opposite ends of the same ship",
+  "look": "Two tall people with the same long nose and copper hair, hers in a knot, his in a tail. Matching blue coats. Each wears one half of the same captain's badge.",
+  "personality": "They argue without pause and are never cruel. Each finishes the other's sentences, wrongly.",
+  "story": "Their mother left them one ship and a letter that said: share. So they put a wheel at each end. Both wheels turn the same rudder, and the ship goes to the place that neither of them wanted, which is often a nice place. In thirty-five years they have never hit anything, because somebody looks out at both ends. They count as one person in every crew, and they have complained about this together. In chapter 15 they steer without one word, and everybody aboard notices.",
+  "wants": "To be told by a stranger who is right.",
+  "secret": "Both once tried to leave, so that the other could have the ship. They met on the gangplank at four in the morning, each with a bag. They have never talked about it.",
+  "voice": "Like one person who changes sides. \"Left.\" \"Left is my side.\" \"Then why is it always wrong?\"",
+  "day": {
+   "dawn": "Each checks the other end of the ship in secret",
+   "day": "Carry people and boxes between the masts, slowly, by way of an argument",
+   "dusk": "Eat at one table with a line of chalk across it",
+   "night": "One of them always steers. The other one lies awake and listens if it is done well"
+  },
+  "gives": "Rides through the Mast Forest, the quest \"Two Captains\", and one place in a helm crew for two people.",
+  "quest": {
+   "name": "Two Captains",
+   "text": "The Good Wheel has stopped rolling, and now somebody must own it. You can give it to Maud, who is faster, or to Ezra, who is more careful. You can also hang it on the wall between them. The one who gets it is quiet for a day and then misses the noise. If it hangs on the wall, whoever was wrong more often polishes it on Sundays. The ship looks different after each choice, and in the helm crew they are fast, careful, or in balance."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Carry the party to any place in the Mast Forest. The trip takes two arguments"
+   ],
+   [
+    "5",
+    "Take one place in a helm crew together. For the first time they turn the wheel the same way"
+   ]
+  ],
+  "first_seen": "c12"
+ },
+ {
+  "id": "npc_count",
+  "name": "Selma Tolland",
+  "age": 63,
+  "work": "Keeper of the evening count",
+  "lives": "A chair with a roof, right under the Mainsail",
+  "look": "Broad and upright, dark grey curls under a flat cap, a slate on a cord around her neck, white chalk behind one ear. A voice that you can see on her face before it comes.",
+  "personality": "Loud, fair, cannot be hurried. Knows six hundred and eleven names and their coughs.",
+  "story": "In the first winter a man fell in the night, and nobody noticed until breakfast. He was her husband, Abel. The next evening Selma stood on a box and shouted every name in the town, and she did not get down until every name had answered. She has done it on each evening since then. At the end she always waits for one breath, for those who do not answer. When the low half falls, she calls the count in the middle of the day, with nothing to stand on, and it is the only thing in the whole sky that is the same as before.",
+  "wants": "One evening on which the number is higher than the day before.",
+  "secret": "In that one breath of silence she says Abel's name without her voice. Many people do the same with other names. Everybody thinks that they are the only one.",
+  "voice": "Loud, with pauses. \"Speak up, dear. The sail is louder than you.\"",
+  "day": {
+   "dawn": "Asks at the doors where somebody coughed in the night",
+   "day": "Visits births, quarrels and people who live alone",
+   "dusk": "Calls the evening count. Low Decks first, cat last",
+   "night": "Writes the number on her slate and wipes off the old one"
+  },
+  "gives": "The number of the day, and the quest \"One Breath\". Read her a name from an old slip, such as Pella Latcham from Inkstair, and she knows the deck, the door and how she takes her tea.",
+  "quest": {
+   "name": "One Breath",
+   "text": "Selma tells Brisa what the silence at the end of the count is for. She does not ask anything. Brisa can say a name into that silence, or she can stay quiet. If she stays quiet, Selma nods and gives her a piece of chalk. If she says \"Isaura\", Selma keeps the name. On the evening after the town falls she calls it, once, out loud, at the very end. Nobody answers. But far below in the cloud a lamp goes on and off."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 4,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Counts the party as people of Tarpaulin, also when you are far away"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and counts the beat. If anybody is afraid, she says that person's name, and it helps"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_sailmaker",
+  "name": "Agda Selvage",
+  "age": 81,
+  "work": "Sailmaker, last of the twelve who sewed the Mainsail",
+  "lives": "A hammock in the top fold of the sail",
+  "look": "Tiny and bent, white braid down to her knees, blue eyes, thumbs like leather. A red waistcoat full of needles. She walks on the outside of things.",
+  "personality": "Impatient with people, patient with cloth. Talks to the sail as if it were a big dog.",
+  "story": "In nine nights Agda and eleven others sewed sixty torn sails into one, with fingers that bled, by the light of one lamp. The others are gone now. She still climbs the great boom each morning and tells the sail the news. When the chain is cut, she goes to it and says: \"You cannot keep both halves. Let go of the low one.\" It is the only thing that it never learned. She stays with it until it has done it.",
+  "wants": "Somebody with good hands and no fear, to give the big needle to.",
+  "secret": "She wanted to go down with the sail. It would not have it. It picked her up and put her on the bridge, very carefully. It is the only time that it ever gave somebody back.",
+  "voice": "Quick and sharp, warm at the end. \"You walk like a guest. Feet first, then fear.\"",
+  "day": {
+   "dawn": "Walks along the great boom and tells the sail the news",
+   "day": "Sews, and lets the needle do the talking",
+   "dusk": "Listens to the evening count from above and hums one note with it",
+   "night": "Sleeps in the sail. After chapter 15 she sleeps under the one corner that is left"
+  },
+  "gives": "Sailcloth work: she makes and improves light armour. The quest \"The Sixty-First Patch\".",
+  "quest": {
+   "name": "The Sixty-First Patch",
+   "text": "The half town needs a new sail, and Agda has one corner of the old one. You bring her the cloth. You can ask each family for one piece of their own: shirts, curtains, a wedding dress. Or you can take the strong grey nets that the Loosed have left at the rail as a gift. The sail of shirts is slower, and it claps softly in the evening count. The grey one is stronger, and some people do not look at it for a month. Then somebody paints flowers on it."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 5,
+   "nerve": 4,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Sews your name into the hem of the sail, on the inside, where only the wind reads it"
+   ],
+   [
+    "5",
+    "Gives the big needle to Esko, whom nobody expected, and goes into a helm crew to look after the sails"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_weigher",
+  "name": "Moira Cantle",
+  "age": 57,
+  "work": "Weigher of votes",
+  "lives": "A cabin with a level floor, the only one in town",
+  "look": "Tall and heavy, brown skin, silver hair pinned with a brass pointer, a green coat with big pockets. She carries a small spirit level and looks at everything over it.",
+  "personality": "Proud, quick, very funny. Trusts numbers and distrusts guests. Always eats before a vote.",
+  "story": "Tarpaulin votes by sitting on a beam, and the heavier side wins. Moira reads the pointer, and in twenty years nobody has doubted her. On the morning of the letter she made a joke of it, and the whole town laughed and sat down on the side for staying. After the fall she takes the pointer out of her hair and wants to give it to somebody else. Nobody takes it. So she makes a new rule: before each vote, the letter is read twice, and the second time without jokes.",
+  "wants": "To be right again. Later: to have been wrong in time.",
+  "secret": "The beam was nearly level on that morning. She rounded. She said three hundred and ninety, and she never counted the sleepers.",
+  "voice": "Dry, with a small pause before the blow. \"We took a vote. You lost. Have some bread.\"",
+  "day": {
+   "dawn": "Levels the beam with her spirit level and a coin",
+   "day": "Holds votes about ladders, soup and noise",
+   "dusk": "Stands by the rail and answers the count with her full name",
+   "night": "Goes over old votes in her head. After chapter 15 only over one"
+  },
+  "gives": "The town's permission for shops and paths, and votes in which the party may sit down too.",
+  "quest": {
+   "name": "A Vote That Nobody Wants",
+   "text": "After the fall the town must decide: stay on the half that is left, or go to other isles. Moira asks the party to sit down on the beam like everybody else. You can sit on the side for staying, or on the side for leaving, or stand up and say that both sides get what they want. If you sit down, that side wins by the weight of one person, and the others remember it. If you speak, forty people leave with new names for old streets, and they turn up again in Slackwater."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 5,
+   "nerve": 3,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you a seat on the beam. It has your name on it and a dent from somebody heavier"
+   ],
+   [
+    "5",
+    "Goes into a helm crew. She hears a tilt before anybody can see it, and this time she says so twice"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_steward",
+  "name": "Silas Pannikin",
+  "age": 54,
+  "work": "Washes the cups in the tea house",
+  "lives": "A small room behind the tea house, with one spoon in a frame",
+  "look": "Slim, light brown skin, neat grey moustache, sleeves held up with garters, hands red from hot water. A white cloth over one arm, always folded in three.",
+  "personality": "Polite and nervous. Straightens every spoon that he passes. Says sorry to furniture.",
+  "story": "At fourteen he was the mess boy of First Promise and laid a table for sixty captains, alone, without a mistake. Then the storm came, and he ran. In the dark he joined the wrong line and gave a wrong name, and a day later it was too late to explain. So Silas Pannikin was dead, and the cup washer of the tea house was very careful. For forty years he has washed other people's dishes. In chapter 14 he opens a door and washes his own.",
+  "wants": "To hear that the soup was good.",
+  "secret": "He kept one spoon from the table. He has never eaten with it. He says good night to it.",
+  "voice": "Quiet and correct. \"Small ones outside. Large ones inside. Forgive me, it is not my table.\"",
+  "day": {
+   "dawn": "Lines up forty cups by the length of their handles",
+   "day": "Washes, dries, and listens to everybody over the noise of the water",
+   "dusk": "Answers the count under his own name now, and blushes",
+   "night": "Walks past the lights of First Promise, a little closer each night"
+  },
+  "gives": "The way of the tables: where First Promise is safe. Cooking recipes of the captains. The quest \"Sixty Spoons\".",
+  "quest": {
+   "name": "Sixty Spoons",
+   "text": "Each spoon of the great table has the name of a ship. Silas wants to give them back to the sixty families, and he asks you to carry them, because he drops things when he is thanked. You can deliver all sixty. Then each house has one good spoon and tells you one small story about its ship. Or you can talk Silas into keeping them together. Then nobody owns a spoon, and once a month sixty families must come to one table if they want to use it. You are invited as well."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 3,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Lays a place for each hero on the ship. The spoons are always straight after that"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and stays at his post through everything. He has practised running away, he says, and it was not for him"
+   ]
+  ],
+  "first_seen": "c12"
+ },
+ {
+  "id": "npc_teahouse",
+  "name": "Emmet Rowe",
+  "age": 65,
+  "work": "Keeps the tea house on the Cup Deck",
+  "lives": "Above the tea house, in a room with a packed bag by the door",
+  "look": "Round-shouldered, sunburnt, a crown of white hair, kind brown eyes. Rolled sleeves, striped apron, a thin gold ring on a string around his neck.",
+  "personality": "Calm and friendly. Knows how everybody takes their tea. Changes the subject when somebody marries.",
+  "story": "At twenty-five he sailed with the sixty ships to earn a little money before his wedding in Lowbell Harbour. He told Constance Dray that he would be back before the cider was ready, and cider needs one winter. No ship ever found the way out. He opened a tea house, because people who wait want something warm. Each winter he presses dried apple peel and tries to make cider, and each year it is a little less terrible. When a ship from Lowbell lands on the roof, he drops a whole tray. It is the first thing that he has ever broken.",
+  "wants": "To know if she is well. He would understand it if she had not waited.",
+  "secret": "The bag by the door has been packed for forty years. He airs the shirt every spring.",
+  "voice": "Slow and warm, with an apology in it. \"Sit down. It is hot, and it is nearly tea.\"",
+  "day": {
+   "dawn": "Opens the shutters and looks up, at the place where a ship could come from",
+   "day": "Pours tea on a slope without a drop beside the cup",
+   "dusk": "Hangs up the cups and counts them, forty and one",
+   "night": "Sits next to the packed bag and practises one sentence"
+  },
+  "gives": "Tea that heals between stages, food for the ship, all rumours of the Fleet, and the quest \"Before the Cider Is Ready\".",
+  "quest": {
+   "name": "Before the Cider Is Ready",
+   "text": "If you brought the bottle of wedding cider from Lowbell, he takes one sip and sits down on the floor. If you did not, you tell him about the cask. He has written her forty letters, one each winter. You can take the last one, which has only one line. Or you can take him. The letter flies ahead, and she reads it on her step. If you take him, he sits on the ship with his bag until it lands in Lowbell again, and then he stands in front of her house and does not dare to knock. The front door is not locked. It never was."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 2,
+   "nerve": 2,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Gives you the forty-first cup. It was always for a guest from home"
+   ],
+   [
+    "5",
+    "Goes into the helm crew of his old home isle, if you let him, and stands next to somebody who brings the food"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_lamp",
+  "name": "Enid Lowmoor",
+  "age": 74,
+  "work": "Knits, and keeps one lamp burning",
+  "lives": "The last window in Lamp Lane, on the low side",
+  "look": "Small and straight, pale, white hair cut like a helmet, thick grey shawl. She smells of lamp oil and mint. Her fingers knit while she looks at you.",
+  "personality": "Kind, stubborn, asks no questions. Puts the kettle on before you knock.",
+  "story": "Twelve years ago her son Aron took a small boat to see if the rest of the world was still there. He said that he would be home for supper. Enid put a lamp in the window, because all windows look the same in the cloud. She has filled it every evening since then and has never let it go out. In chapter 15 she takes her knitting, her neighbour's child and the good teapot, and walks out with everybody else. On the bridge she remembers the lamp.",
+  "wants": "A window that can be seen from very far away.",
+  "secret": "She knows how long twelve years are. She fills the lamp anyway. It is easier than an evening on which she does not.",
+  "voice": "Gentle, short, full stop at the end. \"It is late. You will want something hot.\"",
+  "day": {
+   "dawn": "Trims the wick and looks along the lane",
+   "day": "Knits socks in all sizes, one pair always larger than the last",
+   "dusk": "Fills the lamp, then sits beside it with two cups",
+   "night": "Awake. The light in her window was the last one in the low town"
+  },
+  "gives": "Warm socks that work as an accessory, a safe lamp to rest beside, and the quest \"The Lamp in the Window\".",
+  "quest": {
+   "name": "The Lamp in the Window",
+   "text": "After the fall Enid has a teapot and no window. You find a lamp for her, and then you choose the place. On the highest mast, everybody in the Fleet can see it, and she climbs up there each evening, at seventy-four, and refuses help. On the bow of the Lantern Kite, it travels to all the isles with you, and she must trust you to fill it. Some weeks later, whatever you chose, Selma counts the town and stops. She counts again. The number is one too high."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 5
+  },
+  "trust": [
+   [
+    "3",
+    "Knits a scarf for each hero of the party. Teo's has extra room for his hands"
+   ],
+   [
+    "5",
+    "Goes into a helm crew with her lamp. Everybody else can look into the fog. She only has to be seen"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_fallmaster",
+  "name": "Asger Loy",
+  "age": 72,
+  "work": "Teacher of falling",
+  "lives": "The school net under the great boom",
+  "look": "Lean and brown, bald, long white eyebrows, patched trousers with padded knees. He moves like a cat that has thought about it. A child usually hangs on one arm.",
+  "personality": "Cheerful and strict. Applauds good falls. Never laughs at bad ones.",
+  "story": "Each child in Tarpaulin learns three things from Asger: how to fall, how to be caught, and how to get up without looking around. In forty years no pupil of his has been hurt. Before the storm he lived in Inkstair with a small daughter and a roof that let in the rain. He took work on one of the sixty ships for one trip, to pay for the roof. He teaches other people's children to land softly, because he was not there to catch his own.",
+  "wants": "To know if the roof was ever mended.",
+  "secret": "He cannot say his daughter's name aloud. He can only say it while he falls, so he jumps once each night.",
+  "voice": "Rhythmic, like a lesson. \"Knees. Hands. Smile. The smile is for your mother.\"",
+  "day": {
+   "dawn": "Jumps from the great boom before the children wake up",
+   "day": "Teaches in the net. The first lesson is falling. There is no second lesson",
+   "dusk": "Counts his pupils out loud, although Selma does it too",
+   "night": "One more jump, with one word that nobody can hear"
+  },
+  "gives": "Training: the exact moment to turn the front. A lesson that makes slides and falls cost no health. The quest \"The Roof\".",
+  "quest": {
+   "name": "The Roof",
+   "text": "In Ilo's bag is the letter with the drawing. \"Dear Papa. The roof is mended. You can come home now.\" It is thirty-nine years old. You can give it to Asger in front of his pupils, or bring it to him at night. In front of the children, he reads it aloud, and they ask who drew so well. At night, he does not read it at all for a while. He only holds it. Either way he asks Ilo for paper. Later a grown woman in Inkstair gets the first answer to all those letters."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 2,
+   "nerve": 5,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Teaches the party his own trick: a white star shines a little longer, so you have more time to turn"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and trains the others. After one day with him nobody is afraid of the drop, and everybody respects it"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_afraid",
+  "name": "Emeric Sallow",
+  "age": 41,
+  "work": "Inspector of nets",
+  "lives": "The middle of the middle deck, as far from every edge as possible",
+  "look": "Big and soft-spoken, brown beard, a coat with too many buckles, three safety lines on his belt. He looks at the horizon and never down.",
+  "personality": "Careful and gentle. Checks each knot twice and hums while he does it, always the same eight notes.",
+  "story": "Emeric is afraid of heights. He is the only one in Tarpaulin, and he has never told anybody. He became inspector of nets because a frightened man looks closely, and in nineteen years no net has torn. He does the whole round with his eyes shut and has learned each step by number. In chapter 15 he is the last person in the line. He crosses the bridge with his eyes open, because somebody has to hold the cat.",
+  "wants": "One day on a floor that is only a floor.",
+  "secret": "He thinks that he is a coward. He has walked over nothing eleven times a day for nineteen years.",
+  "voice": "Low and slow, with numbers in it. \"Good morning. Fourteen, fifteen. Lovely day. Sixteen.\"",
+  "day": {
+   "dawn": "Tightens all his buckles, then loosens one, to be brave",
+   "day": "Walks the round of the nets with closed eyes and counts his steps",
+   "dusk": "Answers the count from the middle of the deck",
+   "night": "Sleeps on the floor. The cat sleeps on him"
+  },
+  "gives": "Safe crossings, repair of damaged bridges, a secret, and the quest \"Eyes Shut\".",
+  "quest": {
+   "name": "Eyes Shut",
+   "text": "You notice that Emeric walks with closed eyes. He begs you not to tell. You can keep the secret and walk the round with him, or you can tell Asger, who teaches falling. If you keep it, Emeric tells the whole town himself on the evening after the fall, and nobody laughs. If Asger knows, he gives him one lesson at night. It goes badly, and then well, and on the bridge Emeric takes a frightened child on each arm as well as the cat."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 5,
+   "heart": 3
+  },
+  "trust": [
+   [
+    "3",
+    "Shows you his nineteen years of notes. Hidden paths appear on the map of Tarpaulin"
+   ],
+   [
+    "5",
+    "Goes into a helm crew. He shakes the whole time. He does not move one step from his post"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_loosed",
+  "name": "Mikkel Marrable",
+  "age": 24,
+  "work": "Bridge man of the Loosed",
+  "lives": "The net below the town, then a bench at the end of the new bridge",
+  "look": "Strong and square, sandy hair, grey hood pushed back, both palms bandaged. A red thread on his left sleeve. He looks at the floor when people thank him.",
+  "personality": "Serious, clumsy with words. Good with weights, ropes and small children.",
+  "story": "Mikkel's isle was called Hinny, and it had one chain and one mill. The chain pulled the mill in half on a Sunday, so it was empty. He joined the Loosed the same week. It was his job to put the letter under the cup, and he drew a small star on it, so that it looked friendlier. When the last bridge tore out of the wood, he caught the end of it, and six hundred and eleven people walked across his hands. He still thinks that all the chains must go. He no longer uses the word price.",
+  "wants": "To cut a chain without anybody underneath it.",
+  "secret": "He counted the people on the bridge as well. He got six hundred and twelve and did not understand it for days. He had counted himself.",
+  "voice": "Halting and honest. \"I am not sorry for all of it. I am sorry for that one.\"",
+  "day": {
+   "dawn": "Tests the new bridge by jumping on it",
+   "day": "Carries planks for people who do not talk to him, and does not mention it",
+   "dusk": "Stands at the edge of the count and does not answer",
+   "night": "Writes letters to towns, and tries to sound less rude"
+  },
+  "gives": "What the Loosed really want, safe passage past two of their patrols in world 4, and the quest \"A Seat for the Hood\".",
+  "quest": {
+   "name": "A Seat for the Hood",
+   "text": "The town votes if Mikkel may stay. He will not say a word for himself. You can speak for him and tell them who held the bridge, or you can push him forward and let him speak badly. If you speak, he may stay, and people are polite to him. If he speaks, it takes a long time, and he says the wrong thing twice. Then Enid gets up from the other side of the beam, walks across and sits down next to him. After that people are not polite. They are normal."
+  },
+  "stats": {
+   "strength": 5,
+   "wit": 2,
+   "nerve": 3,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Puts his red thread into your hand. The cutters of the Loosed let you pass once in each stage"
+   ],
+   [
+    "5",
+    "Selma calls his name in the evening count. He needs three tries to answer. He goes into any helm crew that will have him"
+   ]
+  ],
+  "first_seen": "c15"
+ },
+ {
+  "id": "npc_tearunner",
+  "name": "Esko Trivet",
+  "age": 17,
+  "work": "Tea runner, by rope and by yard",
+  "lives": "A hammock between two masts, moved each week for the view",
+  "look": "Skinny, dark skin, short twists of hair with brass rings, one trouser leg rolled up. A round tray with nine cups on the tips of his fingers, always.",
+  "personality": "Shows off, bets on everything, pays his debts. Never still, never spills.",
+  "story": "Esko carries tea to people who work at the far ends of the town. He runs along the ropes with a full tray, and since he was twelve he has not spilled a drop, except once. He has never seen a road. He asks each guest how it is to walk on something that does not answer. In chapter 15 he runs the longest way of his life, from house to house on the falling side, and knocks on each door. He still has the tray with him.",
+  "wants": "To run on a road once, for a whole day, in one direction.",
+  "secret": "The one time that he spilled, it was on Moira, during a vote. She jumped up, the beam tipped, and that is why the town has no second bathhouse.",
+  "voice": "Fast, with bets in it. \"Two buttons that I am back before it is cold. Three that you are not.\"",
+  "day": {
+   "dawn": "Tries out a new rope with an empty tray",
+   "day": "Runs tea to forty places and takes bets on the time",
+   "dusk": "Brings Selma her tea in the middle of the count, without a sound",
+   "night": "Lies in his hammock and asks Agda questions about needles"
+  },
+  "gives": "Fast travel inside Tarpaulin, small bets with small prizes, and the quest \"Nine Cups\".",
+  "quest": {
+   "name": "Nine Cups",
+   "text": "Emmet has nine orders and one runner with a sprained foot. You carry the tray through the town, over ropes and past damplings. You can run and arrive with half of the tea, or walk and arrive with full cups that are cold. The people on the way remember it. If you were fast, Esko makes you an honorary runner, and the ropes of the town are open to you. If the cups were full, the old people tell you things over them that nobody tells to somebody in a hurry."
+  },
+  "stats": {
+   "strength": 3,
+   "wit": 3,
+   "nerve": 4,
+   "heart": 1
+  },
+  "trust": [
+   [
+    "3",
+    "Sets up a rope from the Lantern Kite to the tea house. Tea arrives hot on the ship"
+   ],
+   [
+    "5",
+    "Goes into a helm crew as its messenger, with the big needle in his belt and the tray in his hand"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_glassdiver",
+  "name": "Averil Sund",
+  "age": 31,
+  "work": "Storm glass picker, on the underside of the town",
+  "lives": "A cabin that hangs below the lowest deck. The door is in the floor",
+  "look": "Wiry, freckled, sea-blue scarf around cropped fair hair, thick gloves with burn marks. She hangs by her knees and talks to you upside down, eye to eye.",
+  "personality": "Cheerful, loud, careless about everything but her line. Bored by any place with a floor.",
+  "story": "Lightning leaves warm glass on everything that hangs under the town, and Averil goes down after each storm and picks it like fruit. She sees more of the great chain than anybody else. A few days before the end she saw chalk marks on one link, with neat numbers beside them. She thought that children had made them, and she told it as a funny story at supper. When the low half falls, her cabin is the first thing to go. She sells what was in her pockets and gives the coins to the people who had no pockets.",
+  "wants": "To find a piece of glass that is still lightning inside.",
+  "secret": "She remembers the chalk marks each night. She has told nobody, except once, upside down, to Otta.",
+  "voice": "Loud, over imaginary wind. \"MORNING! Mind the knife. No, the other knife.\"",
+  "day": {
+   "dawn": "Climbs down before the glass is cold",
+   "day": "Picks, sorts and swears happily under everybody's feet",
+   "dusk": "Sells glass from her pockets on the Cup Deck",
+   "night": "Hangs under the town and looks down. She says that it is the best seat"
+  },
+  "gives": "The glass shop: storm glass, trades for other cores, and lightning charms. The quest \"A Voice in the Glass\".",
+  "quest": {
+   "name": "A Voice in the Glass",
+   "text": "Averil has found a piece of glass with a voice in it. It is a captain from the night of the storm, and he says one sentence to his wife. You find the ship by the sound of the bell in the background, and then the family. You can give them the glass, or you can tell them the sentence and keep the glass for Anselm, who has asked for it so politely. The family listens to it until the glass is silent. Anselm finds the storm in it, forty years younger, and one more line of a lost hymn."
+  },
+  "stats": {
+   "strength": 4,
+   "wit": 2,
+   "nerve": 5,
+   "heart": 2
+  },
+  "trust": [
+   [
+    "3",
+    "Shows you the shelf under the town where lightning strikes twice"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and works on the outside, where nobody else wants to be. She checks each link, and she reports each mark"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_painter",
+  "name": "Mirela Stroud",
+  "age": 47,
+  "work": "Paints the faces of figureheads",
+  "lives": "A workshop full of noses, on the high side",
+  "look": "Plump, olive skin, black hair with a stripe of blue paint, a coat stiff with sixty colours. A brush in her mouth, another one behind each ear.",
+  "personality": "Curious and frank. Looks at your face a little too long, then tells you what is wrong with it.",
+  "story": "Salt and fog eat the paint, so each spring Mirela gives the figureheads their faces again. For years she painted all of them with a smile. Then one night the wooden lady of the Nearly There stood at her door and pointed to her own mouth. Mirela painted it straight, and the lady went home. Since then she asks first. After the fall she paints the faces of the fallen houses on the rail of the high side, door by door, until somebody stands in front of each of them.",
+  "wants": "To paint Dame Promise. She has tried nine times, and each time the eyes looked past her.",
+  "secret": "She smiles at people because it is good for business. She painted herself once, and she did not hang it up.",
+  "voice": "Frank, with a brush between her teeth. \"Hold still. You look like somebody who says that he is fine.\"",
+  "day": {
+   "dawn": "Mixes colours and names them after people",
+   "day": "Hangs in front of a figurehead and asks how it slept",
+   "dusk": "Sits at the rail and draws those who answer the count",
+   "night": "Paints by lamplight. The figureheads come and watch"
+  },
+  "gives": "Coat colours for the heroes, a chart of all figureheads and where they walk at night, and the quest \"An Honest Face\".",
+  "quest": {
+   "name": "An Honest Face",
+   "text": "A headlong from the ship Good Enough stands in Mirela's shop and will not go. It wants a new face, but it cannot say which one. You can ask for a brave face or for a tired one. The brave one runs in front of the party in each fight in the Mast Forest and knocks down one enemy. The tired one goes to sleep in the shop for the first time in forty years. Then the other headlongs come one by one, sit down beside it, and there are fewer of them in the forest."
+  },
+  "stats": {
+   "strength": 2,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Paints a small portrait of your leader for the crew book. It looks like the hero on a good day"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and paints a face on the helm, so that nobody has to steer alone"
+   ]
+  ],
+  "first_seen": "c11"
+ },
+ {
+  "id": "npc_novice",
+  "name": "Marlo Hush",
+  "age": 11,
+  "work": "Novice of the Listeners, for the time being",
+  "lives": "A cell on the reef, with a pillow for the moments when he must talk",
+  "look": "Round face, dark skin, big ears, a grey robe that somebody else will grow out of first. One hand is always on the way to his own mouth.",
+  "personality": "Cannot stop talking. Knows it. Apologises for it, at length.",
+  "story": "Marlo was left on the reef with a note that said: he talks. The Listeners thought that this was a test. He has learned to be silent for nine seconds, which is the record of the year. The others hear the storm, the stones and the rain. Marlo hears the people: who is sad, who is hungry, and who has forgotten his own birthday. When the choir stops, he is the first person who says something, and the oldest Listener laughs. Nobody knew that she could.",
+  "wants": "Somebody who asks him a question and means it.",
+  "secret": "In his sleep he is completely quiet. The Listeners stand at his door and worry.",
+  "voice": "A river. \"I will be brief. That is what I always say first, and then I notice that...\"",
+  "day": {
+   "dawn": "Tries to be silent. Breakfast ends it",
+   "day": "Carries weather glasses, drops one, tells it that it was a good glass",
+   "dusk": "Tells the stones what happened today, so that they do not miss anything",
+   "night": "Asleep, silent, with one foot out of the bed"
+  },
+  "gives": "A guide through the reef, all secrets that he should keep, and the quest \"Nine Seconds\".",
+  "quest": {
+   "name": "Nine Seconds",
+   "text": "The Listeners will accept Marlo if he keeps quiet for one whole storm. He asks you to sit beside him. You can help him to hold out: you ask nothing, and you hold his hand when it goes to his mouth. Or you ask him what he hears. If he holds out, he becomes a Listener and hears a line of the old hymn that everybody else has talked over. If he answers you, he becomes something that the reef never had: its speaker, who tells the towns what the Listeners know."
+  },
+  "stats": {
+   "strength": 1,
+   "wit": 4,
+   "nerve": 2,
+   "heart": 4
+  },
+  "trust": [
+   [
+    "3",
+    "Tells you where each enemy on the reef sleeps, and what it dreams"
+   ],
+   [
+    "5",
+    "Goes into a helm crew and passes the orders on. Nobody has ever missed a word from him"
+   ]
+  ],
+  "first_seen": "c13"
+ }
+]

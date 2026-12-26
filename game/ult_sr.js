@@ -1,0 +1,41 @@
+// Horizons: the ultimates of the 35 SR heroes. The movements are in ult_sr_moves.js, the drawn things in ult_sr_shapes.js, the bridge to ult.js in ult_sr_play.js. Order of the scripts: ult.js, shapes, moves, play, this file.
+// pre = seconds of quiet before the first hit, rest = what glows on the ground after it, sound = kind of sound
+(function(){
+'use strict';
+const S=window.HZULTSR,A=(id,o)=>window.HZULT.add(id,S.entry(id,o));
+A('lemuel',{pre:0.5,rest:'crack',sound:'fall'});
+A('ondra',{pre:0.5,rest:'none',sound:'beam'});
+A('magda',{pre:0.45,rest:'light',sound:'rise'});
+A('minnow',{pre:0.5,rest:'light',sound:'bell'});
+A('lucinda',{pre:0.5,rest:'crack',sound:'fall'});
+A('clement',{pre:0.5,rest:'fire',sound:'sweep'});
+A('elba',{pre:0.45,rest:'fire',sound:'beam'});
+A('henning',{pre:0.55,rest:'fire',sound:'iron'});
+A('hollis',{pre:0.5,rest:'fire',sound:'rise'});
+A('una',{pre:0.5,rest:'none',sound:'fall'});
+A('norbert',{pre:0.5,rest:'snow',sound:'storm'});
+A('valda',{pre:0.45,rest:'none',sound:'sweep'});
+A('nestor',{pre:0.45,rest:'ice',sound:'rise'});
+A('jovita',{pre:0.55,rest:'ink',sound:'fall'});
+A('jessamy',{pre:0.55,rest:'none',sound:'ink'});
+A('prosper',{pre:0.55,rest:'ink',sound:'iron'});
+A('tekla',{pre:0.5,rest:'ink',sound:'ink'});
+A('torben',{pre:0.6,rest:'ink',sound:'ink'});
+A('rhoda',{pre:0.45,rest:'crack',sound:'iron'});
+A('gritta',{pre:0.5,rest:'crack',sound:'iron'});
+A('dessa',{pre:0.45,rest:'none',sound:'iron'});
+A('derrick',{pre:0.5,rest:'crack',sound:'fall'});
+A('kerris',{pre:0.5,rest:'light',sound:'storm'});
+A('sefton',{pre:0.4,rest:'crack',sound:'storm'});
+A('signe',{pre:0.45,rest:'light',sound:'storm'});
+A('sunnifer',{pre:0.5,rest:'light',sound:'storm'});
+A('alda',{pre:0.45,rest:'light',sound:'sweep'});
+A('yola',{pre:0.45,rest:'snow',sound:'rise'});
+A('florin',{pre:0.45,rest:'water',sound:'sweep'});
+A('yetta',{pre:0.55,rest:'light',sound:'sweep'});
+A('leander',{pre:0.6,rest:'fire',sound:'beam'});
+A('honoria',{pre:0.45,rest:'none',sound:'ink'});
+A('erasmus',{pre:0.45,rest:'water',sound:'sweep'});
+A('sixten',{pre:0.55,rest:'none',sound:'bell'});
+A('jarmila',{pre:0.6,rest:'crack',sound:'storm'});
+})();

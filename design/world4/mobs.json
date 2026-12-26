@@ -1,0 +1,474 @@
+[
+ {
+  "id": "followfoot",
+  "name": "Followfoot",
+  "force": "Frost",
+  "role": "Trapper",
+  "size": "small",
+  "look": "A round heap of snow, knee high, with a small blue wool cap. Two deep black boot prints are its eyes, one a little higher. Behind it runs a neat line of prints. No feet, no mouth.",
+  "story": "So many people walked away on the Slag Road that the snow kept their steps. The steps are lonely and want somebody to follow. If you turn back, they think that you have come home.",
+  "personality": "Very polite. It walks last in your line and stops when you stop. If you turn round, it looks at the sky.",
+  "stats": {
+   "hp": 0.8,
+   "attack": 0.85,
+   "defence": 0.7,
+   "speed": 2.4,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Same Boots",
+    "warn": 45,
+    "factor": 0.7,
+    "shape": "line",
+    "size": 4,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "The last steps of the team light up red and freeze. Whoever stands on them goes slow."
+   },
+   {
+    "name": "Snow Nudge",
+    "warn": 36,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 1.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It leans on you with its whole weight, like a tired friend."
+   }
+  ],
+  "trick": "It walks exactly where the team walked, five steps behind. Walk out across a red floor, and it walks right into it.",
+  "drop": "common"
+ },
+ {
+  "id": "committen",
+  "name": "Committen",
+  "force": "Frost",
+  "role": "Swarm",
+  "size": "small",
+  "look": "A thick grey felt mitten with a bright red thumb. It stands on its cuff like a small bell and raises the thumb to vote. Two frozen drops of snow are the eyes. One in each group wears a tiny paper hat.",
+  "story": "Forty mittens hung in the shed when the strikers met there, and they heard every speech. The people left. The mittens never closed the meeting. Now they vote on everything, also on you.",
+  "personality": "There is always one that votes against. The others know which one, and sigh.",
+  "stats": {
+   "hp": 0.4,
+   "attack": 0.6,
+   "defence": 0.5,
+   "speed": 3.6,
+   "poise": 12
+  },
+  "attacks": [
+   {
+    "name": "All in Favour",
+    "warn": 39,
+    "factor": 0.7,
+    "shape": "arc",
+    "size": 1.2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "All thumbs point at one hero. Then all of them slap that hero at the same time."
+   }
+  ],
+  "trick": "An odd number votes and strikes together. An even number cannot agree and argues for three seconds. Count them, then tap the right one.",
+  "drop": "common"
+ },
+ {
+  "id": "eavesdrop",
+  "name": "Eavesdrop",
+  "force": "Frost",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A long pale blue icicle that hangs with its point down. Near the top two folds of ice look like big ears. One white eye slides up and down inside. After the fall it stands in the floor, eye wide open.",
+  "story": "The icicles over the Slag Road and the mine have listened to people for centuries. They love talk and cannot bear shouting. When somebody gets loud, they come down to ask for quiet.",
+  "personality": "Loves gossip. It leans closer when heroes chat, and forgets that it is not a good idea to lean.",
+  "stats": {
+   "hp": 0.7,
+   "attack": 1.15,
+   "defence": 0.6,
+   "speed": 0,
+   "poise": 30
+  },
+  "attacks": [
+   {
+    "name": "Point of Order",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 1.5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It drops on the hero who used the last skill and sticks in the floor for four seconds."
+   },
+   {
+    "name": "Sharp Remark",
+    "warn": 40,
+    "factor": 0.8,
+    "shape": "shot",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It spits one splinter of ice at the loudest hero."
+   }
+  ],
+  "trick": "On the roof nobody can hit it. Use a skill and walk out of the red circle, and it falls where you stood. Now it is stuck, and takes 50% more damage.",
+  "drop": "common"
+ },
+ {
+  "id": "brimful",
+  "name": "Brimful",
+  "force": "Ember",
+  "role": "Helper",
+  "size": "large",
+  "look": "A round copper field kitchen on two cart wheels, with a chimney like a tall hat. The lid claps like a mouth. One long ladle arm. Two orange fire holes are the eyes. Steam, soup drips, one checked cloth.",
+  "story": "This kitchen fed the road crews and was told that nobody may go away hungry. The crews left. It rolls through the snow and feeds everything that it meets, at high speed.",
+  "personality": "Cannot hear the word no. If you say that you are full, it takes the bigger ladle.",
+  "stats": {
+   "hp": 1.4,
+   "attack": 0.8,
+   "defence": 0.9,
+   "speed": 1.7,
+   "poise": 80
+  },
+  "attacks": [
+   {
+    "name": "Mind, It Is Hot",
+    "warn": 48,
+    "factor": 0.9,
+    "shape": "zone",
+    "size": 2,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "A full ladle of boiling soup lands on the floor in front of you. It really wanted to hit your bowl."
+   },
+   {
+    "name": "Lid Clap",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "arc",
+    "size": 1.8,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It claps its lid in your face. That is how it says good morning."
+   }
+  ],
+  "trick": "Every five seconds it feeds one friend. Bowl one heals, bowl two makes strong and slow, bowl three sends to sleep. Beat it early, or wait and be patient.",
+  "drop": "common"
+ },
+ {
+  "id": "peckaxe",
+  "name": "Peckaxe",
+  "force": "Iron",
+  "role": "Melee",
+  "size": "small",
+  "look": "A miner's pickaxe that stands upright like a thin bird. The iron head is head and beak, the wooden handle is the body. Two bent nails are the legs. A yellow lamp glows where an eye would be.",
+  "story": "Twelve years ago the miners dropped their picks and ran. The picks were left in the middle of a stroke. They still peck for ore, and everything that shines a little is ore to them.",
+  "personality": "Works fast and proud. Stops after each hole and looks round to see if somebody noticed.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 1.05,
+   "defence": 0.85,
+   "speed": 3.0,
+   "poise": 40
+  },
+  "attacks": [
+   {
+    "name": "One, Two",
+    "warn": 36,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 1.4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Two short pecks from above, one after the other."
+   },
+   {
+    "name": "And Three",
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "line",
+    "size": 2.5,
+    "answer": "either",
+    "effect": "cracked",
+    "text": "It takes a run and brings the whole beak down."
+   }
+  ],
+  "trick": "The third peck always sticks in the floor for two seconds. Count to three and walk out of the line, or turn the front to it. Then hit.",
+  "drop": "common"
+ },
+ {
+  "id": "tiptub",
+  "name": "Tiptub",
+  "force": "Iron",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "A dented iron ore cart on four small wheels, open on top. Two lamps at the front are the eyes, one is out. Rust red with a white number. Inside lies one lonely lump of ore that jumps at each turn.",
+  "story": "Each tub had to bring one load to the lift, and the lift stopped. They have carried the same lump up and down for twelve years. They would give it to anybody who signs for it.",
+  "personality": "Always late, always in a hurry, never knows where to. Rings a small bell after the crash, not before.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.1,
+   "defence": 1.1,
+   "speed": 4.8,
+   "poise": 55
+  },
+  "attacks": [
+   {
+    "name": "Mind Your Back",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 8,
+    "answer": "either",
+    "effect": "none",
+    "text": "It races down the rail, scoops up everybody in its way and carries them to the other end."
+   }
+  ],
+  "trick": "It only runs in a straight line, and hits enemies too, so walk out and let it. Or turn the front to it in time: it tips over and lies open for three seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "fibgauge",
+  "name": "Fibgauge",
+  "force": "Ink",
+  "role": "Helper",
+  "size": "medium",
+  "look": "A big round pressure gauge on three thin pipe legs. White face, a painted black smile below, one long needle as a nose. The red part of the dial is painted over in green. Paint drips.",
+  "story": "The masters did not like what the gauges said, so a painter came. Since then the gauges say what people want to hear. At night they whisper the true numbers to each other.",
+  "personality": "Agrees with everybody. Its smile is painted, but the needle trembles when it lies, which is always.",
+  "stats": {
+   "hp": 0.75,
+   "attack": 0.7,
+   "defence": 0.8,
+   "speed": 2.2,
+   "poise": 35
+  },
+  "attacks": [
+   {
+    "name": "Good News",
+    "warn": 45,
+    "factor": 0.0,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It lights up a field and says that all is well there. An enemy in it hits 30% harder for six seconds. Walk out, and your enemies follow you out of it."
+   },
+   {
+    "name": "Hot Air",
+    "warn": 39,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 2.5,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "It lets off a little steam and says that this is normal."
+   }
+  ],
+  "trick": "While it stands, all enemy health bars are wrong and most of them say full. Beat it first, and the true bars come back.",
+  "drop": "common"
+ },
+ {
+  "id": "bedbrick",
+  "name": "Bedbrick",
+  "force": "Ember",
+  "role": "Melee",
+  "size": "small",
+  "look": "A fat brick in a striped flannel bag with a string at the neck, like a small person in a nightshirt. Two tiny feet of flannel. The brick glows orange through the cloth. Two sleepy holes are the eyes.",
+  "story": "In Quench each bed gets a hot brick against cold feet. The long shift keeps the beds empty. The bricks waited three nights, and then they went out to look for the feet.",
+  "personality": "Means well. Runs at your toes with open arms, and is hurt when you jump.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 0.95,
+   "defence": 0.9,
+   "speed": 2.9,
+   "poise": 38
+  },
+  "attacks": [
+   {
+    "name": "Toe Toast",
+    "warn": 36,
+    "factor": 0.9,
+    "shape": "arc",
+    "size": 1.3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It throws its arms around your feet."
+   },
+   {
+    "name": "Nice and Warm",
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "It lies down, glows white and warms the whole floor round it."
+   }
+  ],
+  "trick": "It gets hotter while nobody hits it. Dull orange hits softly, white hits hard. Snow or one skill makes it dull again.",
+  "drop": "common"
+ },
+ {
+  "id": "hobmother",
+  "name": "Hobmother",
+  "force": "Ember",
+  "role": "Defender",
+  "size": "large",
+  "look": "A wide black iron stove that walks on four curved legs, broad as a table. A round glass oven door is her belly, red light behind it. Two tap knobs are the eyes. A kettle sits on her head like a bun.",
+  "story": "She stood in the rest room, and cold people leaned on her. The long shift took the rest away. She went to look for them, and now everybody who shivers must come inside.",
+  "personality": "Calls everyone small. Gets very angry when somebody hits a guest.",
+  "stats": {
+   "hp": 1.8,
+   "attack": 1.1,
+   "defence": 1.3,
+   "speed": 1.3,
+   "poise": 110
+  },
+  "attacks": [
+   {
+    "name": "Come In, You Are Freezing",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "cone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "The oven door opens and all the warmth of a long winter comes out at once."
+   },
+   {
+    "name": "Out of My Kitchen",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 1.8,
+    "answer": "turn",
+    "effect": "none",
+    "text": "She pushes you away with her whole front."
+   }
+  ],
+  "trick": "She takes the weakest enemy into her oven, safe from every hit. After six seconds it comes out hot and strong. Hit her with two skills before that, and it falls out asleep.",
+  "drop": "common"
+ },
+ {
+  "id": "tosstong",
+  "name": "Tosstong",
+  "force": "Ember",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "Long smith's tongs that walk on their two handles like stilts. The jaws are the head, a bolt is the one eye. Between the jaws sits a rivet that glows yellow. Leather straps like a small scarf.",
+  "story": "Riveters throw hot rivets, and a partner catches them in a bucket. The partners went home sick, one after the other. The tongs still throw, and they are glad about everyone who stands where a partner stood.",
+  "personality": "Throws with style. If nobody catches the rivet, it hangs its jaws and starts to pick up the pieces.",
+  "stats": {
+   "hp": 0.7,
+   "attack": 1.05,
+   "defence": 0.7,
+   "speed": 2.6,
+   "poise": 28
+  },
+  "attacks": [
+   {
+    "name": "Heads Up",
+    "warn": 42,
+    "factor": 1.0,
+    "shape": "shot",
+    "size": 7,
+    "answer": "turn",
+    "effect": "burn",
+    "text": "A glowing rivet flies in a high, friendly curve to the hero it likes best."
+   },
+   {
+    "name": "Pick Up the Pieces",
+    "warn": 45,
+    "factor": 0.8,
+    "shape": "arc",
+    "size": 1.8,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It bends down fast to collect a lost rivet and pinches everything that lies or stands there."
+   }
+  ],
+  "trick": "Turn the front to it in time, and the rivet flies back. The thrower catches it, is delighted, and stands still for two seconds.",
+  "drop": "common"
+ },
+ {
+  "id": "clockstamp",
+  "name": "Clockstamp",
+  "force": "Echo",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A tall time clock of dark wood that walks on four short legs. White clock face, no hands left. A card slot is the mouth. One thick iron stamp arm. On top sits a brass whistle like a small hat.",
+  "story": "It wrote down when people came and when they went home. The new order left only the first half. A clock that cannot say the end of a day gets very strict about the middle.",
+  "personality": "Notes everything. Stamps your forehead when you come late, and stamps itself when it is wrong.",
+  "stats": {
+   "hp": 2.0,
+   "attack": 1.3,
+   "defence": 1.1,
+   "speed": 1.1,
+   "poise": 120
+  },
+  "attacks": [
+   {
+    "name": "Clocked In",
+    "warn": 57,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "The stamp comes down. The hero below wears a small number and is slow for two seconds."
+   },
+   {
+    "name": "Late Again",
+    "warn": 54,
+    "factor": 1.1,
+    "shape": "ring",
+    "size": 4,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "It blows its whistle. A ring of noise runs out and takes the strength from everyone it meets."
+   }
+  ],
+  "trick": "Stand still beside it for more than two seconds, and it whistles. Then all enemies run to the team. Walk in, turn the front for the stamp, walk away again.",
+  "drop": "common"
+ },
+ {
+  "id": "burner",
+  "name": "Loosed Burner",
+  "force": "Storm",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "A quick person of the Loosed in a leather apron and thick boots. A round welding mask with a calm face painted on it. A small blue-white flame on a long pipe, a tank on the back, a cheese sandwich on the tank.",
+  "story": "Most of them made chains for a living. One day they read Isaura's sums and did not go to work. They have been awake for three days to save five isles, and here you come up the stairs.",
+  "personality": "Says sorry behind the mask. When beaten, sits down, takes the mask off and asks if there is any soup.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 1.0,
+   "defence": 0.7,
+   "speed": 4.0,
+   "poise": 32
+  },
+  "attacks": [
+   {
+    "name": "Cut Off",
+    "warn": 39,
+    "factor": 1.0,
+    "shape": "line",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A quick run with the blue flame in front. It cuts through shields as if they were butter, but not past a bow that points at it."
+   },
+   {
+    "name": "Stand Back, Please",
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 2.5,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "The flame opens wide and hisses. Everybody on the building site knows what that means."
+   }
+  ],
+  "trick": "A hero that it hits is cut off: the rope goes grey for five seconds, with no ultimate. When a rope is gold, use it soon, or keep the front on the flame.",
+  "drop": "common"
+ }
+]

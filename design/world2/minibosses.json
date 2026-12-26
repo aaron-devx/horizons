@@ -1,0 +1,652 @@
+[
+ {
+  "id": "window_nine",
+  "name": "Window Nine",
+  "title": "The one that is back in five minutes",
+  "chapter": 6,
+  "stage": 3,
+  "force": "Echo",
+  "role": "Defender",
+  "size": "large",
+  "look": "A ticket booth of white wood that walks on four turned table legs. A brown shutter is its closed eye. Behind it burns a small warm light. A sign hangs on a nail: BACK IN FIVE MINUTES. A counter shelf is its lower lip.",
+  "story": "Thirty years ago the clerk of window nine went out for tea. While he was away, the office decided to close the window and told everybody except the window. Since then it has waited behind its shutter with the light on. It gets up at night and walks through the hall to look for him. When people come close, it is ashamed that it cannot help them, and it shuts.",
+  "personality": "Nervous and very correct. It coughs before it hits you. The cough sounds like a stamp.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 0.9,
+   "defence": 1.2,
+   "speed": 1.6,
+   "poise": 0.9
+  },
+  "phases": [
+   "Closed: the shutter takes most of the damage. After each of its attacks it opens for a moment to see who is there, and the light inside is free.",
+   "Open too often: under half health the shutter hangs on one hinge. It opens longer, and it pushes its counter at everybody like a drawer."
+  ],
+  "attacks": [
+   {
+    "name": "Shutter",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The shutter drops like a flat hand on whoever stands at the counter. The white star shines on the sign first."
+   },
+   {
+    "name": "Counter Push",
+    "warn": 54,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "The whole counter shoots forward over a red strip."
+   },
+   {
+    "name": "Take a Seat",
+    "warn": 60,
+    "factor": 0.6,
+    "shape": "circle",
+    "size": 2,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "Small chairs fall from the ceiling. Whoever is under one has to sit for a moment."
+   }
+  ],
+  "trick": "Damage to the wood is small. Damage to the light is full. Save your skill points, block its hit, and spend them all at the open window.",
+  "weak_moment": "For 2 seconds after each attack the shutter is up and the light looks out. Turn the front to Shutter in time, and it stays open for 4 seconds.",
+  "ends": "The shutter goes up and stays up. Window Nine takes Brisa's crumpled form and stamps it: APPROVED. It is the only yes that the party gets in this building. The light stays on all night.",
+  "drop": "boss"
+ },
+ {
+  "id": "forty_first_step",
+  "name": "The Forty-First Step",
+  "title": "The step that you thought was there",
+  "chapter": 6,
+  "stage": 6,
+  "force": "Echo",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "One wide step of white stone, worn down in the middle like a smile. It moves on two long legs made of grey footprints, hundreds of them on top of each other. Two small cracks above the smile are the eyes.",
+  "story": "The Great Stair had forty-one steps. Then the plan was drawn again and somebody counted forty, so a mason took one out, because the plan is never wrong. Since that day everybody in Inkstair stumbles at the top, because their feet remember it. The step remembers them too, all of them, by weight. At night it lies down in different places and hopes that a foot will come.",
+  "personality": "Quiet and playful, like a child who hides and wants to be found.",
+  "stats": {
+   "hp": 0.85,
+   "attack": 0.95,
+   "defence": 1.0,
+   "speed": 4.0,
+   "poise": 0.9
+  },
+  "phases": [
+   "It lies flat between real steps and jumps up under your feet. The real steps have a shadow. This one has none.",
+   "The lamps are dark. It runs around the party on its footprints, and each footprint lights up for a moment."
+  ],
+  "attacks": [
+   {
+    "name": "Stumble",
+    "warn": 42,
+    "factor": 0.9,
+    "shape": "circle",
+    "size": 1.6,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "It is suddenly under your foot, or suddenly not. The white star shows where it will jump up. Turn there, and the hero at the bow does not fall."
+   },
+   {
+    "name": "Down the Stairs",
+    "warn": 54,
+    "factor": 1.5,
+    "shape": "line",
+    "size": 6,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It slides down the whole flight like a sledge."
+   },
+   {
+    "name": "All Those Feet",
+    "warn": 60,
+    "factor": 1.3,
+    "shape": "ring",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Every footprint that ever stood on it stamps once. The sound goes out in a ring."
+   }
+  ],
+  "trick": "Look for the step without a shadow and tap it. If the team hits it while it hides, it falls on its back.",
+  "weak_moment": "After Down the Stairs it lies at the bottom with its legs in the air for 3 seconds. It laughs, so you can find it in the dark.",
+  "ends": "Otta and Brisa carry it to the top of the stair and set it into the gap. It fits. Teo walks up in the dark and does not stumble. Next morning the whole town arrives upstairs one step earlier than it expected.",
+  "drop": "boss"
+ },
+ {
+  "id": "my_dearest",
+  "name": "My Dearest",
+  "title": "The moth that ate nine hundred love letters",
+  "chapter": 7,
+  "stage": 3,
+  "force": "Wind",
+  "role": "Shooter",
+  "size": "large",
+  "look": "A cream-white moth as wide as a cart. Handwriting in many hands covers her wings, some lines crossed out, some with a heart. Rose fur collar, big black eyes, two feelers like quill pens. A pressed flower sticks to one wing.",
+  "story": "Twenty-two summers ago the post cart lost its way, and a whole season of love letters lay in the wood. A small moth ate one, and it was the sweetest thing that she had ever eaten, so she ate nine hundred. Now she is as wide as a cart and can only speak in words from those letters. She means every one of them. Nobody has ever stayed long enough to answer.",
+  "personality": "She says MY DEAREST to everyone. She is truly glad to see you, and she is far too big for it.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 0.95,
+   "defence": 0.85,
+   "speed": 3.2,
+   "poise": 0.85
+  },
+  "phases": [
+   "The kind letters: MY DEAREST. THE WEATHER IS FINE. She flies wide circles and sends lines of writing across the clearing.",
+   "The last letters of the summer: IT IS NOT YOUR FAULT. PLEASE SEND BACK MY BOOKS. She covers the lamp, and only the writing on her wings glows."
+  ],
+  "attacks": [
+   {
+    "name": "Dear You",
+    "warn": 45,
+    "factor": 1.1,
+    "shape": "line",
+    "size": 7,
+    "answer": "turn",
+    "effect": "none",
+    "text": "One long line of handwriting flies from her wing and cuts like a fine thread."
+   },
+   {
+    "name": "Embrace",
+    "warn": 54,
+    "factor": 1.4,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "slow",
+    "text": "She folds both wings around whoever stands in front. It is meant well."
+   },
+   {
+    "name": "With All My Heart",
+    "warn": 66,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 3.2,
+    "answer": "walk",
+    "effect": "none",
+    "text": "She drops from above on a red heart on the ground. She thinks that it is romantic."
+   },
+   {
+    "name": "P.S.",
+    "warn": 48,
+    "factor": 0.8,
+    "shape": "cone",
+    "size": 4,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "One more small gust, always after the last attack, when you think that she is done."
+   }
+  ],
+  "trick": "After each big attack comes a P.S. Do not walk back in too early. Wait for it, then tap her.",
+  "weak_moment": "After the P.S. she lands beside the lamp for 3 seconds to read her own wing. Hit her then.",
+  "ends": "She settles on Ilo's shoulder, much too large, and gives one sentence back: COME HOME, THE KEY IS UNDER THE BEAN POT. He writes it down. He knows that handwriting from many bills for beans.",
+  "drop": "boss"
+ },
+ {
+  "id": "old_highpost",
+  "name": "Old Highpost",
+  "title": "The box that a tree picked up",
+  "chapter": 7,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A round blue iron post box held high in the fork of a white tree that walks on its roots. The letter slot is a wide mouth. The box has two enamel plates as eyes: NEXT and COLLECTION. Birds nest on its cap.",
+  "story": "It was the last post box before the wood. A seed fell beside it, and the young tree grew under it and lifted it one hand each year. The children threw letters up for a while, until it was too high even for them. For seventy years it has looked down at people with letters in their hands and could not reach them. It no longer cares what it gets, if only somebody posts something.",
+  "personality": "Patient for years, then all at once not. After it swallows somebody it says a quiet, happy clunk.",
+  "stats": {
+   "hp": 1.15,
+   "attack": 1.1,
+   "defence": 1.1,
+   "speed": 1.3,
+   "poise": 1.2
+  },
+  "phases": [
+   "It bends its branches and picks up what it can reach: stones, parcels, one hero. The box is too high to hit until it bends.",
+   "The tree goes down on its knees. Now the box hangs at head height, swings and rings against the trunk."
+  ],
+  "attacks": [
+   {
+    "name": "Collection",
+    "warn": 54,
+    "factor": 0.7,
+    "shape": "arc",
+    "size": 3,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A branch reaches for one hero and posts them through the slot. Turn the front to it, and the hero at the bow holds on to the branch and stays out."
+   },
+   {
+    "name": "Root Step",
+    "warn": 48,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 2.4,
+    "answer": "turn",
+    "effect": "cracked",
+    "text": "One root comes up and goes down again on the same place."
+   },
+   {
+    "name": "Return Post",
+    "warn": 60,
+    "factor": 1.3,
+    "shape": "shot",
+    "size": 7,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It spits a hard bundle of old post at a red circle. Now and then there is a bird in it, who is fine."
+   },
+   {
+    "name": "Box Swing",
+    "warn": 57,
+    "factor": 1.8,
+    "shape": "line",
+    "size": 5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "The iron box swings down on a branch like a hammer."
+   }
+  ],
+  "trick": "While a hero is inside, the box is heavy and hangs lower, so everybody can reach it. Tap the box, not the tree. If Teo is inside, light comes out of the slot.",
+  "weak_moment": "After Box Swing the iron box lies on the ground for 3 seconds. Use your skills on it. After three skills it spits out whoever is inside.",
+  "ends": "The tree sets the box down on the ground, carefully, like a hat. The little door opens. Inside is one letter. It is quite new, and it has Ilo's name on it. He puts it in his bag and says nothing. By morning somebody has posted a second one.",
+  "drop": "boss"
+ },
+ {
+  "id": "parade_canopy",
+  "name": "The Parade Canopy",
+  "title": "The umbrella that was made for a crowd",
+  "chapter": 8,
+  "stage": 3,
+  "force": "Storm",
+  "role": "Melee",
+  "size": "large",
+  "look": "A parade umbrella as wide as a house, plum silk with gold fringe, twelve ribs. It walks on its tall carved pole and hops on each second beat. Two worn gold tassels hang low like tired eyes. The silk is patched on one side.",
+  "story": "The Registry ordered it for a parade fifty years ago, for twelve people to walk under, with music. Then the parade was called off because of rain. The largest umbrella on the isle was put into a shed because of rain. It has thought about this every day since then. When it rains now, it goes out and walks the whole way alone, exactly in time, and it bows at the end.",
+  "personality": "Full of dignity. It never leaves the white line, not even to hit you.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.0,
+   "defence": 0.95,
+   "speed": 2.4,
+   "poise": 1.0
+  },
+  "phases": [
+   "March: it walks along the white line, two steps and a hop. The hop is the attack. You can count it.",
+   "Finale: the wind gets under the silk. It opens wide, spins, and the gold fringe cuts the rain into needles."
+  ],
+  "attacks": [
+   {
+    "name": "Step, Step, Hop",
+    "warn": 45,
+    "factor": 1.4,
+    "shape": "circle",
+    "size": 2.4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The pole comes down on every third beat. The star shines on the second one."
+   },
+   {
+    "name": "Gold Fringe",
+    "warn": 54,
+    "factor": 1.3,
+    "shape": "ring",
+    "size": 4.5,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It spins, and all the water in the silk flies out in a ring. Close to the pole it is dry."
+   },
+   {
+    "name": "Grand Bow",
+    "warn": 60,
+    "factor": 1.8,
+    "shape": "arc",
+    "size": 3.6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It bows deeply to an empty stand. The bow weighs as much as a door."
+   }
+  ],
+  "trick": "Count its steps: two steps, then the white star. Between two hops, stand close to the pole. Under the silk it does not rain, and the team heals a little.",
+  "weak_moment": "After the Grand Bow it stays down for 3 seconds and waits for applause. There is none, so this is your moment.",
+  "ends": "It cannot stand any more. So the party carries the pole for the last hundred steps, in time. Teo has no hands today, so he counts the beat. Otta waves to nobody. A goat watches. At the end of the line the umbrella bows, and closes.",
+  "drop": "boss"
+ },
+ {
+  "id": "full_measure",
+  "name": "Full Measure",
+  "title": "The rain gauge that has a form to fill",
+  "chapter": 8,
+  "stage": 6,
+  "force": "Frost",
+  "role": "Shooter",
+  "size": "medium",
+  "look": "A tall glass tube on three thin brass legs with a wide brass funnel as a hat. Forty lines are cut into the glass. Cold blue water rises inside, and a cork with a small worried face swims on top.",
+  "story": "The weather office gave it a table with forty lines and said: a good day has forty fingers of rain. Nine years ago the clerk stopped coming, and some days were dry. The gauge had nothing to report and was afraid that it was broken, so it learned to make the rain itself. The farms below it have been wet since then. It is very proud of its numbers.",
+  "personality": "Conscientious. It reads its own number out loud before it hurts you: THIRTY-ONE. THIRTY-TWO.",
+  "stats": {
+   "hp": 0.9,
+   "attack": 1.05,
+   "defence": 0.9,
+   "speed": 2.0,
+   "poise": 0.95
+  },
+  "phases": [
+   "Filling: it calls small clouds and lets cold rain fall on the terrace. With each attack its water climbs five lines.",
+   "Over the line: it no longer stops at forty. The water runs over the funnel all the time and freezes on the stones."
+  ],
+  "attacks": [
+   {
+    "name": "Shower",
+    "warn": 48,
+    "factor": 1.0,
+    "shape": "zone",
+    "size": 2.6,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "A small cloud stops over a red floor and rains there, only there."
+   },
+   {
+    "name": "Reading",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "line",
+    "size": 6,
+    "answer": "turn",
+    "effect": "none",
+    "text": "Light falls through the glass and becomes one cold, sharp line."
+   },
+   {
+    "name": "Three Legs",
+    "warn": 42,
+    "factor": 1.3,
+    "shape": "arc",
+    "size": 2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It turns on one leg and kicks with the other two."
+   },
+   {
+    "name": "Forty",
+    "warn": 72,
+    "factor": 2.0,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "It kneels and pours out everything in one long wave."
+   }
+  ],
+  "trick": "Watch the water, not the legs. At line forty it must pour itself out in front. Walk the team behind it before that.",
+  "weak_moment": "After Forty it is empty and light, and it lies on its side for 4 seconds. This is the best moment of the fight.",
+  "ends": "It lies there and reads its own glass. There is nothing in it. It is terrified. Lubin takes the book, writes a round 0, and shows it. 'That is a number, too,' he says. The gauge looks at the zero for a long time. The clouds go away.",
+  "drop": "boss"
+ },
+ {
+  "id": "hushlamp",
+  "name": "The Hushlamp",
+  "title": "The one that says quiet, please",
+  "chapter": 9,
+  "stage": 3,
+  "force": "Echo",
+  "role": "Trapper",
+  "size": "large",
+  "look": "A reading lamp as tall as two people, with a long brass neck and a green glass shade as a bowed head. A single warm bulb is its eye. One thin brass arm holds a finger where a mouth would be. Its foot is a heavy desk.",
+  "story": "The Great Reading Room had two hundred readers a day, and somebody had to ask them to be quiet. The lamp did it so well that people first stopped talking there, then coughing, then coming. The last reader left ninety years ago with a book under his coat. The lamp still keeps the room quiet for him. It is quieter now than it ever wanted.",
+  "personality": "Polite until the ear is full. It straightens empty chairs in the middle of a fight.",
+  "stats": {
+   "hp": 1.0,
+   "attack": 1.1,
+   "defence": 1.0,
+   "speed": 1.4,
+   "poise": 1.05
+  },
+  "phases": [
+   "It listens. Each skill fills the small ear on the screen. Normal hits are quiet, and a few seconds without a skill empty the ear.",
+   "The bulb flickers, and the room is dark. The lamp hears only what happens inside its circle of light. A team that stands in the dark can be as loud as it likes."
+  ],
+  "attacks": [
+   {
+    "name": "Finger",
+    "warn": 45,
+    "factor": 1.3,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The long brass finger points at one hero and stops in their chest."
+   },
+   {
+    "name": "Green Light",
+    "warn": 57,
+    "factor": 1.1,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "weak",
+    "text": "The head comes down over a red circle and looks at you with great disappointment."
+   },
+   {
+    "name": "QUIET",
+    "warn": 75,
+    "factor": 2.0,
+    "shape": "ring",
+    "size": 6,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "Only when the ear is full. It says the word itself, very loudly, and is shocked by it."
+   }
+  ],
+  "trick": "A 3-point skill is three times as loud as a 1-point skill. Turn Auto skills off, because they cannot whisper. Or fill the ear on purpose, block QUIET, and use the long silence after it.",
+  "weak_moment": "After it has shouted QUIET, it holds its own finger to its own mouth for 4 seconds and does nothing else.",
+  "ends": "The bulb becomes soft. In the silence Otta sits down on one of two hundred chairs and turns a page. It is a small, good noise. The lamp bends over her shoulder so that she can see better.",
+  "drop": "boss"
+ },
+ {
+  "id": "bookends",
+  "name": "The Bookends",
+  "title": "Two halves of a good dog",
+  "chapter": 9,
+  "stage": 6,
+  "force": "Iron",
+  "role": "Melee",
+  "size": "large",
+  "look": "A stone dog in two halves, grey marble with a red collar painted on. The front half has big ears, paws and a serious face. The back half has two legs and a thick tail. Flat cut sides with a gold line. Books lie between them.",
+  "story": "A mason carved one dog and cut it through the middle, because the order said: two bookends. They were put at the two ends of the longest shelf, forty metres apart. The front half has looked straight ahead for two hundred years, and the back half has never seen anything at all. Both know that there is more of them somewhere. Every night they push a little.",
+  "personality": "The front half is serious and barks at books. The back half is happy all the time and does not know why.",
+  "stats": {
+   "hp": 1.2,
+   "attack": 1.05,
+   "defence": 1.1,
+   "speed": 2.6,
+   "poise": 1.1
+  },
+  "phases": [
+   "Forty metres: the halves stand left and right and push the shelf together. They share one health bar, and you choose which end you fight.",
+   "No shelf left: they can hear each other now. Both become faster, and the tail does not stop any more."
+  ],
+  "attacks": [
+   {
+    "name": "Push",
+    "warn": 60,
+    "factor": 1.7,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "cracked",
+    "text": "Both halves push. Everything between them gets the width of a book."
+   },
+   {
+    "name": "Bark",
+    "warn": 45,
+    "factor": 1.2,
+    "shape": "cone",
+    "size": 4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The front half barks. Stone dust and one loose page fly out."
+   },
+   {
+    "name": "Wag",
+    "warn": 42,
+    "factor": 1.5,
+    "shape": "arc",
+    "size": 2.8,
+    "answer": "turn",
+    "effect": "none",
+    "text": "The back half is glad that somebody is there. The tail weighs as much as a stove."
+   },
+   {
+    "name": "Kick the Shelf",
+    "warn": 54,
+    "factor": 1.0,
+    "shape": "zone",
+    "size": 3,
+    "answer": "walk",
+    "effect": "slow",
+    "text": "The back legs scratch, and a row of books falls on a red floor."
+   }
+  ],
+  "trick": "Tap one half, and the other one comes to help. Then walk to the middle: both follow you. When they come close to each other, both forget to attack.",
+  "weak_moment": "When both halves are within three tiles of each other, they stop for 3 seconds and listen. Lead them together.",
+  "ends": "The party takes the last book out from between them. The two halves slide together with a small click, and the gold line closes. The dog turns round three times, sees its own tail for the first time, and lies down on it.",
+  "drop": "boss"
+ },
+ {
+  "id": "no_such_person",
+  "name": "No Such Person",
+  "title": "The one that is made of struck names",
+  "chapter": 10,
+  "stage": 3,
+  "force": "Ink",
+  "role": "Fast disruptor",
+  "size": "medium",
+  "look": "The shape of a person, put together from hundreds of thin paper strips with a name on each. Violet ink runs between them like veins. No face, only a clean white oval. It wears the outline of the hero who leads.",
+  "story": "When the Registry strikes a name, a clerk cuts the line out of the book with a small knife, and the strip is swept into the Struck Room. A strip does not know that it is waste. It still says somebody. Over the years they leaned against each other until they stood up. Together they make a person, but none of them is sure which one.",
+  "personality": "Careful, like a guest who does not know if he was invited. It tries on your name and keeps the sleeves straight.",
+  "stats": {
+   "hp": 0.95,
+   "attack": 1.05,
+   "defence": 0.9,
+   "speed": 3.6,
+   "poise": 0.9
+  },
+  "phases": [
+   "It copies the leader's weapon in paper and tries out one name after the other. Each name is wrong.",
+   "It takes the leader's name. The name plate goes blank, the gold star moves to the wrong head, and the leader's bonus is gone until you win the name back."
+  ],
+  "attacks": [
+   {
+    "name": "Is It Me?",
+    "warn": 42,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2.2,
+    "answer": "turn",
+    "effect": "none",
+    "text": "It strikes the way that the leader strikes, one moment later."
+   },
+   {
+    "name": "Loose Names",
+    "warn": 51,
+    "factor": 1.0,
+    "shape": "cone",
+    "size": 4.5,
+    "answer": "walk",
+    "effect": "none",
+    "text": "A swarm of sharp paper strips flies out. Each one whispers one name."
+   },
+   {
+    "name": "Borrow",
+    "warn": 57,
+    "factor": 0.5,
+    "shape": "line",
+    "size": 5,
+    "answer": "turn",
+    "effect": "weak",
+    "text": "It reaches for your name plate. The hero at the bow can slap its hand away. If nobody does, it is your leader for 5 seconds."
+   }
+  ],
+  "trick": "When it carries your name, your heroes take it for the leader and do not hit it by themselves. Tap it. After three hits the name comes back.",
+  "weak_moment": "Right after a failed Borrow it looks at its empty hands for 3 seconds. If you turned the front in time, it looks for 5 seconds.",
+  "ends": "It does not fall. It comes apart, slowly, into two hundred and twelve names. Ilo kneels down and picks up each one. He reads all of them aloud, because somebody should. It takes until midnight. Nobody asks him to hurry.",
+  "drop": "boss"
+ },
+ {
+  "id": "great_seal",
+  "name": "The Great Seal",
+  "title": "The great seal of Tallymark",
+  "chapter": 10,
+  "stage": 6,
+  "force": "Ember",
+  "role": "Slow heavy",
+  "size": "large",
+  "look": "A huge brass wax press in the form of a fat sea animal: smooth body, flippers, long whiskers of brass wire, round dark eyes. Its flat belly carries the arms of the isle. Red wax smokes in a pan on its back.",
+  "story": "Three hundred years ago the Registry ordered a great seal for its papers from a smith who had never seen an office. He looked the word up in an old book, where a seal was an animal with whiskers that lives in the sea. He made it very well. Nobody living had ever seen the sea, so nobody could say that it was wrong. It has closed every important letter on the isle, with its belly.",
+  "personality": "Has great dignity and no idea why people smile. It barks once after each good stamp.",
+  "stats": {
+   "hp": 1.1,
+   "attack": 1.15,
+   "defence": 1.15,
+   "speed": 2.2,
+   "poise": 1.15
+  },
+  "phases": [
+   "Official business: it rises, drops on its belly and stamps the roof with red wax. The wax stays hot for some seconds.",
+   "Urgent business: rain makes the roof smooth. It slides from edge to edge on its belly and does not brake."
+  ],
+  "attacks": [
+   {
+    "name": "Stamp",
+    "warn": 57,
+    "factor": 1.7,
+    "shape": "circle",
+    "size": 3,
+    "answer": "walk",
+    "effect": "burn",
+    "text": "It drops on a red circle and leaves the arms of the isle there in hot wax."
+   },
+   {
+    "name": "Flipper",
+    "warn": 42,
+    "factor": 1.2,
+    "shape": "arc",
+    "size": 2.4,
+    "answer": "turn",
+    "effect": "none",
+    "text": "A short, offended slap to the side."
+   },
+   {
+    "name": "Belly Slide",
+    "warn": 54,
+    "factor": 1.6,
+    "shape": "line",
+    "size": 8,
+    "answer": "walk",
+    "effect": "none",
+    "text": "It slides across the whole roof. Everything that is not a chimney moves."
+   },
+   {
+    "name": "Whiskers",
+    "warn": 45,
+    "factor": 0.9,
+    "shape": "cone",
+    "size": 3.5,
+    "answer": "turn",
+    "effect": "stun",
+    "text": "It leans forward to read you. The brass whiskers hum and your hands go numb."
+   }
+  ],
+  "trick": "Its own wax is sticky. Let it stamp first and walk out. Then stand behind the wax, so that it must slide through it to reach you.",
+  "weak_moment": "When it slides into hot wax, it sticks to the roof for 4 seconds and barks for a clerk. No clerk comes.",
+  "ends": "It is tired. It looks at Ilo's courier bag, lifts itself up one last time and puts the true seal on it, very gently. From now on nobody can call it false, whatever he carries. Then it rolls on its back and lets the rain fall on its belly.",
+  "drop": "boss"
+ }
+]
