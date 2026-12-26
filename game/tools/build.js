@@ -44,7 +44,8 @@ function all(e){if(e.nodeType!==1)return;one(e);if(e.firstElementChild){var L=e.
 if(window.MutationObserver)new MutationObserver(function(M){for(var q=0;q<M.length;q++){var A=M[q].addedNodes;for(var j=0;j<A.length;j++)all(A[j])}}).observe(document.documentElement,{childList:true,subtree:true})})();`;
 // ---------- code
 const min=(c,n)=>es.transformSync(c,{minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code;
-const js=[min(loader)].concat([...JS.filter(f=>!closed(f)),...SCR.map(s=>'screens/'+s),'app'].map(f=>f+'.js').filter(there).map(f=>f==='data.js'?rd(f):min(rd(f),f))).join('\n;');
+const sounds=t=>{const q={};new Function('window',t)(q);for(const f in q.HZ_SFX)if(+(/^sfx_ch(\d+)\.mp3$/.exec(f)||[0,0])[1]>LAST)delete q.HZ_SFX[f];return`window.HZ_SFX=${JSON.stringify(q.HZ_SFX)};window.HZ_SFX_MARK=${q.HZ_SFX_MARK};`};      // the table of the sounds, without closed chapters: a sound that is not there must not be asked for
+const js=[min(loader)].concat([...JS.filter(f=>!closed(f)),...SCR.map(s=>'screens/'+s),'app'].map(f=>f+'.js').filter(there).map(f=>f==='data.js'?rd(f):f==='sfx_map.js'?sounds(rd(f)):min(rd(f),f))).join('\n;');
 fs.writeFileSync(O+'/h.js',js);fs.writeFileSync(O+'/h.css',es.transformSync(css,{loader:'css',minify:true,target:['safari14','chrome90'],charset:'utf8'}).code);
 html=html.replace(/var CSS=\[[^\]]*\],\s*JS=\[[^\]]*\],\s*SCR=\[[^\]]*\];/,"var CSS=['h'],JS=['h'],SCR=[];").replace(",[js('app')]","").replace("sum=CSS.length+JS.length+SCR.length*2+1+6;","sum=CSS.length+JS.length+6+4;")
  .replace("await Promise.all(all);","await Promise.all(all);if(window.HZPACK){if(!await HZPACK('p0')){say.textContent='The pictures did not arrive. Please load the page again.';return}step(4)}");
