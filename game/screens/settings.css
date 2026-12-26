@@ -1,7 +1,7 @@
 .settings{background:#1b1440}
 .st-bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,16,56,.5),rgba(18,12,44,.72)),url(../a/tt_sky.webp) 40% 60%/cover}
 .st-sh{position:absolute;right:-30px;bottom:-40px;width:330px;opacity:.5}
-.st-ro{position:absolute;top:0;width:7px;height:100%;border-radius:4px;background:repeating-linear-gradient(28deg,#f3dbaa 0 3px,#d3a968 3px 7px,#7c5528 7px 8.5px);box-shadow:0 0 0 1.6px #17132e}
+.st-ro{position:absolute;top:calc(var(--dy)*-1);width:7px;height:calc(100% + var(--dy)*2 + var(--lo));border-radius:4px;background:repeating-linear-gradient(28deg,#f3dbaa 0 3px,#d3a968 3px 7px,#7c5528 7px 8.5px);box-shadow:0 0 0 1.6px #17132e}
 .st-t{position:absolute;left:calc(24px + var(--sl));width:150px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:18px;color:#d9d0ea}
 .st-t.on{color:#fff;background:linear-gradient(180deg,#8374e0,#4a3f9e 60%,#352c78) padding-box,linear-gradient(155deg,#fff6d6,#f1c25a 40%,#b0762a 62%,#ffe6a0) border-box}.st-t.on:after{content:"";position:absolute;right:-13px;top:50%;margin-top:-12px;border:12px solid transparent;border-right:0;border-left-color:#ffe2a0}
 .st-b{position:absolute;left:calc(200px + var(--sl));right:calc(24px + var(--sr));top:74px;height:446px;padding:22px 28px}

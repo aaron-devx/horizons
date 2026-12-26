@@ -17,7 +17,7 @@ img{-webkit-user-drag:none;user-select:none;pointer-events:none}
 .scr{overflow:hidden;opacity:0;transition:opacity .2s}.scr.in{opacity:1}.scr.out{opacity:0;pointer-events:none;transition:opacity .2s}
 .abs{position:absolute}.px{image-rendering:pixelated}
 /* the middle part of a screen: 540 high, stands in the middle on a higher tablet */
-.mid540{position:absolute;left:0;top:var(--dy);width:100%;height:540px}
+.mid540{position:absolute;left:0;top:var(--dy);width:100%;height:540px;--sb:0px} /* it ends above the strip at the lower edge (--lo) */
 .o{text-shadow:0 1px 0 #17132e,0 -1px 0 #17132e,1px 0 0 #17132e,-1px 0 0 #17132e,1px 1px 0 #17132e,-1px -1px 0 #17132e,1px -1px 0 #17132e,-1px 1px 0 #17132e,0 2px 3px rgba(10,6,30,.7)}
 .o2{text-shadow:0 1px 2px rgba(10,6,30,.85),0 0 8px rgba(10,6,30,.45)}
 .sc{font-family:ASC,AS;font-weight:800;letter-spacing:.02em}
