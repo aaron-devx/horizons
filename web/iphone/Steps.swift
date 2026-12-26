@@ -26,19 +26,32 @@ final class Steps: XCTestCase {
         let lines = app.debugDescription.split(separator: "\n").filter { l in ["Button,", "Cell,", "Switch,", "TextField,", "Icon,", "Alert,", "NavigationBar,", "StaticText,"].contains { l.contains($0) } }
         print("@@TREE \(title)"); for l in lines.prefix(130) { print("  |" + l.trimmingCharacters(in: .whitespaces).prefix(200)) }
     }
+    // can it be touched? While a sheet still moves in, its buttons have no place yet, and asking XCTest then ends the whole test
+    func there(_ e: XCUIElement) -> Bool {
+        guard e.exists else { return false }
+        let f = e.frame
+        guard f.midX.isFinite && f.midY.isFinite && f.width > 1 && f.height > 1 else { return false }
+        return board.frame.contains(CGPoint(x: f.midX, y: f.midY)) && e.isEnabled && e.isHittable
+    }
     // the first button that has one of these names and can be touched
     func find(_ app: XCUIApplication, _ names: [String]) -> XCUIElement? {
         for n in names {
             let q = app.buttons.matching(NSPredicate(format: "label ==[c] %@ OR identifier == %@", n, n))
-            for i in 0..<min(q.count, 5) { let e = q.element(boundBy: i); if e.exists && e.isHittable { print("@@FOUND \(n): button '\(e.identifier)' '\(e.label)' \(e.frame)"); return e } }
+            for i in 0..<min(q.count, 5) { let e = q.element(boundBy: i); if there(e) { print("@@FOUND \(n): button '\(e.identifier)' '\(e.label)' \(e.frame)"); return e } }
         }
         print("@@NOT FOUND \(names)")
+        return nil
+    }
+    // a button that comes a little later
+    func later(_ app: XCUIApplication, _ names: [String], _ seconds: Double) -> XCUIElement? {
+        let end = Date().addingTimeInterval(seconds)
+        while Date() < end { if let e = find(app, names) { return e }; pause(1) }
         return nil
     }
     // a line of the share sheet. The page behind it can hold the same words: they do not count
     func line(_ name: String) -> XCUIElement? {
         for q in [safari.cells.staticTexts.matching(identifier: name), safari.cells.matching(identifier: name), safari.cells.buttons.matching(identifier: name), safari.sheets.staticTexts.matching(identifier: name), safari.buttons.matching(identifier: name)] {
-            for i in 0..<min(q.count, 4) { let e = q.element(boundBy: i); if e.exists && e.isHittable { print("@@LINE \(name) \(e.elementType.rawValue) \(e.frame)"); return e } }
+            for i in 0..<min(q.count, 4) { let e = q.element(boundBy: i); if there(e) { print("@@LINE \(name) \(e.elementType.rawValue) \(e.frame)"); return e } }
         }
         print("@@NO LINE \(name)")
         return nil
@@ -71,7 +84,7 @@ final class Steps: XCTestCase {
         shot("list"); add?.tap(); pause(3); shot("add"); tree(safari, "add")
 
         // 3. Add
-        find(safari, ["Add"])?.tap(); pause(4); shot("added")
+        later(safari, ["Add"], 40)?.tap(); pause(4); shot("added")
 
         // 4. the game from its icon. From here play.js says what the finger does
         guard homeIcon() != nil else { shot("home"); tree(board, "home"); XCTFail("no icon"); return }
@@ -110,7 +123,7 @@ final class Steps: XCTestCase {
     func turn(_ o: UIDeviceOrientation) { let d = XCUIDevice.shared; if d.orientation != o && (o != .portrait || d.orientation.isLandscape) { d.orientation = o } }
     func homeIcon() -> XCUIElement? {
         XCUIDevice.shared.press(.home); pause(1.5); XCUIDevice.shared.press(.home); pause(1.5)
-        for _ in 0..<5 { let e = board.icons["Horizons"]; if e.exists && e.isHittable { return e }; board.swipeLeft(); pause(1.2) }
+        for _ in 0..<5 { let e = board.icons["Horizons"]; if there(e) { return e }; board.swipeLeft(); pause(1.2) }
         return nil
     }
 }
