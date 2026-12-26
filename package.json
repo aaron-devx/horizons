@@ -6,6 +6,7 @@
   "scripts": {
     "start": "python3 -m http.server 5500 --directory game",
     "build": "node game/tools/build.js",
+    "site": "node web/build.js",
     "check": "node game/tools/check_stages.js && node game/tools/check_sounds.js 1 2 3 4 5"
   },
   "devDependencies": {

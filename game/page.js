@@ -84,7 +84,7 @@ async function show(name,args,dir){const d=DEF[name];if(!d){P.toast('This part i
  try{d.open(el,args||{})}catch(e){console.error(name,e)}
  void el.offsetWidth;el.classList.add('in');if(old){old.el.classList.add('out');setTimeout(()=>old.el.remove(),230)}setTimeout(()=>{busy=false},120);setTimeout(()=>{P.trim(need);
   // the great pictures of the last fight go out too (view.js and fx2.js, when they can). After 'result' the same fight may start again
-  if(!/^result/.test(name)&&now&&!(window.HZBattle&&window.HZBattle.g))for(const k of['HZV','HZFX2'])if(window[k]&&window[k].free)try{window[k].free()}catch(e){console.error(e)}},900);if(P.onScreen)P.onScreen(name);return true}
+  if(!/^result/.test(name)&&now&&!(window.HZBattle&&window.HZBattle.g))for(const k of['HZV','HZFX2'])if(window[k]&&window[k].free)try{window[k].free()}catch(e){console.error(e)}},900);if(P.onScreen)P.onScreen(name);document.dispatchEvent(new CustomEvent('hz:screen',{detail:name}));return true}
 P.open=async(name,args)=>{const o=now;const ok=await show(name,args,1);if(ok&&o)stack.push({name:o.name,args:o.args});return ok};
 P.swap=(name,args)=>show(name,args,1);                       // takes the place of the screen that is open
 P.back=async()=>{if(busy)return;if(now&&now.def.back&&now.def.back())return;const q=stack.pop();if(q)return show(q.name,q.args,-1);if(P.home)P.home()};

@@ -32,6 +32,7 @@ function add(t,a){return new Promise(function(r){var n=0;(function go(){var e=do
 var css=function(f){return add('link',{rel:'stylesheet',href:f+'.css'})},js=function(f){return add('script',{src:f+'.js',async:false})};
 sum=CSS.length+JS.length+SCR.length*2+1+6;
 (async function(){
+ if(window.HZ_BEFORE)await window.HZ_BEFORE;                                 // the website first shows how to get an icon on the Home Screen (web/web.js)
  var all=CSS.map(css).concat(SCR.map(function(s){return css('screens/'+s)}),JS.map(js),SCR.map(function(s){return js('screens/'+s)}),[js('app')]);
  await Promise.all(all);
  if(!window.HZP||!window.HZCORE||!window.HZDATA||!window.HZAPP){say.textContent='A part of the game did not arrive. Please load the page again.';return}

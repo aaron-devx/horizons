@@ -369,6 +369,7 @@ function use(c) {
 }
 function open() {
   var C = root.AudioContext || root.webkitAudioContext, c; if (!C) return false;
+  try { if (root.navigator.audioSession) root.navigator.audioSession.type = 'playback'; } catch (e0) {}   // iPhone: else the switch at the side of the phone takes the sound away
   try { c = new C({ latencyHint: 'interactive' }); } catch (e) { try { c = new C(); } catch (e2) { ctx = null; return false; } }
   use(c); return true;
 }
