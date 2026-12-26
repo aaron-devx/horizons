@@ -18,9 +18,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { mac: macos-15, xcode: Xcode_26.3, device: iPhone SE (3rd generation), os: '26.2', n: y, parts: 'screens' }
-          - { mac: macos-15, xcode: Xcode_26.3, device: iPhone 17, os: '26.2', n: x, parts: 'offline fight screens' }
-          - { mac: xcode-27, xcode: Xcode_27.2, device: iPhone 17, os: '27.2', n: y, parts: 'offline fight screens' }
+          - { mac: xcode-27, xcode: Xcode_27.2, device: iPhone 17, os: '27.2', n: w, parts: 'offline fight screens' }
+          - { mac: macos-15, xcode: Xcode_26.3, device: iPhone 17, os: '26.2', n: w, parts: 'offline fight screens' }
     env:
       DEVICE: ${{ matrix.device }}
       OS: ${{ matrix.os }}
@@ -71,6 +70,16 @@ jobs:
       - name: What the website saw
         if: always()
         run: grep -a -v '"web":"loading' /tmp/phone/server.log | LC_ALL=C cut -c1-900
+      - name: Compare the words
+        if: always()
+        timeout-minutes: 17
+        run: |
+          pkill -9 -f xcodebuild || true
+          SECONDS_MAX=900 node web/iphone/letters.js dist/site 8081 &
+          P=$!
+          sleep 2
+          for i in 1 2 3; do xcrun simctl openurl booted "http://localhost:8081/horizons/?zoom=0" && break; sleep 10; done
+          wait $P
       - name: Close the iPhone
         if: always()
         timeout-minutes: 3
@@ -80,4 +89,5 @@ jobs:
       - name: Pictures
         if: always()
         run: |
+          for f in /tmp/letters/*.png; do [ -f "$f" ] && mv "$f" "/tmp/phone/w_$(basename "$f")"; done
           for f in /tmp/phone/*.png; do sips -Z 1000 -s format jpeg -s formatOptions 60 "$f" --out /tmp/x.jpg > /dev/null; echo "@@PIC $(basename "$f" .png)"; base64 -i /tmp/x.jpg | tr -d '\n' | fold -w 6000; echo; echo "@@END"; done
