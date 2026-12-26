@@ -39,6 +39,7 @@ jobs:
           xcrun simctl list devices available | grep -A 12 -- "-- iOS $OS" | head -14
           ID=$(xcrun simctl list devices available -j | node -e 'const L=JSON.parse(require("fs").readFileSync(0)).devices;console.log(Object.keys(L).filter(q=>q.includes("iOS-"+process.env.OS.replace(".","-"))).flatMap(q=>L[q]).find(d=>d.name===process.env.DEVICE).udid)')
           echo "ID=$ID" >> "$GITHUB_ENV"
+          sudo mdutil -a -i off > /dev/null 2>&1 || true      # the Mac need not make a list of all new files now
           xcrun simctl boot "$ID"
           time xcrun simctl bootstatus "$ID" -b | tail -1
           # a new iPhone has much to do for itself. The test begins when the Mac has rested a little
@@ -53,6 +54,7 @@ jobs:
           nohup node web/iphone/serve.js dist/site 8080 > /tmp/phone/server.log 2>&1 &
           cd web/iphone
           set -o pipefail
+          ( sleep 1560; echo "26 minutes are over"; pkill -9 -f xcodebuild ) &      # so that the next steps can show what the website saw
           xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
       - name: What the website saw
         if: always()

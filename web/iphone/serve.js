@@ -24,8 +24,8 @@ const REPORT=function(){
 let two=false;setInterval(()=>{if(two||!has('swap'))return;two=true;const h=f=>{const b=fs.readFileSync(SITE+'/'+f);return`["${crypto.createHash('sha256').update(b).digest('hex').slice(0,16)}",${b.length}]`},put=(f,a,z)=>fs.writeFileSync(SITE+'/'+f,fs.readFileSync(SITE+'/'+f,'utf8').replace(a,z)),a=h('h.js'),w=h('web.js');
   fs.appendFileSync(SITE+'/h.js','\n;window.VERSION_B=1;');const z=h('h.js');put('web.js',a,z);put('sw.js',a,z);put('sw.js',w,h('web.js'));say('now there is a new version')},300);
 // ---------- closes the web app as a player does who swipes it away
-const run=c=>require('child_process').execSync(c,{encoding:'utf8',stdio:['ignore','pipe','pipe'],timeout:15000});
-setInterval(()=>{if(!has('quit'))return;fs.unlinkSync(D+'/quit');try{const l=run('xcrun simctl spawn booted launchctl list').split('\n').filter(x=>/UIKitApplication/.test(x));say('open apps:',l.map(x=>x.split(':').slice(1).join(':')).join(' ; '));for(const x of l){const m=/UIKitApplication:([\w.-]*[wW]eb[\w.-]*)/.exec(x);if(m){say('close',m[1]);try{run('xcrun simctl terminate booted '+m[1])}catch(e){say(String(e.message).slice(0,200))}}}}catch(e){say('quit: '+String(e.message).slice(0,200))}mark('quitted')},300);
+const run=c=>new Promise((r,j)=>require('child_process').exec(c,{timeout:40000},(e,o)=>e?j(e):r(String(o))));let closing=false;      // a busy Mac needs long for this, so it is tried three times
+setInterval(async()=>{if(closing||!has('quit'))return;closing=true;gone('quit');for(let i=0;i<3;i++)try{const L=(await run('xcrun simctl spawn booted launchctl list')).split('\n').map(x=>(/UIKitApplication:([\w.-]*)/.exec(x)||[])[1]).filter(Boolean);say('open apps:',L.join(' '));for(const a of L)if(/web/i.test(a)&&!/xctrunner/.test(a)){say('close',a);await run('xcrun simctl terminate booted '+a)}break}catch(e){say('quit: '+String(e.message).slice(0,200))}mark('quitted');closing=false},300);
 // ---------- what the Mac does meanwhile: the page is only as quick as the Mac lets it be
 if(process.platform==='darwin')setInterval(()=>require('child_process').exec('top -l 2 -s 1 -n 7 -o cpu -stats command,cpu,mem',{timeout:20000},(e,o)=>{const L=String(o||'').split('Processes:').pop().split('\n').filter(Boolean);say('mac:',(L.find(l=>/^CPU usage/.test(l))||'').slice(0,60),'|',(L.find(l=>/^PhysMem/.test(l))||'').slice(0,80),'|',L.slice(-7).map(l=>l.trim().replace(/\s+/g,' ')).join(', '))}),25000);
 // ---------- the robot that plays the first stage: the player of the balance tools
@@ -42,7 +42,7 @@ const hands={say,wait:nap,ROBOT,mark:n=>fs.writeFileSync(D+'/'+n,''),unmark:gone
  js:c=>new Promise(r=>{const k=++nr,t=setTimeout(()=>{delete W[k];say('BAD  no answer to',c.slice(0,90));r(null)},25000);W[k]=v=>{clearTimeout(t);r(v)};Q.push(`const __v=await(async()=>{${c}})();return{k:${k},v:__v===undefined?null:__v}`)}),
  finger:async w=>{gone('did');fs.writeFileSync(D+'/do.new',w);fs.renameSync(D+'/do.new',D+'/do');for(let i=0;i<400&&!has('did');i++)await nap(100);if(!has('did'))say('BAD  the finger does not answer',w)},
  ready:async()=>{const p=page;for(let i=0;i<600;i++){if(page!==p&&ok)return true;await nap(100)}say('BAD  the game does not start');return false},
- quit:async()=>{gone('quitted');fs.writeFileSync(D+'/quit','');for(let i=0;i<250&&!has('quitted');i++)await nap(100)}};
+ quit:async()=>{gone('quitted');fs.writeFileSync(D+'/quit','');for(let i=0;i<1300&&!has('quitted');i++)await nap(100)}};
 {const i=setInterval(()=>{if(!has('hand'))return;clearInterval(i);require(path.resolve(__dirname,process.env.PLAY||'play.js'))(hands).catch(e=>say('BAD ',e.stack)).then(()=>hands.finger('end'))},200)}
 // ---------- the server: /horizons/ like GitHub Pages
 const TY={js:'text/javascript',css:'text/css',html:'text/html',json:'application/json',png:'image/png',webp:'image/webp',jpg:'image/jpeg',mp3:'audio/mpeg',woff2:'font/woff2',webmanifest:'application/manifest+json'};let last='',seen=0;
