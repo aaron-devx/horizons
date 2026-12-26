@@ -198,7 +198,7 @@ function build(){const n=g.waves;let h='';
 // ---------- places. TT = everything that a finger can press: the nearest middle wins
 let TT=[],LowX=[0,0],LowY=0;const HB={x:0,y:0};
 function layout(){if(!B||!g)return;const s=P.safe,UW=P.UW,UH=P.UH,U=P.U,L=s.l,R=s.r;
- B.root.style.width=P.LW+'px';B.root.style.height=P.LH+'px';if(B.inUnit)B.root.style.transform=`scale(${1/U})`;
+ B.root.style.width=P.LW+'px';B.root.style.height=P.LH+'px';if(B.inUnit)P.scaled(B.root,0,0,1/U);
  V.resize(P.LW,P.LH,Math.min(4,window.devicePixelRatio||1),slow.less);V.edge=R*U*.6;
  TT=[];if(ST.length){const n=ST.length,left=Math.ceil(n/2),sum=ST.reduce((a,q)=>a+q.w,0),room=UW-L-R-16,k=Math.min(Math.max(1,Math.min(1.2,.75/U)),(room-100-n*5)/sum),free=Math.max(0,room-100-sum*k),gp=n>1?Math.min(22,free*.11):0,gw=Math.min(24,Math.max(5,free*.13));
   const all=sum*k+100+gw*(n>1?2:1)+gp*Math.max(0,n-2);let x=L+8+(room-all)/2;const y=UH-Math.min(12,s.b)-58;LowX=[x-8,x+all+8];LowY=UH-104;
@@ -298,7 +298,7 @@ const ORD=['orders22','spot22','corner22','call22','hard22','fly22','glass22','n
 // One hint at a time. It stays at least two seconds, it comes at most two or three times in one fight, and a lesson about a warning slows the clock until it is read
 let done4=0,HN={},HR={},hT=0,hGap=0,hAim=null,lesson=0,lz=1,phase='',phT=0,idle=0,signOn=false,signT=0,ruleT=0;
 function hints(dt){if(g.phase!==phase){phase=g.phase;phT=0}phT+=dt;idle=ground||g.team.moving||g.auto?0:idle+dt;if(ruleT>0)ruleT-=dt;if(lesson>0)lesson-=dt;hGap-=dt;for(const q in HR)HR[q]-=dt;
- if((signT-=dt)<0){signT=.2;signOn=!!(o.el&&o.el.querySelector&&o.el.querySelector('.hzt-bub.sign.on'));const b=hint&&o.el&&o.el.querySelector&&o.el.querySelector('.hzt-bub.at.on');if(b){const r=B.hint.firstChild.getBoundingClientRect(),z=b.getBoundingClientRect();if(r.left<z.right&&z.left<r.right&&r.top<z.bottom&&z.top<r.bottom)b.style.visibility='hidden'}}      // words over a head never cover a hint
+ if((signT-=dt)<0){signT=.2;signOn=!!(o.el&&o.el.querySelector&&o.el.querySelector('.hzt-bub.sign.on'));const b=hint&&o.el&&o.el.querySelector&&o.el.querySelector('.hzt-bub.at.on');if(b){const r=P.rect(B.hint.firstChild),z=P.rect(b);if(r.left<z.right&&z.left<r.right&&r.top<z.bottom&&z.top<r.bottom)b.style.visibility='hidden'}}      // words over a head never cover a hint
  const lost=idle>7&&(g.phase==='walk'||g.phase==='clear')&&V.next.on;if(!teach.length&&!(ruleT>0)&&!lost&&!hint)return;
  if(phase==='walk'&&g.wave>=g.waves&&phT>.5&&phT-dt<=.5&&chipG&&chipG.kind==='chip'&&chipG.n<chipG.max){TXT.rule='The enemies are gone.\nPick up the last bright chips.';ruleT=6;HN.rule=0;HR.rule=0}
  let k='',t=0;const calm=!g.cut&&!V.aim.on&&mode==='run',busy=signOn||real-banAt<1.6;
