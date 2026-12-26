@@ -69,7 +69,7 @@ final class Steps: XCTestCase {
 
         // 1. Share
         if let b = find(safari, ["ShareButton", "Share"]) { b.tap() }
-        else if let m = find(safari, ["MoreMenuButton", "PageFormatMenuButton", "PageMenuButton", "Page Menu", "More", "Menu"]) {
+        else if let m = find(safari, ["MoreMenuButton"] + (ProcessInfo.processInfo.operatingSystemVersion.majorVersion == 26 ? ["More"] : []) + ["PageFormatMenuButton", "PageMenuButton", "Page Menu", "More", "Menu"]) {      // the three dots of iOS 26 have no name of their own in its first versions
             m.tap(); pause(2); shot("menu"); tree(safari, "menu")
             find(safari, ["Share", "Share…", "Share...", "ShareButton", "Share Page"])?.tap()
         }
