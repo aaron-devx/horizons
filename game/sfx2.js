@@ -543,8 +543,17 @@ function voices_of(id) { var f = 'sfx_voc_' + id + '.mp3'; if (MAP[f] && vol.voi
 function talkFor(sec) { if (!speaking) talkTo(0.5, sec); }
 
 /* ---------- page events ---------- */
+// a quiet sound that goes on and on (the hum and the rain of the main screen). loud 0 = it stops. Needed on iPhone: there an <audio> has always its full loudness
+var loops = {};
+function loop(u, loud) {
+  var L = loops[u];
+  if (!(loud > 0)) { if (L && L.s) try { L.g.gain.setTargetAtTime(0, ctx.currentTime, 0.08); L.s.stop(ctx.currentTime + 0.5); } catch (e) {} delete loops[u]; return; }
+  if (!L) { L = loops[u] = {}; root.fetch(u).then(function (r) { return r.arrayBuffer(); }).then(function (a) { decode(a, function (b) { L.b = b; turn(u, L); }, function () { delete loops[u]; }); }).catch(function () { delete loops[u]; }); }
+  L.loud = loud; if (L.g) L.g.gain.setTargetAtTime(loud, ctx.currentTime, 0.05); else if (L.b) turn(u, L);
+}
+function turn(u, L) { if (!ctx || loops[u] !== L || L.s) return; try { L.s = ctx.createBufferSource(); L.g = ctx.createGain(); L.s.buffer = L.b; L.s.loop = true; L.g.gain.value = 0; L.g.gain.setTargetAtTime(L.loud, ctx.currentTime, 0.3); L.s.connect(L.g); L.g.connect(ctx.destination); L.s.start(0); } catch (e) { L.s = L.g = null; } }
 var SFX = {
-  base: base, init: init, play: play, hit: hit, music: music, say: say, hush: hush, speaker: voices_of,
+  base: base, init: init, loop: loop, play: play, hit: hit, music: music, say: say, hush: hush, speaker: voices_of,
   wool: function (v) { v = v >= 0 ? Math.min(1, v) : 1; if (v === wool) return; wool = v; try { levels(0.12); } catch (e) {} },   duck: function (sec, to) { if (bus) try { dip(bus.mDuck, to >= 0 ? Math.min(1, to) : 0.3, sec > 0 ? Math.min(20, sec) : 1, 0.35); } catch (e) {} },
   talk: function (on) { speaking = !!on; talkTo(on ? 0.5 : 1); },
   chapter: chapter,
