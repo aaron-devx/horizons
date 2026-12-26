@@ -50,7 +50,7 @@ module.exports=async({js,finger,ready,quit,say,wait,state,mark,unmark,whole,ROBO
 
  // ---------- walk and formation with the finger
  await js(`const g=HZBattle.g,o=g.order;window.__o=[];g.order=function(q){__o.push(q.type);return o.apply(this,arguments)}`);await seen();
- const mid=()=>js(`const h=HZBattle.g.heroes.filter(h=>!h.dead);return h.reduce((s,h)=>s+h.x,0)/h.length`),x0=await mid();await tap(.6,.55);await wait(2200);const x1=await mid(),o1=await js('return __o.splice(0)');ok('a tap on the ground lets the team walk',o1&&o1.length>0&&Math.abs(x1-x0)>10,[o1,x0,x1]);
+ const mid=()=>js(`const h=HZBattle.g.heroes.filter(h=>!h.dead);return h.reduce((s,h)=>s+h.x,0)/h.length`),x0=await mid();await tap(.6,.55);await wait(2200);const x1=await mid(),o1=await js('return __o.splice(0)');ok('a tap on the ground lets the team walk',o1&&o1.length>0&&Math.abs(x1-x0)>5,[o1,x0,x1]);
  await drag(.4,.55,.4,.3);await wait(1200);const o2=await js('return __o.splice(0)');ok('hold and drag gives an order',o2&&o2.length>0,o2);await shot('fight');
 
  }

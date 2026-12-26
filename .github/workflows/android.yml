@@ -1,0 +1,62 @@
+# Plays the Android app on simulated phones: the first stage by touch, every screen, a hero call, away and back, closed and started again.
+# Only by hand: Actions, Android, Run workflow. The pictures of every step lie below the finished run.
+name: Android
+on:
+  push:
+    branches: [android-check]
+permissions:
+  contents: read
+concurrency:
+  group: android
+  cancel-in-progress: true
+jobs:
+  play:
+    name: Android ${{ matrix.android }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { android: 12, api: 31, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 2048M, cores: 2 } # a cheap phone
+          - { android: 14, api: 34, gpu: swiftshader_indirect, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
+          - { android: 16, api: 36, gpu: guest, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
+    env:
+      SIZE: ${{ matrix.size }}
+      DENSITY: ${{ matrix.density }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Let the emulator use the processor directly
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: ${{ matrix.ram }}
+          cores: ${{ matrix.cores }}
+          emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim
+          script: node android/phone.js download/Horizons.apk phone
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: Android ${{ matrix.android }}
+          path: phone
+      - name: Pictures
+        if: always()
+        run: |
+          python3 -m pip install -q pillow 2>/dev/null || sudo apt-get install -y -q python3-pil > /dev/null
+          python3 - <<'PY'
+          import glob,io,base64,os
+          from PIL import Image
+          for f in sorted(glob.glob('phone/*.png')):
+              im=Image.open(f).convert('RGB');im.thumbnail((900,900));b=io.BytesIO();im.save(b,'JPEG',quality=70);s=base64.b64encode(b.getvalue()).decode()
+              print('@@PIC '+os.path.basename(f)[:-4]);[print(s[i:i+2000]) for i in range(0,len(s),2000)];print('@@END')
+          PY
