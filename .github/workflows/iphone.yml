@@ -1,0 +1,66 @@
+# Plays the website on simulated iPhones: Safari, Share, Add to Home Screen, the first stage, every screen, then without internet, then a new version.
+# Only by hand: Actions, iPhone, Run workflow. The pictures of every step lie below the finished run.
+name: iPhone
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: iphone
+  cancel-in-progress: true
+jobs:
+  play:
+    name: iOS ${{ matrix.os }}
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { mac: xcode-27, xcode: Xcode_27.2, device: iPhone 17, os: '27.2' }
+          - { mac: macos-26, xcode: Xcode_26.5, device: iPhone 17, os: '26.5' }
+          - { mac: macos-15, xcode: Xcode_16.4, device: iPhone 16, os: '18.6' }
+    env:
+      DEVICE: ${{ matrix.device }}
+      OS: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm ci && npm run site | tail -1
+      - run: brew install xcodegen 2>&1 | tail -2
+      - name: Build the finger
+        run: |
+          sudo xcode-select -s /Applications/${{ matrix.xcode }}.app
+          cd web/iphone && xcodegen -q
+          xcodebuild build-for-testing -project Phone.xcodeproj -scheme Steps -destination "generic/platform=iOS Simulator" -derivedDataPath /tmp/build 2>&1 | tail -3
+      - name: Start the iPhone
+        run: |
+          xcrun simctl list devices available | grep -A 12 -- "-- iOS $OS" | head -14
+          ID=$(xcrun simctl list devices available -j | node -e 'const L=JSON.parse(require("fs").readFileSync(0)).devices;console.log(Object.keys(L).filter(q=>q.includes("iOS-"+process.env.OS.replace(".","-"))).flatMap(q=>L[q]).find(d=>d.name===process.env.DEVICE).udid)')
+          echo "ID=$ID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$ID"
+          time xcrun simctl bootstatus "$ID" -b | tail -1
+          # a new iPhone has much to do for itself. The test begins when the Mac has rested a little
+          for i in $(seq 1 45); do
+            C=$(top -l 2 -s 3 -n 0 | grep "CPU usage" | tail -1); echo "$C"
+            [ "$(echo "$C" | sed -E 's/.* ([0-9]+)(\.[0-9]+)?% idle.*/\1/')" -gt 55 ] && break; sleep 5
+          done
+      - name: Go through the steps
+        timeout-minutes: 28
+        run: |
+          mkdir -p /tmp/phone
+          nohup node web/iphone/serve.js dist/site 8080 > /tmp/phone/server.log 2>&1 &
+          cd web/iphone
+          set -o pipefail
+          xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
+      - name: What the website saw
+        if: always()
+        run: grep -v '"web":"loading' /tmp/phone/server.log | cut -c1-900
+      - name: Everything all right
+        run: grep -q '=== all good' /tmp/phone/server.log
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: iOS ${{ matrix.os }}
+          path: /tmp/phone/*.png

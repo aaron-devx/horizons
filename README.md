@@ -184,6 +184,8 @@ node web/test.js
 node android/try.js dist/Horizons.apk
 ```
 
+[`iphone.yml`](.github/workflows/iphone.yml) (Actions → iPhone → Run workflow) starts simulated iPhones with iOS 18, 26 and 27 and does what a player does: Safari, Share, Add to Home Screen, the first stage with a finger, a tap on every screen, then the internet goes away, then a new version comes.
+
 ## How it works
 
 ```text
@@ -210,7 +212,7 @@ More in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 | Android | One WebView activity in Java, no permissions |
 | Hosting | GitHub Pages |
 | Build | esbuild |
-| Tests | Node, Playwright with Chrome |
+| Tests | Node, Playwright with Chrome, simulated iPhones |
 
 ## Project layout
 

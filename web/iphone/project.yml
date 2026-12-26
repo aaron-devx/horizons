@@ -1,0 +1,23 @@
+name: Phone
+options:
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  SWIFT_VERSION: "5.0"
+  GENERATE_INFOPLIST_FILE: YES
+  CODE_SIGN_IDENTITY: "-"
+targets:
+  Empty:
+    type: application
+    platform: iOS
+    sources: [Empty.swift]
+    settings: { PRODUCT_BUNDLE_IDENTIFIER: check.empty }
+  Steps:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Steps.swift]
+    dependencies: [{ target: Empty }]
+    settings: { PRODUCT_BUNDLE_IDENTIFIER: check.steps, TEST_TARGET_NAME: Empty }
+schemes:
+  Steps:
+    build: { targets: { Empty: all, Steps: [test] } }
+    test: { targets: [Steps] }
