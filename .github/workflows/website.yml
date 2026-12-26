@@ -26,6 +26,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
@@ -34,3 +35,6 @@ jobs:
     steps:
       - id: online
         uses: actions/deploy-pages@v5
+      - uses: actions/checkout@v6
+      - name: Is every file there?
+        run: node web/iphone/online.js "${{ steps.online.outputs.page_url }}"
