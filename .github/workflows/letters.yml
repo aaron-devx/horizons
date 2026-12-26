@@ -1,0 +1,44 @@
+name: Letters
+on:
+  push:
+    branches: [letters-check]
+permissions:
+  contents: read
+jobs:
+  play:
+    name: Letters ${{ matrix.os }}
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { mac: macos-15, xcode: Xcode_16.4, device: iPhone 16, os: '18.6' }
+          - { mac: macos-15, xcode: Xcode_26.3, device: iPhone 17, os: '26.2' }
+          - { mac: xcode-27, xcode: Xcode_27.2, device: iPhone 17, os: '27.2' }
+    env:
+      DEVICE: ${{ matrix.device }}
+      OS: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm ci && npm run site | tail -1
+      - name: Start the iPhone
+        run: |
+          sudo xcode-select -s /Applications/${{ matrix.xcode }}.app
+          ID=$(xcrun simctl list devices available -j | node -e 'const L=JSON.parse(require("fs").readFileSync(0)).devices;console.log(Object.keys(L).filter(q=>q.includes("iOS-"+process.env.OS.replace(".","-"))).flatMap(q=>L[q]).find(d=>d.name===process.env.DEVICE).udid)')
+          sudo mdutil -a -i off > /dev/null 2>&1 || true
+          xcrun simctl boot "$ID"
+          time xcrun simctl bootstatus "$ID" -b | tail -1
+      - name: Measure the words
+        timeout-minutes: 20
+        run: |
+          SECONDS_MAX=900 node web/iphone/letters.js dist/site 8080 &
+          P=$!
+          sleep 2
+          for i in 1 2 3; do xcrun simctl openurl booted "http://localhost:8080/horizons/?zoom=0" && break; sleep 10; done
+          wait $P
+      - if: always()
+        run: for f in /tmp/letters/*.png; do sips -Z 1000 -s format jpeg -s formatOptions 60 "$f" --out /tmp/x.jpg > /dev/null; echo "@@PIC $(basename "$f" .png)"; base64 -i /tmp/x.jpg | tr -d '\n' | fold -w 6000; echo; echo "@@END"; done

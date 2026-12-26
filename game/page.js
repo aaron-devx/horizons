@@ -13,14 +13,19 @@ P.wait=ms=>new Promise(r=>setTimeout(r,ms));
 // The scale. Safari draws each layer of the page before transform: scale() makes it smaller: on an iPhone every layer had twice the dots that the glass can show.
 // With zoom a layer has only the dots of the glass. All other browsers find the right size by themselves and keep scale().
 // ZOOM: 0 = scale(), 1 = zoom, 2 = zoom, and getBoundingClientRect answers in units (older Safari)
-let ZOOM=0;
+// An iPhone takes text-size-adjust: none literally and leaves the letters in their full size under zoom. In per cent they follow it: that is what LETTERS stands for
+let ZOOM=0,LETTERS=false;
+const zoomOf=e=>{let z=1;for(;e&&e.style;e=e.parentElement)if(e.style.zoom)z*=+e.style.zoom;return z};
+function zoom(e,k){e.style.zoom=k;if(LETTERS)e.style.webkitTextSizeAdjust=(zoomOf(e)*100).toFixed(3)+'%'}
 function way(){const q=/[?&]zoom=(\d)/.exec(location.search);if(q?q[1]==='0':!/^Apple/.test(navigator.vendor||''))return 0;
- const a=mk('div','',document.body,'<i></i>'),b=a.firstChild;a.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:400px;height:300px;zoom:.5';b.style.cssText='position:absolute;display:block;left:40px;top:20px;width:100px;height:80px';
- const r=b.getBoundingClientRect(),is=(x,w)=>Math.abs(r.left-x)<1&&Math.abs(r.width-w)<1,v=b.offsetWidth!==100||b.offsetLeft!==40?0:is(20,50)?1:is(40,100)?2:0;a.remove();return v}
+ const a=mk('div','',document.body,'<i></i>'),b=a.firstChild,H='position:absolute;visibility:hidden;left:0;top:0;white-space:nowrap;font:40px/1 sans-serif',t=mk('span','',a,'HORIZONS'),u=mk('span','',document.body,'HORIZONS');
+ a.style.cssText='position:absolute;visibility:hidden;left:0;top:0;width:400px;height:300px;zoom:.5';b.style.cssText='position:absolute;display:block;left:40px;top:20px;width:100px;height:80px';t.style.cssText=u.style.cssText=H;
+ const r=b.getBoundingClientRect(),is=(x,w)=>Math.abs(r.left-x)<1&&Math.abs(r.width-w)<1,right=()=>Math.abs(t.offsetWidth/u.offsetWidth-1)<.1;
+ let v=b.offsetWidth!==100||b.offsetLeft!==40?0:is(20,50)?1:is(40,100)?2:0;if(v&&!right()){a.style.webkitTextSizeAdjust='50%';LETTERS=right();if(!LETTERS)v=0}a.remove();u.remove();return v}
 // a box with a size of its own (px) at the place x, y (units), k times as large
-P.scaled=(e,x,y,k)=>{const s=e.style;if(ZOOM)s.zoom=k;s.transform=ZOOM?`translate(${(x/k).toFixed(2)}px,${(y/k).toFixed(2)}px)`:`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${k.toFixed(4)})`};
+P.scaled=(e,x,y,k)=>{const s=e.style;if(ZOOM)zoom(e,k);s.transform=ZOOM?`translate(${(x/k).toFixed(2)}px,${(y/k).toFixed(2)}px)`:`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${k.toFixed(4)})`};
 // the rectangle of an element on the glass, in pixels
-P.rect=e=>{const r=e.getBoundingClientRect();if(ZOOM!==2)return r;let z=1;for(let q=e;q&&q.style;q=q.parentElement)if(q.style.zoom)z*=+q.style.zoom;return{left:r.left*z,top:r.top*z,right:r.right*z,bottom:r.bottom*z,width:r.width*z,height:r.height*z}};
+P.rect=e=>{const r=e.getBoundingClientRect();if(ZOOM!==2)return r;const z=zoomOf(e);return{left:r.left*z,top:r.top*z,right:r.right*z,bottom:r.bottom*z,width:r.width*z,height:r.height*z}};
 let probe,sizeFns=[];
 P.onSize=f=>{sizeFns.push(f);return()=>{sizeFns=sizeFns.filter(q=>q!==f)}};
 // the glass in pixels (index.html explains it)
@@ -31,7 +36,7 @@ function fit(){const[vw,vh,hi]=P.glass();document.documentElement.style.height=d
  P.safe={l:Math.max(0,l/P.U-10)+P.pad,r:Math.max(0,r/P.U-10)+P.pad,t:Math.max(0,t/P.U-6),b:Math.max(0,b/P.U-8)};
  document.body.classList.toggle('rot',P.rot);const a=P.app;a.style.width=P.LW+'px';a.style.height=P.LH+'px';a.style.transform=P.rot?`translateX(${vw}px) rotate(90deg)`:'none';
  for(const e of document.querySelectorAll('.unit'))unit(e);for(const f of sizeFns)try{f(P)}catch(x){console.error(x)}}
-function unit(e){const s=e.style;s.width=P.UW+'px';s.height=P.UH+'px';if(ZOOM)s.zoom=P.U;else s.transform=`scale(${P.U})`;s.setProperty('--w',P.UW+'px');s.setProperty('--h',P.UH+'px');s.setProperty('--sl',P.safe.l+'px');s.setProperty('--sr',P.safe.r+'px');s.setProperty('--st',P.safe.t+'px');s.setProperty('--sb',P.safe.b+'px');s.setProperty('--dy',(P.UH-540)/2+'px')}
+function unit(e){const s=e.style;s.width=P.UW+'px';s.height=P.UH+'px';if(ZOOM)zoom(e,P.U);else s.transform=`scale(${P.U})`;s.setProperty('--w',P.UW+'px');s.setProperty('--h',P.UH+'px');s.setProperty('--sl',P.safe.l+'px');s.setProperty('--sr',P.safe.r+'px');s.setProperty('--st',P.safe.t+'px');s.setProperty('--sb',P.safe.b+'px');s.setProperty('--dy',(P.UH-540)/2+'px')}
 P.unit=unit;P.fit=fit;
 // place of a finger or mouse in units of the game (also when the phone is upright)
 P.local=(e,o)=>{o=o||{};const x=P.rot?e.clientY:e.clientX,y=P.rot?window.innerWidth-e.clientX:e.clientY;o.x=x/P.U;o.y=y/P.U;o.px=x;o.py=y;return o};
@@ -121,7 +126,7 @@ P.purse=el=>{const S=P.S;for(const m of(el||document).querySelectorAll('.money')
 
 // ---------- rules and save. P.C = HZCORE, P.S = the game. Call P.save() after each function of P.C that changes something
 P.C=null;P.S=null;P.keep=null;P.save=()=>{if(P.keep)P.keep(P.S);P.purse()};
-P.init=()=>{P.app=$('#app')||mk('div','',document.body);P.app.id='app';ZOOM=way();P.zoom=()=>ZOOM;probe=mk('div','probe',document.body);layer=mk('div','layer',P.app);P.layer=layer;top=mk('div','unit top',P.app);P.top=top;spin=mk('div','spin',P.app,'<i></i>');
+P.init=()=>{P.app=$('#app')||mk('div','',document.body);P.app.id='app';ZOOM=way();P.zoom=()=>ZOOM;P.letters=()=>LETTERS;probe=mk('div','probe',document.body);layer=mk('div','layer',P.app);P.layer=layer;top=mk('div','unit top',P.app);P.top=top;spin=mk('div','spin',P.app,'<i></i>');
  const field=e=>e.target&&e.target.closest&&e.target.closest('textarea,input');
  for(const k of['contextmenu','selectstart','dragstart','gesturestart','gesturechange','dblclick'])document.addEventListener(k,e=>{if(!field(e))e.preventDefault()},{passive:false});
  document.addEventListener('pointerdown',()=>P.wake(),{capture:true,passive:true});
