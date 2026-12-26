@@ -18,7 +18,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { android: 12, n: e, api: 31, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 2048M, cores: 2 }
+          - { android: 14, n: f, api: 34, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: f, api: 36, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
     env:
       SIZE: ${{ matrix.size }}
       DENSITY: ${{ matrix.density }}
