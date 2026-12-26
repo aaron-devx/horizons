@@ -1,5 +1,5 @@
 // The app on a real Android system: an emulator, or a phone with USB debugging. Installs it, plays the first stage by touch, opens every screen, calls a hero,
-// goes to the Home Screen and comes back, presses the back button, closes the game and starts it again with the same save. The player is web/iphone/play.js.
+// goes to the Home Screen and comes back, presses the back button, closes the game and starts it again with the same save, takes its web view away. The player is web/iphone/play.js.
 // The page answers through the web view's own debugging socket. Android opens that only on test systems such as its emulators.
 // node android/phone.js [Horizons.apk] [folder for the pictures]      (needs adb and Node 22)      SIZE=720x1600 DENSITY=320 = the glass of a cheap phone
 const fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
@@ -45,6 +45,10 @@ const memory=when=>{const L=sh('dumpsys','meminfo').split('\n').filter(l=>/^\s*[
  // ---------- closed and started again
  await js('HZP.S.coins=4321;HZP.save();await new Promise(r=>setTimeout(r,2500))');await quit();start();await ready();await wait(2500);await shot('again');ok('closed and started again: the same save',now.coins===4321,now.coins);
  await finger('tap .42 .62');await wait(1500);if(now.ask){await js(`const b=document.querySelector('.ask .no')||document.querySelector('.ask .yes');b.click()`);await wait(1000);await finger('tap .42 .62')}ok('and a tap opens the main screen',await until(s=>/^lobby/.test(s.scr||''),25),now.scr);await wait(3500);await shot('main_again');memory('at the end');
+ // ---------- a phone that is short of memory takes the web view away: the game starts again by itself. (Only an emulator lets the test do that)
+ let root=false;try{adb('root');await wait(4000);adb('wait-for-device');root=sh('id','-u')==='0'}catch(e){}
+ const web=root?sh('ps','-A','-o','PID,NAME').split('\n').filter(l=>/webview.*sandboxed/.test(l)).map(l=>l.trim().split(/\s+/)[0]):[];
+ if(web.length){sh('kill','-9',...web);await ready();await wait(2500);ok('the web view was taken away: the game starts again by itself, with the same save',now.coins===4321,now.coins);await shot('after_short_memory')}else say('     the web view cannot be taken away here');
 
  const log=String(adb('logcat','-d'));fs.writeFileSync(OUT+'/log.txt',log);const broke=log.split('\n').filter(l=>/FATAL EXCEPTION|Fatal signal|ANR in|Renderer process .* (crash|kill)|Killing \d+:\S*(horizons|sandboxed)|Process \S*(horizons|sandboxed)\S* .*died|lowmemorykiller.*(horizons|sandboxed)/.test(l)&&!/(stop|from pid|remove task)/.test(l));
  for(const l of broke.slice(0,20))say('     '+l.slice(0,300));const own=broke.filter(l=>/horizons|sandboxed|Fatal/.test(l));ok('nothing crashed',!own.length,own.length);
