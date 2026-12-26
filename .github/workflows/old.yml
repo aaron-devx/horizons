@@ -1,0 +1,29 @@
+name: Older Safari
+on:
+  push:
+    branches: [old-check]
+permissions:
+  contents: read
+jobs:
+  play:
+    name: Engine ${{ matrix.v }} ${{ matrix.only }}
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:${{ matrix.v }}
+      options: --ipc=host
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [v1.20.0-focal, v1.30.0-focal, v1.40.0-jammy, v1.48.0-jammy]
+        only: [fight, screens]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm ci && npm run site | tail -1
+      - run: V=${{ matrix.v }}; V=${V#v}; mkdir /tmp/pw && cd /tmp/pw && npm init -y > /dev/null && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i playwright@${V%-*} | tail -1; ls /ms-playwright
+      - run: HOME=/root ONLY=${{ matrix.only }} NODE_PATH=/tmp/pw/node_modules PLAYWRIGHT_BROWSERS_PATH=/ms-playwright timeout 600 node web/iphone/old.js dist/site
+      - if: always()
+        run: for f in /tmp/old/*.jpg; do echo "@@PIC $(basename "$f" .jpg)"; base64 -w 6000 "$f"; echo "@@END"; done
