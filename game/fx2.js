@@ -37,8 +37,9 @@ function get(n,p,end){const k=n+'|'+p;let o=BAKE.get(k);if(o)return o;const d=LI
 const Q=[];let busy=false;
 function later(L){for(const q of L)if(!BAKE.has(q[0]+'|'+q[1]))Q.push(q);if(!busy&&Q.length){busy=true;setTimeout(run,30)}}
 function run(){const end=performance.now()+3;while(Q.length){const q=Q[0],k=q[0]+'|'+q[1],d=LIST[q[0]];if(!d||!IMG[d.s]||!IMG[d.s].im||BAKE.has(k)||get(q[0],q[1],end))Q.shift();if(performance.now()>end)break}if(Q.length)setTimeout(run,20);else busy=false}
-// a new fight: colours of other heroes go out of the memory
-function drop(keep){for(const k of[...BAKE.keys()]){const p=k.slice(k.indexOf('|')+1);if(!keep[p]){dots-=BAKE.get(k).im.width*BAKE.get(k).im.height;BAKE.delete(k)}}for(const k in J)delete J[k];Q.length=0}
+// a new fight: colours of other heroes go out of the memory. Safari would keep a canvas for long, so it is made empty, some seconds later: then no effect shows it any more
+const bye=c=>setTimeout(()=>{c.width=c.height=0},6000);
+function drop(keep){for(const k of[...BAKE.keys()]){const p=k.slice(k.indexOf('|')+1);if(!keep[p]){const c=BAKE.get(k).im;dots-=c.width*c.height;BAKE.delete(k);bye(c)}}for(const k in J){bye(J[k].c);delete J[k]}Q.length=0}
 
 // ---------- which picture belongs to which weapon
 const FAM={

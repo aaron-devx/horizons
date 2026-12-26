@@ -12,7 +12,9 @@ P.wait=ms=>new Promise(r=>setTimeout(r,ms));
 // ---------- size. 540 units are the height of the screen. UW is 900 to 1260. A tablet is higher than 540 units (UH up to 675)
 let probe,sizeFns=[];
 P.onSize=f=>{sizeFns.push(f);return()=>{sizeFns=sizeFns.filter(q=>q!==f)}};
-function fit(){const vw=window.innerWidth,vh=window.innerHeight;P.rot=vh>vw*1.05;P.LW=P.rot?vh:vw;P.LH=P.rot?vw:vh;
+// the glass in pixels (index.html explains it)
+P.glass=window.HZGLASS||(()=>[window.innerWidth,window.innerHeight,'']);
+function fit(){const[vw,vh,hi]=P.glass();document.documentElement.style.height=document.body.style.height=hi;P.rot=vh>vw*1.05;P.LW=P.rot?vh:vw;P.LH=P.rot?vw:vh;
  const cs=getComputedStyle(probe),p=k=>parseFloat(cs['padding'+k])||0;let l=p('Left'),r=p('Right'),t=p('Top'),b=p('Bottom');if(P.rot){const a=[t,b,r,l];l=a[0];r=a[1];t=a[2];b=a[3]}
  P.U=Math.min(P.LH/540,P.LW/900);P.UW=P.LW/P.U;P.UH=P.LH/P.U;if(P.UW>1260){P.pad=(P.UW-1260)/2}else P.pad=0;
  P.safe={l:Math.max(0,l/P.U-10)+P.pad,r:Math.max(0,r/P.U-10)+P.pad,t:Math.max(0,t/P.U-6),b:Math.max(0,b/P.U-8)};
@@ -74,6 +76,9 @@ P.ask=o=>new Promise(r=>{const b=mk('div','ask',top,`<div class="askb frame"><h3
 P.gain=(title,L)=>new Promise(r=>{const b=mk('div','ask gain',top,`<div class="gainb"><h2 class="o2">${P.esc(title||'You got')}</h2><div class="gainl">${L.map((q,i)=>`<div class="gq" style="animation-delay:${i*90}ms">${q.hero?P.portrait({id:q.hero,tier:q.tier,size:92}):q.id?P.slot({id:q.id,tier:q.tier,slot:q.slot,size:92}):P.give({what:q.what,n:q.n,size:84})}<span>${P.esc(q.name||P.nameOf(q.what))}</span></div>`).join('')}</div><p>Tap to go on</p></div>`);requestAnimationFrame(()=>b.classList.add('in'));P.snd('item');let ok=0;setTimeout(()=>ok=1,350);b.addEventListener('click',()=>{if(!ok)return;ok=0;b.classList.remove('in');P.snd('tap');setTimeout(()=>{b.remove();r()},200)})});
 
 // ---------- screens. A screen: HZP.screen('party',{need(args) -> names of pictures, open(el,args), update(), close(), back() -> true when it has used the back button itself})
+// A canvas holds its memory until the browser cleans up, and Safari does that late: every new main screen left 10 MB behind. So what is no longer seen gives it back at once: canvases, or everything drawn below an element
+P.free=(...L)=>{for(const q of L)if(q)for(const c of q.getContext?[q]:q.querySelectorAll?q.querySelectorAll('canvas'):[])c.width=c.height=0};
+const gone=e=>{P.free(e);e.remove()};
 const DEF={},stack=[];let now=null,layer,busy=false,spin;
 P.screen=(n,d)=>{DEF[n]=d};P.has_screen=n=>!!DEF[n];P.stack=stack;P.current=()=>now&&now.name;
 async function show(name,args,dir){const d=DEF[name];if(!d){P.toast('This part is not built yet.');return false}if(busy)return false;busy=true;const old=now;let need=[],slow=setTimeout(()=>spin.classList.add('on'),260);
@@ -82,14 +87,14 @@ async function show(name,args,dir){const d=DEF[name];if(!d){P.toast('This part i
  if(old)try{old.def.close&&old.def.close()}catch(e){console.error(e)}
  const el=mk('div','unit scr '+name+(dir<0?' from':''),layer);el.dataset.screen=name;unit(el);now={name,args,el,def:d};layer.classList.add('on');
  try{d.open(el,args||{})}catch(e){console.error(name,e)}
- void el.offsetWidth;el.classList.add('in');if(old){old.el.classList.add('out');setTimeout(()=>old.el.remove(),230)}setTimeout(()=>{busy=false},120);setTimeout(()=>{P.trim(need);
+ void el.offsetWidth;el.classList.add('in');if(old){old.el.classList.add('out');setTimeout(()=>gone(old.el),230)}setTimeout(()=>{busy=false},120);setTimeout(()=>{P.trim(need);
   // the great pictures of the last fight go out too (view.js and fx2.js, when they can). After 'result' the same fight may start again
   if(!/^result/.test(name)&&now&&!(window.HZBattle&&window.HZBattle.g))for(const k of['HZV','HZFX2'])if(window[k]&&window[k].free)try{window[k].free()}catch(e){console.error(e)}},900);if(P.onScreen)P.onScreen(name);document.dispatchEvent(new CustomEvent('hz:screen',{detail:name}));return true}
 P.open=async(name,args)=>{const o=now;const ok=await show(name,args,1);if(ok&&o)stack.push({name:o.name,args:o.args});return ok};
 P.swap=(name,args)=>show(name,args,1);                       // takes the place of the screen that is open
 P.back=async()=>{if(busy)return;if(now&&now.def.back&&now.def.back())return;const q=stack.pop();if(q)return show(q.name,q.args,-1);if(P.home)P.home()};
 P.root=async(name,args)=>{stack.length=0;return show(name,args,1)};
-P.closeAll=()=>{stack.length=0;if(now){const o=now;now=null;o.el.classList.add('out');try{o.def.close&&o.def.close()}catch(e){console.error(e)}setTimeout(()=>{o.el.remove();if(!now){layer.classList.remove('on');P.trim([],30)}},230)}};
+P.closeAll=()=>{stack.length=0;if(now){const o=now;now=null;o.el.classList.add('out');try{o.def.close&&o.def.close()}catch(e){console.error(e)}setTimeout(()=>{gone(o.el);if(!now){layer.classList.remove('on');P.trim([],30)}},230)}};
 P.refresh=()=>{if(now&&now.def.update)now.def.update()};
 // the upper line of a menu: back button, title, money. o: {title, money:['coins','wicks'], more:html}
 P.head=(el,o)=>{const h=mk('div','hd',el,`<button class="bk sign" aria-label="Back">${P.ic('back',24)}</button><h1 class="o2">${P.esc(o.title)}</h1><div class="purse">${o.more||''}${(o.money||[]).map(k=>`<div class="money" data-k="${k}">${P.thing(k,24)}<b></b></div>`).join('')}</div>`);P.tap(h.querySelector('.bk'),()=>P.back(),{sound:'tap'});P.purse(el);return h};
@@ -110,7 +115,7 @@ P.init=()=>{P.app=$('#app')||mk('div','',document.body);P.app.id='app';probe=mk(
  for(const k of['contextmenu','selectstart','dragstart','gesturestart','gesturechange','dblclick'])document.addEventListener(k,e=>{if(!field(e))e.preventDefault()},{passive:false});
  document.addEventListener('pointerdown',()=>P.wake(),{capture:true,passive:true});
  // The size is asked again a little later: an iPhone gives the old numbers while it turns. A keyboard makes the window low: that is no reason to turn or shrink the game
- let t=0,t2=0,w0=0,h0=0;const typing=()=>{const a=document.activeElement;return!!a&&/^(TEXTAREA|INPUT)$/.test(a.tagName)},same=()=>window.innerWidth===w0&&window.innerHeight===h0,go=()=>{if(typing()&&window.innerWidth===w0||same())return;w0=window.innerWidth;h0=window.innerHeight;fit()},
+ let t=0,t2=0,w0=0,h0=0;const typing=()=>{const a=document.activeElement;return!!a&&/^(TEXTAREA|INPUT)$/.test(a.tagName)},same=()=>window.innerWidth===w0&&P.glass()[1]===h0,go=()=>{if(typing()&&window.innerWidth===w0||same())return;w0=window.innerWidth;h0=P.glass()[1];fit()},
   again=()=>{go();clearTimeout(t);clearTimeout(t2);t=setTimeout(go,260);t2=setTimeout(()=>{if(!typing())fit()},900)};
  for(const k of['resize','orientationchange','pageshow'])window.addEventListener(k,again);if(window.visualViewport)window.visualViewport.addEventListener('resize',again);
  document.addEventListener('focusout',()=>setTimeout(()=>{if(!typing()){window.scrollTo(0,0);again()}},120));go()};

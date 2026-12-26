@@ -37,9 +37,11 @@ V.need=function(ids,place,look,boss,on){const L=[...new Set(ids)].map(k=>KIND[k]
  if(p){for(const k in p.layers){if(k==='ground_boss'&&!boss||k==='ground'&&boss&&p.layers.ground_boss)continue;if(k.startsWith('sky')){const q=p.looks&&p.looks[look]&&p.looks[look].sky||'sky';if(k!==q&&!(boss&&NEXT[place]&&p.looks[NEXT[place]]&&k===p.looks[NEXT[place]].sky))continue}L.push(p.layers[k][0]+'.webp')}const lq=p.looks&&p.looks[look]||{};for(const k in lq.over||{})L.push(lq.over[k][0]+'.webp');for(const q of(boss&&p.anim_boss||[]).concat(p.anim,lq.anim||[]))L.push(q.f+'.webp')}
  seen=[...new Set(seen.concat(ids))].slice(-24);let n=0;const N=L.length+1,up=()=>{n++;on&&on(n/N)};return Promise.all(L.map(f=>load(f).then(up)).concat(fx2().then(()=>window.HZFX2&&HZFX2.need(ids)).then(()=>window.HZULT&&(HZULT.init(V),HZULT.need(ids))).then(up))).then(()=>{if(!S.party)small();for(const k of ids)atlas(KIND[k]||k)})};
 // big pictures of other places go out of the memory
-V.drop=function(place){for(const k in IMG)if(k.startsWith('st_')&&!k.startsWith('st_'+place+'_')){delete IMG[k]}STAGE=null};
+V.drop=function(place){for(const k in IMG)if(k.startsWith('st_')&&!k.startsWith('st_'+place+'_')){delete IMG[k]}bare()};
+// layers that were painted for the light of one stage: made empty, because Safari would keep them for long
+function bare(){const o=STAGE,s=new Set();STAGE=null;if(!o)return;for(const L of[o.L,o.L2||{},o.old||{}])for(const k in L)s.add(L[k].im);for(const k in o.A||{})s.add(o.A[k]);for(const c of s)if(c&&c.getContext)c.width=c.height=0}
 // after a fight: let the pictures of the stage and the figures go (page.js calls it)
-V.free=()=>{if(window.HZULT)HZULT.free();for(const k in IMG)if(/^(st|a)_|^things/.test(k))delete IMG[k];for(const k in ATL)delete ATL[k];STAGE=null;R.length=0;ghosts.length=0;G=null};
+V.free=()=>{if(window.HZULT)HZULT.free();for(const k in IMG)if(/^(st|a)_|^things/.test(k))delete IMG[k];for(const k in ATL)delete ATL[k];bare();R.length=0;ghosts.length=0;G=null};
 const mk=(w,h,f)=>{const c=document.createElement('canvas');c.width=Math.max(1,w|0);c.height=Math.max(1,h|0);const x=c.getContext('2d');if(f)f(x,w,h);return c};
 
 // ---------- small ready-made pictures
@@ -102,7 +104,7 @@ const pick=(...n)=>{for(const k of n)if(FX[k])return k;return null};
 V.zoom=540;
 V.resize=function(w,h,r,less){dpr=r;cssW=w;cssH=h;VH=V.zoom;Z=Math.max(1,Math.min(4,Math.round(h*r/VH+.2))-(less||0));VW=Math.max(700,Math.min(1300,Math.round(VH*w/h)));DW=VW*Z;DH=VH*Z;
  if(cv.width!==DW||cv.height!==DH){cv.width=DW;cv.height=DH}cv.style.width=w+'px';cv.style.height=h+'px';cv.style.imageRendering=Math.abs(h*r/DH-1)<.02?'pixelated':'auto';cx.imageSmoothingEnabled=false;kx=DW/w;ky=DH/h;
- const w2=VW+2,h2=VH+2;if(!gl||gl.width!==w2||gl.height!==h2){gl=mk(w2,h2);g2=gl.getContext('2d');al=mk(w2,h2);a2=al.getContext('2d');stripeP=null}
+ const w2=VW+2,h2=VH+2;if(!gl||gl.width!==w2||gl.height!==h2){if(gl)gl.width=gl.height=al.width=al.height=0;gl=mk(w2,h2);g2=gl.getContext('2d');al=mk(w2,h2);a2=al.getContext('2d');stripeP=null}
  cam.y=Math.round(376-.622*VH)-BACK;cam.set=false;glyphs();plates.clear();V.Z=Z;V.VW=VW;V.VH=VH};
 let kx=1,ky=1;                       // canvas dots in one CSS dot
 V.init=function(c){cv=c;cx=c.getContext('2d',{alpha:false});V.cam=cam};V.canvas=()=>cv;
@@ -113,7 +115,7 @@ const CH='0123456789,!+-';
 const STYLE=[['#ffffff',18],['#c9f6ff',25],['#fff0b4',36],['#a9f5a6',22],['#ff9d8c',22],['#ffffff',16],['#d6f8ff',34],['#fff0b4',26]];
 function glyphs(){const u=DH/540;let w=0,h=0;const m=mk(4,4).getContext('2d');
  STYLE.forEach((s,i)=>{const z=s[1]*u;m.font='800 '+z+'px AS,sans-serif';GM[i]=[];GH[i]={y:h,h:Math.ceil(z*1.25),p:Math.ceil(3*u),z};let x=0;for(let k=0;k<CH.length;k++){const a=m.measureText(CH[k]).width;GM[i].push({x,w:Math.ceil(a+6*u),a});x+=Math.ceil(a+6*u)+2}w=Math.max(w,x);h+=GH[i].h+2});
- GA=mk(w,h,x=>{x.textBaseline='alphabetic';STYLE.forEach((s,i)=>{x.font='800 '+GH[i].z+'px AS,sans-serif';for(let k=0;k<CH.length;k++)text(x,CH[k],GM[i][k].x+GH[i].p,GH[i].y+GH[i].z*.92,k===11&&(i===2||i===7)?'#ffc93c':s[0],u)})});
+ if(GA)GA.width=GA.height=0;GA=mk(w,h,x=>{x.textBaseline='alphabetic';STYLE.forEach((s,i)=>{x.font='800 '+GH[i].z+'px AS,sans-serif';for(let k=0;k<CH.length;k++)text(x,CH[k],GM[i][k].x+GH[i].p,GH[i].y+GH[i].z*.92,k===11&&(i===2||i===7)?'#ffc93c':s[0],u)})});
  WORD={};for(const[n,c,z]of[['In time!','#ffe58a',25],['Block','#dfe6ff',19],['Next!','#ffe58a',25]]){WORD[n]=mk(z*u*6,z*u*1.4,(x,W,H)=>{x.font='800 '+z*u+'px AS,sans-serif';x.textAlign='center';text(x,n,W/2,H*.72,c,u)})}}
 function text(x,s,a,b,c,u){x.lineJoin='round';x.shadowColor='rgba(10,6,30,.7)';x.shadowBlur=3*u;x.shadowOffsetY=2*u;x.strokeStyle='#17132e';x.lineWidth=2.6*u;x.strokeText(s,a,b);x.shadowColor='transparent';x.fillStyle=c;x.fillText(s,a,b)}
 const NUM=[];for(let i=0;i<36;i++)NUM.push({own:null,sum:0,on:0,x:0,y:0,z:0,t:0,dur:1,st:0,n:0,d:new Uint8Array(12),dx:0,word:null});let numI=0;
@@ -394,13 +396,13 @@ let RO=0;const BEAD2=[2,4];
 let STAGE=null;
 const NEXT={nest:'night'};      // place: look of the last part of the boss fight
 function graded(im,g,ov,dy){return mk(im.width,im.height,(x,w,h)=>{x.drawImage(im,0,0);if(g){x.globalCompositeOperation='multiply';x.fillStyle=`rgb(${g.slice(0,3).map(v=>Math.round(v*255)).join(',')})`;x.fillRect(0,0,w,h);if(g.length>5){x.globalCompositeOperation='lighter';x.fillStyle=`rgb(${g.slice(3).join(',')})`;x.fillRect(0,0,w,h)}x.globalCompositeOperation='destination-in';x.drawImage(im,0,0)}if(ov){x.globalCompositeOperation='source-over';x.drawImage(ov,0,dy)}})}
-V.stage=function(st){const p=ART.places[st.place];if(!p){STAGE=null;return}const boss=!!(st.bossGround&&p.layers.ground_boss),lk=p.looks&&p.looks[st.look]||null,sky=lk&&lk.sky||'sky',g=lk&&lk.grade&&lk.grade.some(v=>v<.995)?lk.grade:null,o={p,len:st.len,boss,pieces:boss?null:(st.pieces||[0,1,2,3,4,0,1,2]).slice(0,Math.ceil(st.len*T/640)),L:{},anim:{far:[],mid:[],ground:[],front:[]}};
+V.stage=function(st){bare();const p=ART.places[st.place];if(!p)return;const boss=!!(st.bossGround&&p.layers.ground_boss),lk=p.looks&&p.looks[st.look]||null,sky=lk&&lk.sky||'sky',g=lk&&lk.grade&&lk.grade.some(v=>v<.995)?lk.grade:null,o={p,len:st.len,boss,pieces:boss?null:(st.pieces||[0,1,2,3,4,0,1,2]).slice(0,Math.ceil(st.len*T/640)),L:{},anim:{far:[],mid:[],ground:[],front:[]}};
  for(const[k,q]of[['sky',sky],['far','far'],['mid','mid'],['ground',boss?'ground_boss':'ground'],['front','front']]){const l=p.layers[q],im=l&&IMG[l[0]+'.webp'];const v=lk&&lk.over&&lk.over[k],ov=v&&IMG[v[0]+'.webp'];if(im)o.L[k]={im:(g||ov)&&k!=='sky'?graded(im,g,ov,v?v[2]-l[2]:0):im,w:l[1],y:l[2],h:l[3]}}
  for(const q of boss&&p.anim_boss?p.anim.filter(a=>a.layer!=='ground').concat(p.anim_boss):p.anim.concat(lk&&lk.anim||[]))if(IMG[q.f+'.webp']&&o.anim[q.layer])o.anim[q.layer].push(q);
  SH.length=0;SHC=`rgba(${p.shadow.join(',')})`;STAGE=o;V.step=p.step;o.next=boss&&NEXT[st.place]&&p.looks&&p.looks[NEXT[st.place]]||null};
 // the light changes: every layer gets a second picture (one in each frame, so nothing stops), then both are mixed for some seconds
 V.turn=function(){const o=STAGE;if(!o||!o.next||o.L2)return;const n=o.next,p=o.p;o.L2={};o.mix=0;o.A={};o.todo=Object.keys(o.L).map(k=>()=>{const q=k==='sky'?p.layers[n.sky||'sky']:null,im=q&&IMG[q[0]+'.webp'];o.L2[k]=q&&im?{im,w:q[1],y:q[2],h:q[3]}:Object.assign({},o.L[k],{im:graded(o.L[k].im,n.grade)})});for(const k in o.anim)for(const q of o.anim[k])if(!/lamp|glow|flame|glint/.test(q.f))o.todo.push(()=>{if(!o.A[q.f]&&IMG[q.f+'.webp'])o.A[q.f]=graded(IMG[q.f+'.webp'],n.grade)})};
-function turning(dt){const o=STAGE;if(!o||!o.next)return;if(!o.L2){const E=G&&G.enemies;if(E)for(let i=0;i<E.length;i++)if(E[i].boss&&E[i].phase>2){V.turn();break}return}if(o.todo.length){o.todo.shift()();return}if(o.mix<1){o.mix=Math.min(1,o.mix+dt/7);if(o.mix===1){o.L=o.L2;o.next=null}}}
+function turning(dt){const o=STAGE;if(!o||!o.next)return;if(!o.L2){const E=G&&G.enemies;if(E)for(let i=0;i<E.length;i++)if(E[i].boss&&E[i].phase>2){V.turn();break}return}if(o.todo.length){o.todo.shift()();return}if(o.mix<1){o.mix=Math.min(1,o.mix+dt/7);if(o.mix===1){o.old=o.L;o.L=o.L2;o.next=null}}}
 function both(k,f){const o=STAGE;f(o.L[k]);if(o.next&&o.mix>0&&o.L2[k]){cx.globalAlpha=o.mix;f(o.L2[k]);cx.globalAlpha=1}}
 let SHC='rgba(18,14,38,.46)';
 // a picture that joins with itself: only the part that can be seen
