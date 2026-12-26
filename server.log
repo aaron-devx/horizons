@@ -1,0 +1,155 @@
+   0.0 website at http://localhost:8080/horizons/
+   5.7 mac: 33.52% user, 66.47% sys, 0.0% idle  | 7025M used (2009M wired, 1326M compressor), 132M unused. | 3907(0) swapins, 14304(0) swapouts. | SimRenderServer 135M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 78M 2263, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504, MobileCal 33M 12285
+  10.5 mac: 40.32% user, 59.67% sys, 0.0% idle  | 7024M used (1993M wired, 1367M compressor), 133M unused. | 3915(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 78M 2263, WindowServer 58M 173, Siri AI 52M 405, xcodebuild 44M 19587, amsengagementd 35M 2504
+  15.5 mac: 29.3% user, 66.12% sys, 4.83% idle  | 7062M used (1999M wired, 1387M compressor), 95M unused. | 3915(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 78M 2263, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  20.5 mac: 25.66% user, 64.60% sys, 9.73% idle  | 7081M used (2001M wired, 1386M compressor), 77M unused. | 3915(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 78M 2263, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  25.5 mac: 26.27% user, 73.72% sys, 0.0% idle  | 7081M used (2001M wired, 1385M compressor), 76M unused. | 3915(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 78M 2263, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  32.4 mac: 48.36% user, 51.63% sys, 0.0% idle  | 7050M used (2012M wired, 1386M compressor), 107M unused. | 3927(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 121M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 80M 2263, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  36.2 mac: 48.94% user, 51.5% sys, 0.0% idle  | 7044M used (2018M wired, 1391M compressor), 114M unused. | 3991(0) swapins, 14304(0) swapouts. | SimRenderServer 128M 2242, SimMetalHost 121M 2251, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SpringBoard 79M 2263, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  50.6 mac: 69.82% user, 30.17% sys, 0.0% idle  | 7068M used (2021M wired, 1423M compressor), 89M unused. | 3999(0) swapins, 14304(0) swapouts. | SimRenderServer 125M 2242, SimMetalHost 120M 2251, Runner.Worker 94M 1048, SpringBoard 90M 2263, Runner.Listener 80M 1044, xcodebuild 62M 19587, WindowServer 58M 173, Siri AI 52M 405, amsengagementd 35M 2504
+  83.4 mac:  |  |  | 
+  84.5 1 files asked for, now index.html
+  87.4 SAFARI 7fjq {"scr":null,"web":"off 0.00","size":"402x714@3","edge":"0px","ready":false,"talk":null,"fight":null,"phase":null,"sound":null,"missing":0,"coins":null,"worker":false,"hidden":false,"ask":false,"b":false,"fps":4}
+@@MARK safari
+ 110.0 404 /apple-touch-icon.png
+ 110.1 404 /favicon.ico
+ 110.1 404 /apple-touch-icon-precomposed.png
+ 110.6 SAFARI 7fjq   34.0 ERROR Script error. :0:0
+ 111.2 mac:  |  |  | 
+ 136.3 mac:  |  |  | 
+ 150.1 mac: 48.30% user, 51.69% sys, 0.0% idle  | 7033M used (2222M wired, 1657M compressor), 124M unused. | 4015(0) swapins, 14304(0) swapouts. | SimRenderServer 358M 2242, SimMetalHost 126M 2251, SpringBoard 97M 2263, Runner.Worker 94M 1048, Runner.Listener 80M 1044, xcodebuild 77M 19587, MobileSafari 66M 21824, Steps-Runner 59M 21159, WindowServer 58M 173
+ 152.7 mac: 35.97% user, 64.2% sys, 0.0% idle  | 7058M used (2164M wired, 1630M compressor), 99M unused. | 4019(0) swapins, 14304(0) swapouts. | SimRenderServer 181M 2242, SimMetalHost 126M 2251, SpringBoard 97M 2263, Runner.Worker 94M 1048, Runner.Listener 80M 1044, xcodebuild 77M 19587, MobileSafari 66M 21824, Steps-Runner 59M 21159, WindowServer 58M 173
+ 157.6 mac: 53.62% user, 46.37% sys, 0.0% idle  | 7021M used (2133M wired, 1619M compressor), 136M unused. | 4059(0) swapins, 14304(0) swapouts. | SimRenderServer 167M 2242, SimMetalHost 125M 2251, SpringBoard 96M 2263, Runner.Worker 94M 1048, Runner.Listener 80M 1044, xcodebuild 77M 19587, MobileSafari 66M 21824, Steps-Runner 60M 21159, WindowServer 58M 173
+ 163.7 mac: 67.36% user, 32.63% sys, 0.0% idle  | 7043M used (2198M wired, 1642M compressor), 115M unused. | 4063(0) swapins, 14304(0) swapouts. | SimRenderServer 170M 2242, SimMetalHost 125M 2251, SpringBoard 98M 2263, Runner.Worker 94M 1048, Runner.Listener 80M 1044, SimMetalHost 77M 2253, xcodebuild 77M 19587, MobileSafari 66M 21824, Steps-Runner 60M 21159
+ 173.5 mac: 64.86% user, 35.13% sys, 0.0% idle  | 7069M used (2133M wired, 1639M compressor), 88M unused. | 4063(0) swapins, 14304(0) swapouts. | SimRenderServer 178M 2242, SimMetalHost 125M 2251, SpringBoard 98M 2263, Runner.Worker 94M 1048, Runner.Listener 80M 1044, xcodebuild 78M 19587, MobileSafari 66M 21824, Steps-Runner 61M 21159, SimMetalHost 60M 2253
+ 175.9 APP    yqaf {"scr":null,"web":"off 0.00","size":"402x874@3","edge":"0px","ready":false,"talk":null,"fight":null,"phase":null,"sound":null,"missing":0,"coins":null,"worker":false,"hidden":false,"ask":false,"b":false,"fps":4}
+ 181.0 APP    yqaf {"scr":null,"web":"off 0.00","size":"402x874@3","edge":"62px 0px 34px","ready":false,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 0","missing":0,"coins":null,"worker":true,"hidden":false,"ask":false,"b":false,"fps":28}
+ 182.8 APP    yqaf {"scr":null,"web":"loading 0.01","size":"402x874@3","edge":"62px 0px 34px","ready":false,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 5","missing":0,"coins":null,"worker":true,"hidden":false,"ask":false,"b":false,"fps":60}
+ 186.9 APP    yqaf {"scr":"title","web":"loading 0.02","size":"402x874@3","edge":"62px 0px 34px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 5","missing":0,"coins":0,"worker":true,"hidden":false,"ask":false,"b":false,"fps":51}
+ 188.5 61 files asked for, now a/lb_h_ilo.webp
+ 190.4      drawn by zoom, 3 dots, unit 0.744, iOS 18_7
+ 194.7 ok   the game fills the glass and stays still, upright {"inner":"402x874","seen":"874","glass":"402x874","game":"874x402","body":874,"scroll":"0 of 874","rot":true}
+ 213.9 APP    yqaf {"scr":"title","web":"loading 0.25","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 5","missing":0,"coins":0,"worker":true,"hidden":false,"ask":false,"b":false,"fps":58}
+ 214.9 mac:  |  |  | 
+ 223.1 ok   the game fills the glass and stays still, turned {"inner":"874x402","seen":"402","glass":"402x874","game":"874x402","body":402,"scroll":"0 of 402","rot":false}
+ 234.9 121 files asked for, now mus_summon.mp3
+ 239.7 mac:  |  |  | 
+ 266.6 mac:  |  |  | 
+ 289.1 mac:  |  |  | 
+ 319.1 181 files asked for, now a/map3_sky.webp
+ 322.3 mac:  |  |  | 
+ 336.4 241 files asked for, now st_cave.json
+ 351.9 mac:  |  |  | 
+ 362.4 301 files asked for, now hf20.json
+ 375.4 mac:  |  |  | 
+ 376.4 APP    yqaf {"scr":"title","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 5","missing":0,"coins":0,"worker":true,"hidden":false,"ask":false,"b":false,"fps":55}
+ 376.8 ok   all files are on the phone 
+ 404.1 way points: finger at 0.42 0.62 arrives at 0.42 0.62
+ 411.2 mac:  |  |  | 
+ 428.9 way points: finger at 0.8 0.3 arrives at 0.80 0.30
+ 430.2 ok   the finger arrives where it should 
+ 434.9 APP    yqaf {"scr":null,"web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":true,"fight":false,"phase":null,"sound":"running calm voices 0 files 5","missing":0,"coins":0,"worker":true,"hidden":false,"ask":false,"b":false,"fps":9}
+ 444.6 ok   one click [{"k":"pointerdown","x":367,"y":249.33333333333334,"own":0,"to":"tt-a tt-shine"},{"k":"touchend","x":367,"y":249.33333333333334,"own":0,"to":"tt-a tt-shine"},{"k":"click","x":367,"y":249,"own":0,"to":"tt-a tt-shine"}]
+ 445.9 ok   the first tap opens the story {"scr":null,"web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":true,"fight":false,"phase":null,"sound":"running calm voices 0 files 5","missing":0,"coins":0,"worker":true,"hidden":false,"ask":false,"b":false,"fps":55}
+ 446.1 mac:  |  |  | 
+ 456.6 ok   the sound runs "running calm voices 0 files 5"
+ 467.4 APP    627i (kept, without internet) {"scr":null,"web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":true,"fight":false,"phase":null,"sound":"running calm voices 0 files 5","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":4} 
+ 467.7 APP    627i (kept, without internet) {"scr":null,"web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":true,"fight":false,"phase":null,"sound":"running calm voices 0 files 5","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":6} 
+ 467.7 APP    627i {"scr":null,"web":"off 0.00","size":"874x402@3","edge":"0px 62px 20px","ready":false,"talk":null,"fight":null,"phase":null,"sound":null,"missing":0,"coins":null,"worker":true,"hidden":false,"ask":false,"b":false,"fps":28}
+ 472.3 APP    627i {"scr":null,"web":"off 0.00","size":"874x402@3","edge":"0px 62px 20px","ready":false,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 0","missing":0,"coins":null,"worker":true,"hidden":false,"ask":false,"b":false,"fps":36}
+ 477.0 APP    627i {"scr":"title","web":"off 0.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 0","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":19}
+ 478.0 mac:  |  |  | 
+ 498.0 APP    627i {"scr":"title","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"null null voices 0 files 0","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":60}
+ 506.6 APP    627i {"scr":"lobby","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running null voices 0 files 0","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":49}
+ 527.6 ok   with a save, a tap opens the main screen "lobby"
+ 722.9 mac:  |  |  | 
+ 776.0 mac:  |  |  | 
+ 822.9 APP    627i {"scr":"heroes","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running null voices 0 files 2","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":51}
+ 826.3 ok   a button of the main screen opens its screen [[0.18595358981693363,0.08514070273631841,"pennant"],"heroes"]
+ 850.6 APP    627i {"scr":"map","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running null voices 0 files 2","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":15}
+ 862.9      map: main screen after 1107 ms, open after 4214 ms, all pictures after 4531 ms
+ 873.7 mac:  |  |  | 
+ 918.2 mac:  |  |  | 
+ 960.9 mac:  |  |  | 
+ 984.8 mac:  |  |  | 
+ 993.1 APP    627i {"scr":"party","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running null voices 0 files 2","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":18}
+ 994.5      party: main screen after 738 ms, open after 2615 ms, all pictures after 2928 ms
+1081.4 mac:  |  |  | 
+1153.9 mac:  |  |  | 
+1173.1 APP    627i {"scr":"heroes","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":9}
+1174.7      heroes: main screen after 1013 ms, open after 3549 ms, all pictures after 3555 ms
+1176.3 mac:  |  |  | 
+1182.9 mac: 42.98% user, 57.1% sys, 0.0% idle  | 7046M used (5450M wired, 732M compressor), 111M unused. | 87180(0) swapins, 296090(0) swapouts. | SimRenderServer 3951M 2242, com.apple.WebKit 269M 23029, SimMetalHost 127M 2251, Steps-Runner 125M 21159, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 82M 1044, MobileSafari 66M 21824, xcodebuild 65M 19587
+1208.3 mac:  |  |  | 
+1215.2 APP    627i {"scr":"bag","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 1 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":4}
+1220.0      bag: main screen after 413 ms, open after 1507 ms, all pictures after 2073 ms
+1387.3 mac:  |  |  | 
+1424.2 mac:  |  |  | 
+1502.4 mac:  |  |  | 
+1527.3 mac:  |  |  | 
+1546.1 APP    627i {"scr":"forge","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":3}
+1546.7      forge: main screen after 734 ms, open after 1726 ms, all pictures after 2993 ms
+1556.2 mac:  |  |  | 
+1561.3 mac: 45.48% user, 54.29% sys, 0.22% idle  | 7049M used (4495M wired, 1221M compressor), 108M unused. | 121673(0) swapins, 381654(0) swapouts. | SimRenderServer 5705M 2242, com.apple.WebKit 242M 23029, SimMetalHost 152M 2251, Steps-Runner 148M 21159, SpringBoard 100M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 73M 2337, MobileSafari 66M 21824
+1568.6 mac: 46.18% user, 53.76% sys, 0.5% idle  | 7050M used (4420M wired, 1213M compressor), 107M unused. | 125551(0) swapins, 381654(0) swapouts. | SimRenderServer 4729M 2242, com.apple.WebKit 237M 23029, Steps-Runner 148M 21159, SimMetalHost 139M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 74M 2337, MobileSafari 66M 21824
+1574.8 APP    627i {"scr":"shop","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 1 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":3}
+1574.9      shop: main screen after 286 ms, open after 1997 ms, all pictures after 2200 ms
+1576.7 mac: 35.22% user, 64.77% sys, 0.0% idle  | 7035M used (4676M wired, 1183M compressor), 122M unused. | 129747(0) swapins, 381654(0) swapouts. | SimRenderServer 4645M 2242, com.apple.WebKit 244M 23029, Steps-Runner 149M 21159, SimMetalHost 130M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 75M 2337, MobileSafari 66M 21824
+1578.8 mac: 43.64% user, 56.35% sys, 0.0% idle  | 7035M used (4685M wired, 1172M compressor), 123M unused. | 130262(0) swapins, 381654(0) swapouts. | SimRenderServer 4524M 2242, com.apple.WebKit 244M 23029, Steps-Runner 149M 21159, SimMetalHost 130M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 74M 2337, MobileSafari 66M 21824
+1584.2 mac: 48.38% user, 51.61% sys, 0.0% idle  | 6995M used (4738M wired, 949M compressor), 162M unused. | 131400(0) swapins, 381654(0) swapouts. | SimRenderServer 4207M 2242, com.apple.WebKit 244M 23029, Steps-Runner 149M 21159, SimMetalHost 141M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 75M 2337, MobileSafari 66M 21824
+1588.4 mac: 44.10% user, 55.89% sys, 0.0% idle  | 6672M used (4728M wired, 537M compressor), 485M unused. | 132878(0) swapins, 381654(0) swapouts. | SimRenderServer 3246M 2242, com.apple.WebKit 244M 23029, Steps-Runner 149M 21159, SimMetalHost 131M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 75M 2337, MobileSafari 66M 21824
+1594.9 APP    627i {"scr":"gather","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":6}
+1595.7      gather: main screen after 96 ms, open after 854 ms, all pictures after 855 ms
+1595.7 mac: 46.32% user, 53.67% sys, 0.0% idle  | 7038M used (4968M wired, 618M compressor), 119M unused. | 137358(0) swapins, 381654(0) swapouts. | SimRenderServer 3270M 2242, com.apple.WebKit 252M 23029, Steps-Runner 149M 21159, SimMetalHost 142M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1598.2 mac: 45.78% user, 54.21% sys, 0.0% idle  | 6892M used (4376M wired, 379M compressor), 265M unused. | 137894(0) swapins, 381654(0) swapouts. | SimRenderServer 2915M 2242, com.apple.WebKit 262M 23029, Steps-Runner 150M 21159, SimMetalHost 142M 2251, SpringBoard 100M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1602.8 mac: 26.27% user, 56.20% sys, 17.51% idle  | 4460M used (2173M wired, 412M compressor), 2698M unused. | 142898(0) swapins, 381654(0) swapouts. | com.apple.WebKit 256M 23029, SimRenderServer 247M 2242, Steps-Runner 150M 21159, SimMetalHost 138M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1607.8 mac: 37.40% user, 58.77% sys, 3.81% idle  | 4815M used (2177M wired, 456M compressor), 2342M unused. | 148599(0) swapins, 381654(0) swapouts. | com.apple.WebKit 256M 23029, SimRenderServer 247M 2242, Steps-Runner 151M 21159, SimMetalHost 130M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1613.2 mac: 48.10% user, 51.89% sys, 0.0% idle  | 5009M used (2202M wired, 466M compressor), 2148M unused. | 150396(0) swapins, 381654(0) swapouts. | SimRenderServer 257M 2242, com.apple.WebKit 256M 23029, Steps-Runner 151M 21159, SimMetalHost 134M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1614.6 APP    627i {"scr":"duty","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":2}
+1614.7      duty: main screen after 110 ms, open after 510 ms, all pictures after 510 ms
+1618.3 mac: 46.24% user, 53.75% sys, 0.0% idle  | 5194M used (2233M wired, 475M compressor), 1963M unused. | 151825(0) swapins, 381654(0) swapouts. | SimRenderServer 288M 2242, com.apple.WebKit 267M 23029, Steps-Runner 151M 21159, SimMetalHost 131M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1624.0 mac: 54.30% user, 45.69% sys, 0.0% idle  | 5315M used (2256M wired, 483M compressor), 1842M unused. | 153004(0) swapins, 381654(0) swapouts. | SimRenderServer 295M 2242, com.apple.WebKit 260M 23029, Steps-Runner 151M 21159, SimMetalHost 131M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1628.2 mac: 41.77% user, 58.22% sys, 0.0% idle  | 5411M used (2243M wired, 490M compressor), 1746M unused. | 153913(0) swapins, 381654(0) swapouts. | SimRenderServer 290M 2242, com.apple.WebKit 260M 23029, Steps-Runner 151M 21159, SimMetalHost 130M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1634.6 APP    627i {"scr":"journal","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":3}
+1634.6      journal: main screen after 92 ms, open after 805 ms, all pictures after 805 ms
+1635.5 mac: 49.62% user, 50.37% sys, 0.0% idle  | 5714M used (2496M wired, 503M compressor), 1444M unused. | 159138(0) swapins, 385005(0) swapouts. | SimRenderServer 319M 2242, com.apple.WebKit 269M 23029, Steps-Runner 152M 21159, SimMetalHost 130M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1639.6 mac: 39.91% user, 60.8% sys, 0.0% idle  | 5739M used (2254M wired, 514M compressor), 1418M unused. | 161082(0) swapins, 385005(0) swapouts. | SimRenderServer 293M 2242, com.apple.WebKit 269M 23029, Steps-Runner 152M 21159, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1643.3 mac: 34.9% user, 65.90% sys, 0.0% idle  | 5804M used (2275M wired, 517M compressor), 1353M unused. | 161754(0) swapins, 385005(0) swapouts. | SimRenderServer 333M 2242, com.apple.WebKit 265M 23029, Steps-Runner 152M 21159, SimMetalHost 149M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1648.1 mac: 36.46% user, 63.53% sys, 0.0% idle  | 5968M used (2258M wired, 543M compressor), 1189M unused. | 164718(0) swapins, 385005(0) swapouts. | SimRenderServer 293M 2242, com.apple.WebKit 262M 23029, Steps-Runner 153M 21159, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1653.2 mac: 35.57% user, 64.42% sys, 0.0% idle  | 6156M used (2269M wired, 560M compressor), 1001M unused. | 166653(0) swapins, 385005(0) swapouts. | SimRenderServer 314M 2242, com.apple.WebKit 262M 23029, Steps-Runner 154M 21159, SimMetalHost 135M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 76M 2337, MobileSafari 66M 21824
+1655.5 APP    627i {"scr":"settings","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":2}
+1655.7      settings: main screen after 82 ms, open after 564 ms, all pictures after 564 ms
+1658.1 mac: 49.10% user, 50.89% sys, 0.0% idle  | 6277M used (2203M wired, 581M compressor), 881M unused. | 169061(0) swapins, 385005(0) swapouts. | SimRenderServer 308M 2242, com.apple.WebKit 251M 23029, Steps-Runner 154M 21159, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 77M 2337, MobileSafari 66M 21824
+1663.3 mac: 38.98% user, 61.1% sys, 0.0% idle  | 6398M used (2201M wired, 591M compressor), 759M unused. | 170623(0) swapins, 385005(0) swapouts. | SimRenderServer 264M 2242, com.apple.WebKit 246M 23029, Steps-Runner 154M 21159, SimMetalHost 135M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 74M 2337, MobileSafari 66M 21824
+1668.3 mac: 48.24% user, 51.75% sys, 0.0% idle  | 6481M used (2188M wired, 591M compressor), 676M unused. | 170773(0) swapins, 385005(0) swapouts. | SimRenderServer 248M 2242, com.apple.WebKit 246M 23029, Steps-Runner 154M 21159, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 74M 2337, MobileSafari 66M 21824
+1673.1 mac: 44.44% user, 55.55% sys, 0.0% idle  | 6649M used (2202M wired, 598M compressor), 508M unused. | 171593(0) swapins, 385005(0) swapouts. | SimRenderServer 257M 2242, com.apple.WebKit 249M 23029, Steps-Runner 154M 21159, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 73M 2337, MobileSafari 66M 21824
+1673.9 ok   20 of 20 buttons on all screens got one click 
+1675.0 APP    627i {"scr":"lantern","web":"whole 1.00","size":"874x402@3","edge":"0px 62px 20px","ready":true,"talk":false,"fight":false,"phase":null,"sound":"running lobby voices 0 files 6","missing":0,"coins":61848,"worker":true,"hidden":false,"ask":false,"b":false,"fps":4}
+1686.5 mac: 55.67% user, 44.32% sys, 0.0% idle  | 7057M used (2642M wired, 644M compressor), 101M unused. | 172048(0) swapins, 385005(0) swapouts. | SimRenderServer 796M 2242, com.apple.WebKit 259M 23029, Steps-Runner 154M 21159, SimMetalHost 132M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 87M 1044, apsd 71M 2337, MobileSafari 66M 21824
+1690.2 ok   the call of a hero goes on with taps [[0.6650547053775744,0.8706662002487562],true,2]
+1692.0 === all good
+1702.0 404 /horizons/a/full_ambrose.webp
+1714.4 mac:  |  |  | 
+1738.1 mac:  |  |  | 
+1763.9 mac:  |  |  | 
+1787.8 mac:  |  |  | 
+1812.8 mac:  |  |  | 
+1834.6 mac:  |  |  | 
+1863.7 mac:  |  |  | 
+1889.8 mac:  |  |  | 
+2009.3 mac:  |  |  | 
+2033.0 mac:  |  |  | 
+2058.0 mac:  |  |  | 
+2084.8 mac:  |  |  | 
+2131.8 mac:  |  |  | 
+2145.4 mac: 49.21% user, 50.78% sys, 0.0% idle  | 7030M used (5183M wired, 1158M compressor), 125M unused. | 229029(0) swapins, 506553(0) swapouts. | SimRenderServer 6434M 2242, com.apple.WebKit 258M 23029, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 94M 1048, Runner.Listener 81M 1044, SimMetalHost 69M 2253, apsd 62M 2337, WindowServer 60M 173
+2169.7 mac:  |  |  | 
+2241.1 mac:  |  |  | 
+2260.2 BAD  the finger does not answer end
+2264.0 mac: 55.21% user, 44.78% sys, 0.0% idle  | 7068M used (5544M wired, 757M compressor), 89M unused. | 242287(0) swapins, 559873(0) swapouts. | SimRenderServer 5038M 2242, com.apple.WebKit 258M 23029, SimMetalHost 156M 2251, SpringBoard 99M 2263, Runner.Worker 98M 1048, Runner.Listener 82M 1044, SimMetalHost 72M 2253, apsd 62M 2337, WindowServer 60M 173
+2274.8 mac: 47.7% user, 52.92% sys, 0.0% idle  | 7040M used (4965M wired, 897M compressor), 117M unused. | 242799(0) swapins, 559873(0) swapouts. | SimRenderServer 5173M 2242, com.apple.WebKit 255M 23029, SimMetalHost 139M 2251, SpringBoard 99M 2263, Runner.Worker 99M 1048, Runner.Listener 82M 1044, SimMetalHost 73M 2253, apsd 62M 2337, WindowServer 60M 173
+2286.2 mac: 55.70% user, 44.29% sys, 0.0% idle  | 7064M used (5108M wired, 1005M compressor), 93M unused. | 245969(0) swapins, 559873(0) swapouts. | SimRenderServer 5186M 2242, com.apple.WebKit 256M 23029, SimMetalHost 129M 2251, SpringBoard 99M 2263, Runner.Worker 99M 1048, Runner.Listener 82M 1044, SimMetalHost 69M 2253, apsd 62M 2337, WindowServer 60M 173
+2314.9 mac:  |  |  | 
+2323.5 mac: 56.49% user, 43.50% sys, 0.0% idle  | 5975M used (3354M wired, 296M compressor), 1182M unused. | 273673(0) swapins, 563293(0) swapouts. | kernel_task 2062M 0, Runner.Worker 96M 1048, Runner.Listener 82M 1044, ReportCrashServi 70M 31847, WindowServer 59M 173, Siri AI 52M 405, ReportCrashServi 45M 31850, diskimagesiod 32M 1547, syspolicyd 31M 230
+2327.5 mac: 69.44% user, 30.55% sys, 0.0% idle  | 6381M used (1867M wired, 275M compressor), 776M unused. | 273826(0) swapins, 563293(0) swapouts. | kernel_task 1629M 0, Runner.Worker 99M 1048, Runner.Listener 82M 1044, WindowServer 59M 173, Siri AI 52M 405, ReportCrashServi 50M 31850, diskimagesiod 32M 1547, syspolicyd 31M 230, Finder 27M 370
+2331.9 mac: 28.57% user, 53.6% sys, 18.36% idle  | 3965M used (1381M wired, 266M compressor), 3192M unused. | 274132(0) swapins, 563293(0) swapouts. | Runner.Worker 100M 1048, Runner.Listener 82M 1044, WindowServer 60M 173, Siri AI 52M 405, diskimagesiod 32M 1547, syspolicyd 31M 230, Finder 27M 370, mds 27M 123, ControlCenter 26M 367
