@@ -1,0 +1,49 @@
+# Plays the Android app on simulated phones: the first stage by touch, every screen, a hero call, away and back, closed and started again, short of memory.
+# Only by hand: Actions, Android, Run workflow. The pictures of every step lie below the finished run.
+name: Android
+on: workflow_dispatch
+permissions:
+  contents: read
+concurrency:
+  group: android
+  cancel-in-progress: true
+jobs:
+  play:
+    name: Android ${{ matrix.android }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { android: 12, api: 31, gpu: swiftshader_indirect, ram: 2048M, cores: 2 } # a cheap phone
+          - { android: 14, api: 34, gpu: guest, ram: 4096M, cores: 4 } # these two draw about one picture a second
+          - { android: 16, api: 36, gpu: guest, ram: 4096M, cores: 4 }
+    env:
+      SIZE: 720x1600
+      DENSITY: 320
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Let the emulator use the processor directly
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: ${{ matrix.ram }}
+          cores: ${{ matrix.cores }}
+          emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim
+          script: node android/phone.js download/Horizons.apk phone
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: Android ${{ matrix.android }}
+          path: phone

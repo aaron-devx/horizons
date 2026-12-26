@@ -186,6 +186,8 @@ node android/try.js dist/Horizons.apk
 
 [`iphone.yml`](.github/workflows/iphone.yml) (Actions → iPhone → Run workflow) starts simulated iPhones with iOS 18, 26 and 27 and does what a player does: Safari, Share, Add to Home Screen, the first stage with a finger, a tap on every screen, then the internet goes away, then a new version comes.
 
+[`android.yml`](.github/workflows/android.yml) (Actions → Android → Run workflow) installs the app on simulated phones with Android 12, 14 and 16. The one with Android 12 is as weak as a cheap phone: 2 GB of memory, 720 x 1600 dots.
+
 ## How it works
 
 ```text
@@ -212,7 +214,7 @@ More in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 | Android | One WebView activity in Java, no permissions |
 | Hosting | GitHub Pages |
 | Build | esbuild |
-| Tests | Node, Playwright with Chrome, simulated iPhones |
+| Tests | Node, Playwright with Chrome, simulated iPhones and Android phones |
 
 ## Project layout
 

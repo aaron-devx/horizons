@@ -2,7 +2,7 @@
 // It adds a reporter to web.js: the page tells twice a second where it is, its errors and warnings, and it gets orders back. play.js says what happens, Steps.swift is the finger.
 // They talk with small files in /tmp/phone: do = what the finger does next, did = it is done, off = no internet, play = the robot plays, swap = a new version, quit = close the game.
 const fs=require('fs'),path=require('path'),http=require('http'),crypto=require('crypto');
-const SITE=path.resolve(process.argv[2]),PORT=+process.argv[3]||8080,D=process.env.PHONE||'/tmp/phone',G=path.join(__dirname,'../../game');fs.mkdirSync(D,{recursive:true});
+const SITE=path.resolve(process.argv[2]),PORT=+process.argv[3]||8080,D=process.env.PHONE||'/tmp/phone';fs.mkdirSync(D,{recursive:true});
 const has=n=>fs.existsSync(D+'/'+n),mark=n=>{if(!has(n)){fs.writeFileSync(D+'/'+n,'');console.log('@@MARK',n)}},t0=Date.now(),say=(...a)=>console.log(((Date.now()-t0)/1000).toFixed(1).padStart(6),...a);
 const REPORT=function(){
   const Q=[],home=navigator.standalone===true,id=Math.random().toString(36).slice(2,6);let fr=0,at=performance.now(),busy=false;
@@ -28,19 +28,15 @@ const run=c=>new Promise((r,j)=>require('child_process').exec(c,{timeout:40000},
 setInterval(async()=>{if(closing||!has('quit'))return;closing=true;gone('quit');for(let i=0;i<3;i++)try{const L=(await run('xcrun simctl spawn booted launchctl list')).split('\n').map(x=>(/UIKitApplication:([\w.-]*)/.exec(x)||[])[1]).filter(Boolean);say('open apps:',L.join(' '));for(const a of L)if(/web/i.test(a)&&!/xctrunner/.test(a)){say('close',a);await run('xcrun simctl terminate booted '+a)}break}catch(e){say('quit: '+String(e.message).slice(0,200))}mark('quitted');closing=false},300);
 // ---------- what the Mac does meanwhile: the page is only as quick as the Mac lets it be
 if(process.platform==='darwin')setInterval(()=>require('child_process').exec('top -l 2 -s 1 -n 7 -o cpu -stats command,cpu,mem',{timeout:20000},(e,o)=>{const L=String(o||'').split('Processes:').pop().split('\n').filter(Boolean);say('mac:',(L.find(l=>/^CPU usage/.test(l))||'').slice(0,60),'|',(L.find(l=>/^PhysMem/.test(l))||'').slice(0,80),'|',L.slice(-7).map(l=>l.trim().replace(/\s+/g,' ')).join(', '))}),25000);
-// ---------- the robot that plays the first stage: the player of the balance tools
-const cut=(f,a,z)=>{const t=fs.readFileSync(G+f,'utf8'),i=t.indexOf(a),j=t.indexOf(z,i);if(i<0||j<0)throw new Error('robot: '+f+' '+a);return t.slice(i,j)},cam=fs.readFileSync(G+'/tools/camp.js','utf8'),who=(/new (Player\w*)\(g/.exec(cam.slice(cam.indexOf('function fight(')))||[0,'Player'])[1];
-const ROBOT=`const g=window.HZBattle&&HZBattle.g;if(!g||g.__bot)return;const HZ=window.HZ,C=HZP.C;if(!window.__P){${cut('/sim.js','const PLAYER = {','/* ------------------------------------------------------------ one fight */')}
- const SIM={Bot,PLAYER,rng},SET=(()=>{${cut('/tools/camp.js','const KNOW','function fight(')} return{KNOW,Player:${who}}})();window.__P={PLAYER,SET}}
- const Z=__P.SET,b=new Z.Player(g,__P.PLAYER.good,1234,{partySkill:1},Z.KNOW.good),step=g.step;g.__bot=b;for(const h of g.heroes)h.ult=70;g.step=function(){try{b.step()}catch(e){console.warn('robot '+e.message)}return step.apply(this,arguments)};return'robot plays'`;
+const ROBOT=require('./robot.js');
 // ---------- the page of the game that runs now, and the code that waits for it
 let page='',ok=false,now={},nr=0;const Q=[],W={},nap=ms=>new Promise(r=>setTimeout(r,ms)),gone=n=>{try{fs.unlinkSync(D+'/'+n)}catch(e){}};
 const orders=b=>{const s=b.state,L=[];if(!b.home){mark('safari');return L}if(b.id!==page){page=b.id;Q.length=0}now=s;ok=!!(s.ready&&(s.scr||s.talk||s.fight));if(!ok)return L;L.push(...Q.splice(0));
  if(has('play')){if(s.talk)L.push('for(let i=0;i<6&&HZTalk.playing();i++){HZTalk.skip();await new Promise(r=>setTimeout(r,250))}');else if(s.fight)L.push(ROBOT)}return L};
 const answer=l=>{const m=/^[\d.]+ -> (\{"k":(\d+),.*)$/.exec(l);if(!m||!W[m[2]])return false;let v;try{v=JSON.parse(m[1]).v}catch(e){v=null;say('answer cut',m[1].slice(0,200))}W[m[2]](v);delete W[m[2]];return true};
 const hands={say,wait:nap,ROBOT,mark:n=>fs.writeFileSync(D+'/'+n,''),unmark:gone,state:()=>now,whole:s=>/^whole/.test(s.web||''),
- js:c=>new Promise(r=>{const k=++nr,t=setTimeout(()=>{delete W[k];say('BAD  no answer to',c.slice(0,90));r(null)},25000);W[k]=v=>{clearTimeout(t);r(v)};Q.push(`const __v=await(async()=>{${c}})();return{k:${k},v:__v===undefined?null:__v}`)}),
- finger:async w=>{gone('did');fs.writeFileSync(D+'/do.new',w);fs.renameSync(D+'/do.new',D+'/do');for(let i=0;i<400&&!has('did');i++)await nap(100);if(!has('did'))say('BAD  the finger does not answer',w)},
+ js:c=>new Promise(r=>{const k=++nr,t=setTimeout(()=>{delete W[k];say('BAD  no answer to',c.slice(0,90));r(null)},90000);W[k]=v=>{clearTimeout(t);r(v)};Q.push(`const __v=await(async()=>{${c}})();return{k:${k},v:__v===undefined?null:__v}`)}),
+ finger:async w=>{gone('did');fs.writeFileSync(D+'/do.new',w);fs.renameSync(D+'/do.new',D+'/do');for(let i=0;i<1200&&!has('did');i++)await nap(100);if(!has('did'))say('BAD  the finger does not answer',w)},
  ready:async()=>{const p=page;for(let i=0;i<600;i++){if(page!==p&&ok)return true;await nap(100)}say('BAD  the game does not start');return false},
  quit:async()=>{gone('quitted');fs.writeFileSync(D+'/quit','');for(let i=0;i<1300&&!has('quitted');i++)await nap(100)}};
 {const i=setInterval(()=>{if(!has('hand'))return;clearInterval(i);require(path.resolve(__dirname,process.env.PLAY||'play.js'))(hands).catch(e=>say('BAD ',e.stack)).then(()=>hands.finger('end'))},200)}

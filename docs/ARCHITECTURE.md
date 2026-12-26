@@ -93,7 +93,7 @@ HZRULES['1-4'] = { attach(g) { return {
 | `web.js` | In the browser of a phone: how to get the icon. From the icon: brings every file, shows how far it is, goes on after a cut |
 | `sw.js` | Answers from the phone. Each file lies there under its name and check sum |
 | `test.js` | Plays all of this with a pretended iPhone and a pretended bad connection |
-| `iphone/` | The same steps on a simulated iPhone (`iphone.yml`): `Steps.swift` is the finger, `play.js` says what it does and checks the result, `serve.js` is the website and the robot that fights. `online.js` compares the website online with its list of files |
+| `iphone/` | The same steps on a simulated iPhone (`iphone.yml`): `Steps.swift` is the finger, `play.js` says what it does and checks the result, `serve.js` is the website, `robot.js` the player that fights. `online.js` compares the website online with its list of files |
 
 - `web/build.js` writes a list of all files with their check sums into both scripts. A file with other content is never kept, for example the login page of a hotel Wi‑Fi.
 - A new version fetches only what has changed, completely, before it takes over. A running fight is never interrupted.
@@ -116,6 +116,7 @@ One plain object: heroes with level, awakening, two skills and four places for g
 | `npm run build` | One script, one style, packed pictures → `dist/www` |
 | `npm run check` | Every stage has ground, enemies and sounds |
 | `node game/tools/robot.js from=1-1 to=1-3 fast=1` | A robot plays the real page and takes pictures |
+| `node android/phone.js dist/Horizons.apk phone` | The app on an Android emulator (`android.yml` starts three): the first stage by touch, every screen, a hero call, away and back, closed and started again with the same save |
 | `node game/tools/camp3.js` | Weak, normal, good and idle players go through chapter 3: tries, seconds, stars |
 | `node game/tools/farm_test.js` | The same for the material stages |
 | `node game/sim.js heroes` | Every hero in calculated fights |

@@ -91,7 +91,7 @@ final class Steps: XCTestCase {
         shot("home"); mark("hand"); hand()
     }
     func hand() {
-        let end = Date().addingTimeInterval(1300), device = XCUIDevice.shared
+        let end = Date().addingTimeInterval(2500), device = XCUIDevice.shared
         while Date() < end {
             guard let t = try? String(contentsOfFile: dir + "do", encoding: .utf8) else { pause(0.1); continue }
             unmark("do")

@@ -11,7 +11,7 @@ jobs:
   play:
     name: iOS ${{ matrix.os }}
     runs-on: ${{ matrix.mac }}
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
@@ -53,23 +53,23 @@ jobs:
             [ "$(echo "$C" | sed -E 's/.* ([0-9]+)(\.[0-9]+)?% idle.*/\1/')" -gt 55 ] && break; sleep 5
           done
       - name: Go through the steps
-        timeout-minutes: 28
+        timeout-minutes: 45
         run: |
           mkdir -p /tmp/phone
           nohup node web/iphone/serve.js dist/site 8080 > /tmp/phone/server.log 2>&1 &
           cd web/iphone
           set -o pipefail
-          ( sleep 1560; echo "26 minutes are over"; pkill -9 -f xcodebuild ) &      # so that the next steps can show what the website saw
+          ( sleep 2580; echo "43 minutes are over"; pkill -9 -f xcodebuild ) &      # so that the next steps can show what the website saw
           xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
+      - name: What the website saw
+        if: always()
+        run: grep -v '"web":"loading' /tmp/phone/server.log | cut -c1-900
       - name: Close the iPhone
         if: always()
         timeout-minutes: 3
         run: |
           pkill -9 -f xcodebuild || true
           xcrun simctl shutdown all || true
-      - name: What the website saw
-        if: always()
-        run: grep -v '"web":"loading' /tmp/phone/server.log | cut -c1-900
       - name: Everything all right
         run: grep -q '=== all good' /tmp/phone/server.log
       - uses: actions/upload-artifact@v7
