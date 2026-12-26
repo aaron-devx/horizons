@@ -277,7 +277,7 @@ P.screen('bag',{need:()=>['i_bag.webp','k_wood.webp'],
  open(e,ar){if(el){bye();stale=1}el=e;a=ar;S=P.S;C=P.C;vg=null;seen=new Set();const own=ar.hero&&S.heroes[ar.hero];st={tab:ar.tab||'weapon',hero:own?ar.hero:'',slot:ar.slot||'weapon',uid:ar.uid||0,sort:B.sort||'best',f:{},sel:new Set(),pick:0,z:100};
   if(st.tab==='acc'||st.tab==='acc1'||st.tab==='acc2')st.tab='accessory';if(st.tab==='materials')st.tab='mats';if(ar.uid&&!ar.tab&&!st.hero){const g=C.gearInfo(S,ar.uid);if(g.ok)st.tab=g.slot}
   el.innerHTML=`<div class="abs bag-bg" style="background-image:url(${P.url('i_bag.webp')})"></div><div class="bag-rail${st.hero?' h':''}"></div><div class="bag-main"><div class="bag-tools"></div><div class="bag-grid scroll"></div></div><div class="frame plain bag-det"></div>`;
-  P.head(el,{title:st.hero?'Choose gear':'Bag',money:['coins','scrap']});q('.bag-grid').addEventListener('click',tapGrid);all();if(ar._y){q('.bag-grid').scrollTop=ar._y;vg&&vg.draw();ar._y=0}off=P.onSize(()=>{if(el&&el.isConnected)setTimeout(()=>grid(1),0)})},
+  P.head(el,{title:st.hero?'Choose gear':'Bag',money:['coins','scrap']});q('.bag-grid').addEventListener('click',tapGrid);all();if(ar._y){q('.bag-grid').scrollTop=ar._y;vg&&vg.draw();ar._y=0}off=P.onSize(()=>{if(el&&el.isConnected)setTimeout(()=>{if(el)grid(1)},0)})},
  update(){if(el)redo(st.uid)},
  back(){if(st.menu&&st.menu.isConnected){st.menu.remove();st.menu=null;return true}if(st.pick){st.pick=0;st.sel.clear();all();return true}return false},
  close(){if(stale){stale=0;return}bye()}});
