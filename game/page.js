@@ -31,12 +31,13 @@ P.onSize=f=>{sizeFns.push(f);return()=>{sizeFns=sizeFns.filter(q=>q!==f)}};
 // the glass in pixels (index.html explains it)
 P.glass=window.HZGLASS||(()=>[window.innerWidth,window.innerHeight,'']);
 function fit(){const[vw,vh,hi]=P.glass();document.documentElement.style.height=document.body.style.height=hi;P.rot=vh>vw*1.05;P.LW=P.rot?vh:vw;P.LH=P.rot?vw:vh;
+ // an iPhone keeps a strip at its lower edge for its own bar: the screens get their 540 units above it
  const cs=getComputedStyle(probe),p=k=>parseFloat(cs['padding'+k])||0;let l=p('Left'),r=p('Right'),t=p('Top'),b=p('Bottom');if(P.rot){const a=[t,b,r,l];l=a[0];r=a[1];t=a[2];b=a[3]}
- P.U=Math.min(P.LH/540,P.LW/900);P.UW=P.LW/P.U;P.UH=P.LH/P.U;if(P.UW>1260){P.pad=(P.UW-1260)/2}else P.pad=0;
+ const u=P.LH/540;P.U=Math.min(b>8*u?(P.LH-b)/532:u,P.LW/900);P.UW=P.LW/P.U;P.UH=P.LH/P.U;if(P.UW>1260){P.pad=(P.UW-1260)/2}else P.pad=0;
  P.safe={l:Math.max(0,l/P.U-10)+P.pad,r:Math.max(0,r/P.U-10)+P.pad,t:Math.max(0,t/P.U-6),b:Math.max(0,b/P.U-8)};
  document.body.classList.toggle('rot',P.rot);const a=P.app;a.style.width=P.LW+'px';a.style.height=P.LH+'px';a.style.transform=P.rot?`translateX(${vw}px) rotate(90deg)`:'none';
  for(const e of document.querySelectorAll('.unit'))unit(e);for(const f of sizeFns)try{f(P)}catch(x){console.error(x)}}
-function unit(e){const s=e.style;s.width=P.UW+'px';s.height=P.UH+'px';if(ZOOM)zoom(e,P.U);else s.transform=`scale(${P.U})`;s.setProperty('--w',P.UW+'px');s.setProperty('--h',P.UH+'px');s.setProperty('--sl',P.safe.l+'px');s.setProperty('--sr',P.safe.r+'px');s.setProperty('--st',P.safe.t+'px');s.setProperty('--sb',P.safe.b+'px');s.setProperty('--dy',(P.UH-540)/2+'px')}
+function unit(e){const s=e.style;s.width=P.UW+'px';s.height=P.UH+'px';if(ZOOM)zoom(e,P.U);else s.transform=`scale(${P.U})`;s.setProperty('--w',P.UW+'px');s.setProperty('--h',P.UH+'px');s.setProperty('--sl',P.safe.l+'px');s.setProperty('--sr',P.safe.r+'px');s.setProperty('--st',P.safe.t+'px');s.setProperty('--sb',P.safe.b+'px');s.setProperty('--lo',P.safe.b+'px');s.setProperty('--dy',(P.UH-540-P.safe.b)/2+'px')}
 P.unit=unit;P.fit=fit;
 // place of a finger or mouse in units of the game (also when the phone is upright)
 P.local=(e,o)=>{o=o||{};const x=P.rot?e.clientY:e.clientX,y=P.rot?window.innerWidth-e.clientX:e.clientY;o.x=x/P.U;o.y=y/P.U;o.px=x;o.py=y;return o};
