@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ['empty,title,lobby,dpr2,dpr1', 'nogl,nowill,noanim,nofilter', 'nolayer,nothing,nosea,keeps']
+        part: ['lobby,unit1,unit1title', 'novig,nodrop,nomask,noblend,noui']
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6

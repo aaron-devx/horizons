@@ -7,7 +7,7 @@ const mb=s=>{const m=/([\d.]+)([BKMG])/.exec(s)||[0,0,'M'];return Math.round(+m[
 const mem=()=>{let o='';try{o=execSync('ps -axo pid=,comm=',{timeout:9000}).toString()}catch(e){}const N={};for(const l of o.split('\n')){const m=/^\s*(\d+)\s+.*WebKit\.(GPU|WebContent|Networking)/.exec(l);if(m)N[m[1]]=m[2]}
  try{o=execSync('top -l 1 -o mem -n 80 -stats pid,mem',{timeout:20000}).toString()}catch(e){}const S={GPU:0,WebContent:0};for(const l of o.split('\n')){const m=/^\s*(\d+)\*?\s+([\d.]+[BKMG])/.exec(l);if(m&&N[m[1]])S[N[m[1]]]=(S[N[m[1]]]||0)+mb(m[2])}return S};
 const say=(...a)=>console.log(((Date.now()-t0)/1000).toFixed(0).padStart(4),...a),css=c=>`{const s=document.createElement('style');s.textContent=${JSON.stringify(c)};document.head.append(s)}`;
-const T={empty:{empty:1},title:{title:1},lobby:{},dpr2:{d:2},dpr1:{d:1},
+const T={unit1:{w:1171,h:540,d:2.1831},unit1title:{title:1,w:1171,h:540,d:2.1831},novig:{js:css('.lb-vig,.lb-glow,.lb-hero::before{display:none!important}')},nodrop:{js:css('.scr.lobby *,.scr.lobby *::before,.scr.lobby *::after{filter:none!important}')},nomask:{js:css('.scr.lobby *,.scr.lobby *::before,.scr.lobby *::after{mask-image:none!important;-webkit-mask-image:none!important}')},noblend:{js:css('.scr.lobby *,.scr.lobby *::before,.scr.lobby *::after{mix-blend-mode:normal!important;backdrop-filter:none!important}')},noui:{js:css('.lb-ui{display:none!important}')},empty:{empty:1},title:{title:1},lobby:{},dpr2:{d:2},dpr1:{d:1},
  nogl:{js:css('.lb-hc,.lb-pc{display:none!important}'),after:`for(const c of document.querySelectorAll('.scr.lobby canvas')){c.width=c.height=1}`},
  nowill:{js:css('.lb-l{will-change:auto!important}')},
  noanim:{js:css('.scr.lobby *,.scr.lobby *::before,.scr.lobby *::after{animation:none!important}')},
@@ -17,7 +17,7 @@ const T={empty:{empty:1},title:{title:1},lobby:{},dpr2:{d:2},dpr1:{d:1},
  nosea:{js:css('.lb-sea,.lb-win,.lb-rays,.lb-vig{display:none!important}')},
  keeps:{after:`for(const k in HZP.img)if(!document.querySelector('img[src$="'+k+'"]'))delete HZP.img[k]`}};
 (async()=>{await new Promise(r=>srv.listen(0,'127.0.0.1',r));const url=`http://127.0.0.1:${srv.address().port}/horizons/`;
- for(const n of(process.argv[3]||Object.keys(T).join(',')).split(',')){const o=T[n];const b=await webkit.launch({headless:false}),c=await b.newContext({viewport:{width:852,height:393},screen:{width:852,height:393},deviceScaleFactor:o.d||3,isMobile:true,hasTouch:true});
+ for(const n of(process.argv[3]||Object.keys(T).join(',')).split(',')){const o=T[n];const b=await webkit.launch({headless:false}),c=await b.newContext({viewport:{width:o.w||852,height:o.h||393},screen:{width:o.w||852,height:o.h||393},deviceScaleFactor:o.d||3,isMobile:true,hasTouch:true});
   await c.addInitScript(()=>{Object.defineProperty(navigator,'standalone',{get:()=>true})});const p=await c.newPage();p.on('pageerror',e=>say('ERR',e.message.slice(0,200)));
   if(o.empty){await p.goto(url+'empty.html');await wait(3000);say(n.padEnd(9),JSON.stringify(mem()));await b.close();continue}
   await p.goto(url);await p.waitForFunction('window.READY',null,{timeout:60000});if(o.title){await wait(3500);say(n.padEnd(9),JSON.stringify(mem()));await b.close();continue}
