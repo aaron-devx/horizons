@@ -12,14 +12,16 @@
 @keyframes tt-wing{from{transform:scaleY(1)}to{transform:scaleY(-.35)}}
 @keyframes tt-up{0%{transform:translate3d(0,0,0);opacity:0}15%{opacity:1}100%{transform:translate3d(var(--x),var(--y),0);opacity:0}}
 @keyframes tt-sheet{0%{transform:translate3d(0,0,0) rotate(0) ;opacity:0}10%,85%{opacity:.95}100%{transform:translate3d(var(--x),var(--y),0) rotate(300deg);opacity:0}}
-.tt-sun{left:-420px;top:-400px;width:1000px;height:1000px;background:radial-gradient(closest-side,rgba(255,236,170,.85),rgba(255,196,110,.36) 34%,rgba(255,170,110,.12) 62%,transparent);animation:tt-op 6s ease-in-out infinite alternate;--a:.6;--b:.95}
-.tt-rays{left:-520px;top:-520px;width:1240px;height:1240px;opacity:.5;background:repeating-conic-gradient(from 96deg at 50% 50%,transparent 0 5deg,rgba(255,232,170,.36) 7deg 9deg,transparent 12deg 19deg);-webkit-mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);animation:tt-op 7s ease-in-out infinite alternate;--a:.25;--b:.6}
+/* soft lights: drawn small and stretched. Safari keeps every layer in the size it has before scale(), so this saves much memory on an iPhone */
+.tt-sun,.tt-rays,.tt-sea{transform-origin:0 0}
+.tt-sun{left:-420px;top:-400px;width:125px;height:125px;transform:scale(8);background:radial-gradient(closest-side,rgba(255,236,170,.85),rgba(255,196,110,.36) 34%,rgba(255,170,110,.12) 62%,transparent);animation:tt-op 6s ease-in-out infinite alternate;--a:.6;--b:.95}
+.tt-rays{left:-520px;top:-520px;width:310px;height:310px;transform:scale(4);opacity:.5;background:repeating-conic-gradient(from 96deg at 50% 50%,transparent 0 5deg,rgba(255,232,170,.36) 7deg 9deg,transparent 12deg 19deg);-webkit-mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);mask:radial-gradient(closest-side,transparent 8%,#000 18%,transparent 92%);animation:tt-op 7s ease-in-out infinite alternate;--a:.25;--b:.6}
 .tt-bolt{border-radius:50%;background:radial-gradient(closest-side,rgba(236,190,255,.9),rgba(176,96,255,.42) 45%,transparent);opacity:0;animation:tt-fl 7s linear infinite}
 .tt-fire{border-radius:50%;background:radial-gradient(closest-side,rgba(255,190,90,.75),rgba(255,110,30,.3) 55%,transparent);animation:tt-op 1.7s ease-in-out infinite alternate;--a:.45;--b:1}
 .tt-em{width:5px;height:5px;border-radius:50%;background:#ffb35a;opacity:0;animation:tt-up 5s linear infinite}
 .tt-sh{width:25px;height:17px;background:radial-gradient(circle at 50% 52%,#c22a34 0 2.6px,rgba(194,42,52,0) 3.2px),linear-gradient(33deg,rgba(150,110,60,0) 48%,rgba(150,110,60,.75) 50%,rgba(150,110,60,0) 54%) 0 0/50% 60% no-repeat,linear-gradient(-33deg,rgba(150,110,60,0) 46%,rgba(150,110,60,.75) 50%,rgba(150,110,60,0) 52%) 100% 0/50% 60% no-repeat,linear-gradient(120deg,#fff9e6,#ecd8a8);border-radius:2px;box-shadow:1px 1px 0 rgba(120,80,40,.6);opacity:0;animation:tt-sheet 17s linear infinite}
 .tt-b{animation:tt-fly 60s linear infinite}.tt-b svg{display:block;animation:tt-wing .42s ease-in-out infinite alternate}
-.tt-sea{left:-40px;top:560px;width:1620px;height:310px;background:linear-gradient(180deg,transparent,rgba(20,11,44,.55) 62%,rgba(16,9,36,.86))}
+.tt-sea{left:-40px;top:560px;width:405px;height:77.5px;transform:scale(4);background:linear-gradient(180deg,transparent,rgba(20,11,44,.55) 62%,rgba(16,9,36,.86))}
 /* the name */
 .tt-logo{left:300px;width:800px;height:191px;transform:scale(1.175);transform-origin:0 0}
 .tt-logo .tt-back{left:-110px;top:-70px;width:1020px;height:330px;background:radial-gradient(closest-side,rgba(34,16,66,.72),rgba(34,16,66,.42) 52%,transparent)}

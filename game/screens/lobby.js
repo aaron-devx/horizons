@@ -202,16 +202,16 @@ function lay(){
  const s=S;if(!s)return;const W=P.UW,H=P.UH,oy=H-540,k=clamp((W-960)/240,0,1),R=s.r,L=(a,b)=>a+(b-a)*k,sl=P.safe.l,sr=P.safe.r,st=P.safe.t,z=Math.max(1,H/540);
  const sc=Math.max((W+22)/1260,H/540,1),SW=1260*sc,X=SW-W<30?(W-SW)/2:clamp(L(-190,-32)*sc,W-SW+11,-11),qy=H-375*sc,mr=L(22,40)+sr,ml=L(22,40)+sl;s.k=k;
  R.style.setProperty('--mr',px(mr));R.style.setProperty('--ml',px(ml));R.style.setProperty('--st',px(st));
- at(s.iSky,X,0,SW,540*sc+1);at(s.iTown,X,0,SW,380*sc);at(s.iFog,X-20,205*sc,SW+40,150*sc);at(s.iQuay,X,qy,SW,375*sc);at(s.sea,-34,206*sc,W+68,qy+135*sc-206*sc);[...s.sea.children].forEach((e,i)=>at(e,i?-240:0,(i?22:0)*sc,W+990,210));if(s.rays)at(s.rays,X+458*sc,-38*sc,860*sc);
+ at(s.iSky,X,0,SW,540*sc+1);at(s.iTown,X,0,SW,380*sc);at(s.iFog,X-20,205*sc,SW+40,150*sc);at(s.iQuay,X,qy,SW,375*sc);at(s.sea,-34,206*sc,W+68,qy+135*sc-206*sc);[...s.sea.children].forEach((e,i)=>at(e,i?-240:0,(i?22:0)*sc,(W+990)/2,105));if(s.rays)at(s.rays,X+458*sc,-38*sc,215*sc);
  const ix=W*.715-6*k,iy=L(60,58)*z;at(s.i1,ix-98,iy-10,122*Math.min(z,1.12));at(s.i2,W*L(.500,.53),L(26,22)*z,46);
  // the chain with its nine lamps goes from the bell tower to the great isle
  const tx=X+566*sc,cw=ix-44-tx;at(s.lamps,tx,iy+10,Math.max(170,cw),60);s.lw=Math.max(170,cw);
- at(s.win,X,0,SW,380*sc);
+ at(s.win,X,0,SW/4,95*sc);
  at(s.f1,W-140,H-150,190);at(s.f2,-46,H-150,150);
  s.q=[X,qy,sc];s.party.place(W*L(.345,.385)+sl*.4,H-396-22-30*(z-1),L(384,470),z);
  if(s.hero){s.hero.place(k,oy,1+(z-1)*(s.hero.cfg.doll?.2:.55));const q=s.hero.cfg;at(s.B.hero,Math.max(0,s.hero.x+(q.head[0]-(q.doll?170:190))*q.s*1),70+oy*.6,Math.min(300,(q.doll?340:420)*q.s+70),360);s.line.style.left=px(L(q.lx[0],q.lx[1])+sl*.3);s.line.style.top=px(128+oy*.55)}
  const ra=L(20,44)+sl,rw=Math.min(L(650,856)+sl,W-mr-286),step=(rw-ra-L(24,34))/6;at(s.rail,0,H-76,rw,76);{const g=Math.max(0,mr-40),c=s.crane.children,f=(e,x,w,l,iw)=>{at(e,x,0,w,97);at(e.firstChild,l,0,iw,96.2)};f(c[0],0,260,0,330);f(c[1],259,g?g+2:0,-.40*(g+2)/.075,(g+2)/.075);f(c[2],259+g,71,-259,330)}   // the beam grows to the edge of the screen beside a notch or on a very wide phone
-s.rs.style.width=px(rw+30);RAIL.forEach((a,i)=>{const b=s.B[a[0]];b.style.left=px(ra+i*step);b.style.width=px(step-9)});
+s.rs.style.width=px((rw+30)/4);RAIL.forEach((a,i)=>{const b=s.B[a[0]];b.style.left=px(ra+i*step);b.style.width=px(step-9)});
  dress();lamps()}
 // the great hammock grows with each part: ropes, then the net, the cloth, the pillows, the place for the cat
 function net(n){const r=(d,c)=>`<path d="${d}" fill="none" stroke="#2c1626" stroke-width="5.4" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${c||'#c9935a'}" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 1.6"/>`;let o='',i;const Y=(x,k)=>8+(1-Math.pow((x-134)/134,2))*k,L=Math.min(4,n),K=[44,56,68,80];
@@ -286,7 +286,7 @@ function apply(){
  const M=marks(d);for(const k in s.B){const b=s.B[k];if(b.mk)b.mk.classList.toggle('on',!!M[k]);const shut=d.open[k]===false;if(shut!==!!b.shut){b.shut=shut;b.classList.toggle('shut',shut);if(shut&&b.cov)b.cov();if(b.lab){const n=b.lab.dataset.n||(b.lab.dataset.n=b.lab.textContent);b.lab.innerHTML=shut?`${n}<small>after ${d.after[k]}</small>`:n}}}
  const to=d.next||d.again;s.B.sail.classList.toggle('done',!d.next);s.tag.innerHTML=d.next?d.next.id:d.again?`${d.again.id}<i>${[0,1,2].map(i=>`<svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z" fill="${d.again.stars[i]?'#ffd24a':'#4c0c14'}" stroke="${d.again.stars[i]?'#7a3d06':'#e9b8a0'}" stroke-width="1.8"/></svg>`).join('')}</i>`:'Map';s.tag.classList.toggle('st',!d.next&&!!d.again);s.B.sail.setAttribute('aria-label','Set sail'+(to?', '+to.id:''));s.rt.innerHTML=[...'Set sail'].map((c,i)=>`<i style="transform:translateY(${(-.42*Math.pow(i-3.5,2)+3).toFixed(1)}px) rotate(${((3.5-i)*1.5).toFixed(1)}deg)">${c===' '?'&nbsp;':c}</i>`).join('');
  const v=to?PLACE[to.id]||(+to.id.split('-')[0]<3?'field':'quay'):'quay';if(s.vk!==v){s.vk=v;s.view.innerHTML='';im('v_'+v,s.view,'lb-vp');if(v!=='cave'){im('cl1',s.view,'lb-cl').style.top=v==='quay'?'62%':'74%';im('cl2',s.view,'lb-cl lb-cl2').style.top='78%'}mk('div','lb-sh',s.view)}
- s.sl.innerHTML=`<svg class="lb-mi" viewBox="0 0 46 40"><path pathLength="1" d="M4 9 L16 4 L30 9 L42 4 L42 31 L30 36 L16 31 L4 36 Z M16 4 L16 31 M30 9 L30 36"/><path pathLength="1" class="x" d="M20 18 l6 6 m0 -6 l-6 6"/></svg><em>Map</em><b>${P.esc(to?to.name:d.ch.name)}</b>${route(d)}`;{const q=s.sl.querySelector('b');let z=19.5;while(q.scrollWidth>q.clientWidth&&z>16)q.style.fontSize=(z-=.5)+'px';if(q.scrollWidth>q.clientWidth)q.classList.add('lb-2l'),q.style.fontSize=''}
+ s.sl.innerHTML=`<svg class="lb-mi" viewBox="0 0 46 40"><path pathLength="1" d="M4 9 L16 4 L30 9 L42 4 L42 31 L30 36 L16 31 L4 36 Z M16 4 L16 31 M30 9 L30 36"/><path pathLength="1" class="x" d="M20 18 l6 6 m0 -6 l-6 6"/></svg><em>Map</em><b>${P.esc(to?to.name:d.ch.name)}</b>${route(d)}`;{const q=s.sl.querySelector('b');let z=19.5;while(q.scrollWidth>q.clientWidth&&z>16)q.style.fontSize=(z-=.5)+'px';if(q.scrollWidth>q.clientWidth)q.classList.add('lb-2l'),q.style.fontSize='';q.style.right='6px'}
  s.party.set(G.party,d.lead);
  if(s.hid!==d.deck){if(s.hero)s.hero.end();s.hid=d.deck;s.hl.classList.remove('in');const id=d.deck,h=HERO[id];s.hero=Hero(s.hl,h&&!h.doll?h:painted(id)||h||shadeOf(id),id,s.L)}
  s.B.swap.hidden=Object.keys(G.heroes).length<2;

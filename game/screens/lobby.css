@@ -8,6 +8,9 @@
 .lb-cam{transform-origin:var(--ox,50%) var(--oy,50%);transition:transform .24s cubic-bezier(.3,0,.6,1)}
 .lb-l{will-change:transform}.lb-dr{position:absolute;inset:0;animation:lb-d 14s ease-in-out infinite alternate}.lb-dr>img{position:absolute;max-width:none}
 @keyframes lb-d{from{transform:translate3d(calc(var(--d)*-1),0,0)}to{transform:translate3d(var(--d),0,0)}}
+/* Safari keeps every layer in the size it has before scale(), three dots for each pixel. So soft lights are drawn small and stretched, and small things on a wide layer are layers of their own */
+.lb-rays,.lb-win,.lb-sea i,.lb-hero::before{transform-origin:0 0}.lb-l.lb-vig{right:auto;bottom:auto;width:12.5%;height:12.5%;transform:scale(8);transform-origin:0 0}.lb-rays,.lb-win{transform:scale(4)}
+.lb-isl .lb-dr>img,.lb-town .lb-dr>img,.lb-quay .lb-dr>img,.lb-lamps .lb-ch,.lb-lamps span,.lb-th>*,.lb-pc{will-change:transform}
 /* the light of the hour: darker edges, a cool left side, the eye goes to the middle and to the porthole */
 .lb-vig{background:radial-gradient(115% 95% at 60% 42%,rgba(30,14,44,0) 52%,rgba(30,14,44,.42) 100%),linear-gradient(90deg,rgba(38,22,70,.30),rgba(38,22,70,0) 34%)}
 .lb-day .lb-vig{background:radial-gradient(115% 95% at 60% 42%,rgba(20,24,60,0) 58%,rgba(20,24,60,.34) 100%),linear-gradient(90deg,rgba(30,36,90,.24),rgba(30,36,90,0) 34%)}
@@ -24,7 +27,7 @@
 .lb-shape{position:absolute;animation:lb-br 4.3s ease-in-out infinite alternate;transform-origin:50% 100%}.lb-shape svg{width:100%;height:100%}
 .lb-ht{pointer-events:auto}
 /* soft light behind the hero: he stands free of the town */
-.lb-hero::before{content:"";position:absolute;left:-60px;top:10px;width:560px;height:480px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,206,140,.46),rgba(255,190,130,.20) 55%,rgba(255,190,130,0))}.lb-dawn .lb-hero::before{background:radial-gradient(closest-side,rgba(255,226,214,.48),rgba(255,214,214,.20) 55%,rgba(255,214,214,0))}.lb-day .lb-hero::before{background:radial-gradient(closest-side,rgba(238,246,255,.52),rgba(226,240,255,.22) 55%,rgba(226,240,255,0))}.lb-night .lb-hero::before{background:radial-gradient(closest-side,rgba(110,150,255,.40),rgba(90,130,240,.18) 55%,rgba(90,130,240,0))}
+.lb-hero::before{content:"";position:absolute;left:-60px;top:10px;width:70px;height:60px;transform:scale(8);will-change:transform;border-radius:50%;background:radial-gradient(closest-side,rgba(255,206,140,.46),rgba(255,190,130,.20) 55%,rgba(255,190,130,0))}.lb-dawn .lb-hero::before{background:radial-gradient(closest-side,rgba(255,226,214,.48),rgba(255,214,214,.20) 55%,rgba(255,214,214,0))}.lb-day .lb-hero::before{background:radial-gradient(closest-side,rgba(238,246,255,.52),rgba(226,240,255,.22) 55%,rgba(226,240,255,0))}.lb-night .lb-hero::before{background:radial-gradient(closest-side,rgba(110,150,255,.40),rgba(90,130,240,.18) 55%,rgba(90,130,240,0))}
 /* words */
 .lb-t{position:absolute;white-space:nowrap;color:#fff8e4;text-shadow:var(--edge)}
 .lb-lab{left:50%;transform:translateX(-50%);font-size:22px;text-align:center;letter-spacing:.01em}
@@ -91,7 +94,7 @@
 .lb-rt{position:absolute;left:0;right:0;top:4px;text-align:center;font-size:32px;line-height:36px;white-space:nowrap;color:#fff8e4;text-shadow:0 2px 0 #4a0a12,0 -1.5px 0 #4a0a12,1.5px 0 0 #4a0a12,-1.5px 0 0 #4a0a12,0 4px 5px rgba(40,4,10,.7)}.lb-rt i{display:inline-block;font-style:normal}
 .lb-gat{right:calc(var(--mr) + 184px);bottom:30px;width:110px;height:122px}.lb-gat .lb-lab{bottom:2px}.lb-gat.shut .lb-lab{bottom:-4px;line-height:.95}
 /* the ship's rail with six things */
-.lb-rs{position:absolute;left:0;bottom:0;height:128px;background:linear-gradient(0deg,rgba(20,8,34,.72) 45%,rgba(20,8,34,0));-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.lb-rs{position:absolute;left:0;bottom:0;height:32px;transform:scale(4);transform-origin:0 100%;background:linear-gradient(0deg,rgba(20,8,34,.72) 45%,rgba(20,8,34,0));-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
 .lb-rail{position:absolute;overflow:hidden}.lb-rail img{position:absolute;right:0;bottom:-6px;height:80px;max-width:none}.lb-rail .lb-r2{right:869px;transform:scaleX(-1)}
 .lb-r{bottom:0;height:122px}.lb-r .lb-a{transform-origin:50% 78%}.lb-b.lb-r img.lb-p{left:50%;top:0;width:82px;margin-left:-41px}
 .lb-r::before{content:"";position:absolute;left:50%;top:70px;width:74px;height:15px;margin-left:-37px;border-radius:50%;background:radial-gradient(closest-side,rgba(12,4,12,.75),rgba(12,4,12,0))}
@@ -114,7 +117,7 @@
 /* a small ring of light under the finger */
 .lb-sp{position:absolute;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;opacity:0;pointer-events:none;background:radial-gradient(closest-side,rgba(255,255,255,0) 58%,rgba(255,240,190,.95) 70%,rgba(255,220,140,.25) 84%,rgba(255,220,140,0));z-index:9}.lb-sp.go{animation:lb-sp .38s ease-out}@keyframes lb-sp{0%{opacity:1;transform:scale(.18)}100%{opacity:0;transform:scale(1.1)}}
 /* the sea of clouds moves below the ship */
-.lb-sea{position:absolute;overflow:hidden;left:0;right:0;height:120px}.lb-sea i{position:absolute;background-size:1400px 210px;animation:lb-sea 120s linear infinite}.lb-sea i+i{animation-duration:66s}@keyframes lb-sea{to{transform:translate3d(-700px,0,0)}}
+.lb-sea{position:absolute;overflow:hidden;left:0;right:0;height:120px}.lb-sea i{position:absolute;background-size:700px 105px;transform:scale(2);animation:lb-sea 120s linear infinite}.lb-sea i+i{animation-duration:66s}@keyframes lb-sea{from{transform:scale(2)}to{transform:scale(2) translate3d(-350px,0,0)}}
 .lb-front img{animation:lb-lf 5.6s ease-in-out infinite alternate;transform-origin:80% 100%}.lb-front img+img{animation-duration:6.7s;transform-origin:10% 100%}@keyframes lb-lf{from{transform:rotate(-1.1deg)}to{transform:rotate(1.3deg) skewX(-1.2deg)}}
 /* dust, gulls */
 .lb-du{position:absolute;border-radius:50%;background:radial-gradient(closest-side,#fff7d0,rgba(255,220,140,.6) 45%,rgba(255,220,140,0));animation:lb-du 11s linear infinite;opacity:0}.lb-night .lb-du{background:radial-gradient(closest-side,#e4fbff,rgba(120,220,255,.6) 45%,rgba(120,200,255,0))}

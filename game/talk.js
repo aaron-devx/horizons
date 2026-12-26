@@ -28,6 +28,7 @@ var MOVE={surprised:'hop',angry:'lean',sad:'sink',proud:'rise',hurt:'ache',happy
 var DRAW={enters:1,leaves:1,shake_no:1,light:1,light_out:1,dark:1,bell:1,ground_jumps:1,chain_runs:1,title:1};
 var cur=null,autoOn=false,NAMES={};
 function mk(tag,cls,par){var e=document.createElement(tag);if(cls)e.className=cls;if(par)par.appendChild(e);return e}
+function rect(e){return window.HZP&&window.HZP.rect?window.HZP.rect(e):e.getBoundingClientRect()}
 function unit(el){return window.HZP?window.HZP.U:(el.clientHeight||540)/540}      /* pixels of one unit of the page */
 function isBoss(w){return w==='SNARL'||w==='WINCH_KING'}
 
@@ -307,7 +308,7 @@ function bubble(text,who,el,sec,at){
   // a hint of the fight stands there: the bubble goes down until both are free (also when the hint comes later)
   // the fight is won or lost: old words go, so that the big word stands free. Words that come after it stay
   function over(){var B=window.HZBattle,g=B&&B.g;return!!g&&(g.phase==='won'||g.phase==='lost')}var W0=over();
-  function free(){if(!W0&&h&&over()){el._hzq=[];h.end();return}var q=el.querySelector('.bhi.on span'),t=b.offsetTop,i=0,r,z;if(!q||(at&&!sign))return;for(;i<14;i++){r=q.getBoundingClientRect();z=b.getBoundingClientRect();
+  function free(){if(!W0&&h&&over()){el._hzq=[];h.end();return}var q=el.querySelector('.bhi.on span'),t=b.offsetTop,i=0,r,z;if(!q||(at&&!sign))return;for(;i<14;i++){r=rect(q);z=rect(b);
     if(r.right+6<z.left||z.right+6<r.left||r.bottom+6<z.top||z.bottom+6<r.top)break;t+=12*u;b.style.top=t+'px'}}
   free();var fr=setInterval(free,160);
   h={el:b,who:who,move:mv,end:function(){if(h.dead)return;h.dead=1;clearTimeout(h.t);clearInterval(fr);if(el._hzb===h)el._hzb=null;b.classList.remove('on');setTimeout(function(){if(b.parentNode)b.parentNode.removeChild(b)},220)}};
