@@ -53,7 +53,7 @@
 | Device | How |
 |--------|-----|
 | iPhone, iPad | Open **[aaron-devx.github.io/horizons](https://aaron-devx.github.io/horizons/)** in Safari → **Share** → **Add to Home Screen** → **Add**. Start it from the new icon while you are online, best on Wi‑Fi: it saves the whole game on the phone (about 100 MB) and says when it is done. From then on it plays without internet |
-| Android | Download **[Horizons.apk](https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk)** (102 MB, version 0.7.1) and open it. Android asks once if it may install apps from this source |
+| Android | Download **[Horizons.apk](https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk)** (102 MB, version 0.7.2) and open it. Android asks once if it may install apps from this source |
 | Computer | Open the website, or clone the project, see [Get started](#get-started) |
 
 On iPhone, add the icon **before** you start to play. The icon and the browser each keep their own progress. In iOS 26 and 27, **Share** is behind the button beside the address.
@@ -158,7 +158,7 @@ npm ci && npm run build
 npm run site
 
 # dist/Horizons.apk, signed with your own key
-KEY=my.jks KEY_PASS=password.txt ANDROID_JAR=android-all.jar android/build.sh 0.7.1
+KEY=my.jks KEY_PASS=password.txt ANDROID_JAR=android-all.jar android/build.sh 0.7.2
 ```
 
 Every push to `main` puts the website online. The Android build needs no Gradle. [`android/build.sh`](android/build.sh) names the four Ubuntu packages and the one file that it uses.

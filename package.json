@@ -1,6 +1,6 @@
 {
   "name": "horizons",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "private": true,
   "description": "An offline party action RPG for Android, iPhone and the browser.",
   "scripts": {
