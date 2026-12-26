@@ -61,7 +61,8 @@ final class Steps: XCTestCase {
         continueAfterFailure = true
         let device = XCUIDevice.shared
         turn(.portrait)
-        device.system.open(URL(string: "http://localhost:8080/horizons/")!)
+        let site = ProcessInfo.processInfo.environment["SITE"] ?? ""      // an address that is online, or nothing: then serve.js on the Mac is the website
+        device.system.open(URL(string: site.isEmpty ? "http://localhost:8080/horizons/" : site)!)
         print("@@PAGE \(until("safari", 150))"); pause(4); shot("safari"); tree(safari, "safari")
 
         find(safari, ["xmark.circle.fill"])?.tap(); pause(1)      // a hint of iOS 26 about its new menu

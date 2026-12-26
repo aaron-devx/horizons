@@ -1,7 +1,12 @@
 # Plays the website on simulated iPhones: Safari, Share, Add to Home Screen, the first stage, every screen, then without internet, then a new version.
 # Only by hand: Actions, iPhone, Run workflow. The pictures of every step lie below the finished run.
 name: iPhone
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      address:
+        description: Address of the website when it is online. Empty = the website of this folder, on the Mac
+        required: false
 permissions:
   contents: read
 concurrency:
@@ -22,6 +27,7 @@ jobs:
     env:
       DEVICE: ${{ matrix.device }}
       OS: ${{ matrix.os }}
+      SITE: ${{ inputs.address }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -56,11 +62,12 @@ jobs:
         timeout-minutes: 45
         run: |
           mkdir -p /tmp/phone
-          nohup node web/iphone/serve.js dist/site 8080 > /tmp/phone/server.log 2>&1 &
+          if [ -n "$SITE" ]; then nohup node web/iphone/live.js "$SITE" > /tmp/phone/server.log 2>&1 &
+          else nohup node web/iphone/serve.js dist/site 8080 > /tmp/phone/server.log 2>&1 & fi
           cd web/iphone
           set -o pipefail
           ( sleep 2580; echo "43 minutes are over"; pkill -9 -f xcodebuild ) &      # so that the next steps can show what the website saw
-          xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
+          TEST_RUNNER_SITE="$SITE" xcodebuild test-without-building -project Phone.xcodeproj -scheme Steps -destination "id=$ID" -derivedDataPath /tmp/build 2>&1 | grep -v "^    \(cd\|export\|/Applications\)" | grep -E "@@|^  \||error:|Test Case|\*\*|t = .*(Tap|Launch|Open)|failed" | cut -c1-260
       - name: What the website saw
         if: always()
         run: grep -a -v '"web":"loading' /tmp/phone/server.log | LC_ALL=C cut -c1-900
