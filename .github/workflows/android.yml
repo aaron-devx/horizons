@@ -13,24 +13,22 @@ jobs:
   play:
     name: Android ${{ matrix.android }}${{ matrix.n }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { android: 16, n: g, api: 36, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
-          - { android: 16, n: h, api: 36, gpu: host, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
-          - { android: 16, n: i, api: 36, gpu: lavapipe, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
-          - { android: 15, n: g, api: 35, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: k, api: 36, gpu: lavapipe, ram: 4096M, cores: 4, page: '', sets: 'none;--disable-features=WebViewSurfaceControl,AndroidSurfaceControl;--disable-partial-raster;--gpu-rasterization-msaa-sample-count=0;--disable-gpu-rasterization;--enable-low-end-device-mode' }
+          - { android: 15, n: k, api: 35, gpu: lavapipe, ram: 4096M, cores: 4, page: '1', sets: none }
     env:
-      SIZE: ${{ matrix.size }}
-      DENSITY: ${{ matrix.density }}
-      PARTS: screens
+      SETS: ${{ matrix.sets }}
+      PAGE: ${{ matrix.page }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
         with:
           node-version: 22
+      - run: python3 -m pip install -q --break-system-packages pillow || sudo apt-get install -y -q python3-pil > /dev/null
       - name: Let the emulator use the processor directly
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -45,10 +43,7 @@ jobs:
           ram-size: ${{ matrix.ram }}
           cores: ${{ matrix.cores }}
           emulator-options: -no-window -gpu ${{ matrix.gpu }} -no-snapshot -noaudio -no-boot-anim
-          script: |
-            $ANDROID_HOME/emulator/emulator -help-gpu || true
-            adb shell getprop | grep -i "egl\|vulkan\|opengles\|hwui" || true
-            node android/phone.js download/Horizons.apk phone
+          script: node android/tear.js download/Horizons.apk phone
       - uses: actions/upload-artifact@v7
         if: always()
         with:
