@@ -50,7 +50,7 @@
 
 | Device | How |
 |--------|-----|
-| Android | Download **[Horizons.apk](https://github.com/aaron-devx/horizons/releases/latest)** and open it. Android asks once if it may install apps from this source |
+| Android | Download **[Horizons.apk](https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk)** (102 MB, version 0.7.1) and open it. Android asks once if it may install apps from this source |
 | Computer | Clone the project and start it, see [Get started](#get-started) |
 | Phone or tablet in the same Wi‑Fi | Open `http://<your-lan-ip>:5500` while the project runs on your computer |
 
@@ -213,6 +213,7 @@ More in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
 | `android/` | The Android app |
 | `docs/` | Architecture, rules, story, heroes, gear |
 | `assets/` | Pictures of this page |
+| `download/` | The Android app, ready to install |
 
 ## Where it stands
 
@@ -236,7 +237,7 @@ No LICENSE file yet. Do not treat this as MIT.
 ---
 
 <p align="center">
-  <a href="https://github.com/aaron-devx/horizons/releases/latest">Download</a> ·
+  <a href="https://github.com/aaron-devx/horizons/raw/main/download/Horizons.apk">Download</a> ·
   <a href="https://github.com/aaron-devx/horizons/issues">Issues</a> ·
   <a href="docs/ARCHITECTURE.md">Architecture</a>
 </p>
