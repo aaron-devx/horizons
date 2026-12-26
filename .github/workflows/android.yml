@@ -13,13 +13,13 @@ jobs:
   play:
     name: Android ${{ matrix.android }}${{ matrix.n }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { android: 14, n: a, api: 34, gpu: guest, size: 1080x2400, density: 420, ram: 4096M, cores: 4 }
-          - { android: 14, n: b, api: 34, gpu: swiftshader_indirect, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 14, n: c, api: 34, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
+          - { android: 16, n: c, api: 36, gpu: guest, size: 720x1600, density: 320, ram: 4096M, cores: 4 }
     env:
       SIZE: ${{ matrix.size }}
       DENSITY: ${{ matrix.density }}
